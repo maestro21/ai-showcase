@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12202c"><title>История в 3D | Soleil Royal и Дворец Советов</title>
+<meta name="description" content="Две интерактивные исторические 3D-демонстрации. Вращайте модели, приближайте детали и исследуйте сцену.">
+<style>
+:root{color-scheme:dark;--bg:#101820;--card:#1b2731;--text:#f4efe5;--muted:#aab8bf;--gold:#e4bf83;--line:#354652}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0,#29404c 0,transparent 58%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+main{width:min(1120px,100%);margin:0 auto;padding:clamp(24px,6vw,78px) clamp(18px,4vw,48px) 36px}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:var(--gold);font-weight:750;margin:0 0 14px}
+h1{font-family:Georgia,serif;font-size:clamp(48px,9vw,92px);line-height:.98;font-weight:400;letter-spacing:-.05em;margin:0 0 18px}
+.lede{font-size:clamp(17px,2.4vw,21px);line-height:1.55;color:var(--muted);max-width:680px;margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 16px 35px #06101955}
+.visual{display:block;aspect-ratio:16/10;width:100%;object-fit:cover;background:#24353d}
+.body{padding:22px}.label{color:var(--gold);font-size:11px;font-weight:750;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(26px,4vw,39px);line-height:1.1;margin:0 0 10px}
+p{line-height:1.55}.description{color:var(--muted);font-size:15px;min-height:68px}
+.btn{display:block;background:var(--gold);color:#18212a;text-decoration:none;padding:14px 16px;border-radius:10px;font-weight:750;text-align:center;min-height:48px;transition:background .2s}
+.btn:hover,.btn:focus-visible{background:#ffdfaa}.secondary{display:block;color:var(--gold);text-align:center;margin-top:12px;font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:42px;padding-top:20px;line-height:1.5;color:var(--muted);font-size:13px}
+@media(max-width:670px){.grid{grid-template-columns:1fr;gap:18px}.description{min-height:0}main{padding-top:36px}.body{padding:18px}.visual{aspect-ratio:16/10}}
+</style>
+</head>
+<body><main>
+<header><p class="eyebrow">Интерактивная историческая галерея</p><h1>История<br>в 3D</h1>
+<p class="lede">Два мира, которые можно исследовать. Откройте демонстрацию, вращайте модель и приближайте детали — на компьютере или смартфоне.</p></header>
+<section class="grid" aria-label="Демонстрации">
+<article class="card"><img class="visual" src="preview/soleil-royal.jpg" alt="Резная корма корабля Soleil Royal, сине-золотой декор и балконы"><div class="body"><p class="label">01 · Морская история</p><h2>Soleil Royal</h2><p class="description">Французский парусный корабль XVII века. Рассмотрите золотые украшения, аркады кормовых галерей и силуэт корабля.</p><a class="btn" href="ship/">Открыть 3D-корабль →</a><a class="secondary" href="preview/soleil-royal.jpg">Посмотреть кадр</a></div></article>
+<article class="card"><img class="visual" src="preview/palace.png" alt="Модель Дворца Советов с высотной башней и окружающей площадью"><div class="body"><p class="label">02 · Неосуществлённая архитектура</p><h2>Дворец Советов</h2><p class="description">Проект 1937–1939 годов. Исследуйте облик 415-метрового монумента и условное окружение, смените точку обзора и свет.</p><a class="btn" href="palace/">Открыть 3D-дворец →</a><a class="secondary" href="preview/palace.png">Посмотреть кадр</a></div></article>
+</section>
+<footer>Экспериментальные реконструкции. Арт и окружение содержат художественные допущения; это не точные исторические или инженерные макеты. На слабом телефоне загрузка 3D может занять несколько секунд.</footer>
+</main></body></html>
