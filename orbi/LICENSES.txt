@@ -1,0 +1,55 @@
+ORBI CITY 3D STUDY - SOURCES AND LICENCES
+
+Independent visual study. Not made with, for or approved by the developer or the
+seller of Orbi City. "Orbi City" is used only to name the real place.
+
+WHAT IS REAL AND WHAT IS NOT
+- Real, from OpenStreetMap: position, outline and number of floors of the towers,
+  the coast, roads, green areas and the outlines of the houses around.
+- Approximate: 2.9 m for a floor, all heights, colours, balconies and tops of the
+  towers. They are simplified shapes modelled by hand, no photo is included.
+- Invented: the sample floors with all their apartments, rooms, sizes, furniture
+  and decor. They are not plans of the real building. No apartment here is real,
+  for sale or for rent. There are no prices and no availability.
+- Invented: trees, hills, clouds and the distant houses in the window view.
+
+MAP DATA
+(c) OpenStreetMap contributors, Open Database License (ODbL) 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Extract of 24 December 2026, turned into metres and simplified. The adapted
+database is offered under the same licence in map-data.json next to this file.
+
+PICTURES OF MATERIALS
+Poly Haven, CC0 1.0 (public domain): "Laminate Floor 02" by Dario Barresi and
+Charlotte Baglioni, "Rough Linen" by colormass and Rico Cilliers. Recoloured and
+made smaller. https://polyhaven.com/license
+
+SOFTWARE
+three.js, MIT licence:
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+EVERYTHING ELSE
+The program and its original 3D shapes, layouts and texts are not offered under
+an open licence. All rights reserved.
