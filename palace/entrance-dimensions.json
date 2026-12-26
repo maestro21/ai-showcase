@@ -1,0 +1,213 @@
+{
+ "note": "Metres in the axes of the exhibit model: hall centre is x=0, z=0, main front is +z, y=0 is the square. Measured by us on 1939 drawings, nothing here is stated in a text. Plan accuracy about 0.5 m, section about 2 m.",
+ "sources": {
+  "plan": "Plan at level 144.50 (1939), 0.301 m per scan pixel from the 7.70 m pylon pitch",
+  "section": "Longitudinal section (1939), scaled by the depth of the front on the plan",
+  "model": "taken from our exhibit model, no source",
+  "none": "no source"
+ },
+ "values": {
+  "foyerZ": {
+   "v": 97.9,
+   "level": "derived",
+   "source": "plan",
+   "check": "section: pylon rows at 87.1 and 109.6, plan 87.4 and 108.4"
+  },
+  "floorY": {
+   "v": 7.0,
+   "level": "uncertain",
+   "source": "model",
+   "check": "top of our stylobate; the section gives at least 6.4 above the foot of the stairs, the foot itself is cut off"
+  },
+  "bay": {
+   "v": 15.4,
+   "level": "derived",
+   "source": "plan",
+   "check": "two pylon pitches of 7.70"
+  },
+  "backWallZ": {
+   "v": [
+    113.8,
+    118.4
+   ],
+   "level": "derived",
+   "source": "plan",
+   "check": "section: 117"
+  },
+  "backWallX": {
+   "v": 75.0,
+   "level": "derived",
+   "source": "plan"
+  },
+  "gapWidth": {
+   "v": 3.5,
+   "level": "derived",
+   "source": "plan",
+   "check": "doors or windows: the plan doesn't say"
+  },
+  "pierZ": {
+   "v": [
+    132.9,
+    142.4
+   ],
+   "level": "derived",
+   "source": "plan",
+   "check": "section: 134 to 139"
+  },
+  "pierWidth": {
+   "v": 4.0,
+   "level": "derived",
+   "source": "plan"
+  },
+  "columnZ": {
+   "v": [
+    134.3,
+    138.5
+   ],
+   "level": "derived",
+   "source": "plan"
+  },
+  "columnOffset": {
+   "v": 3.9,
+   "level": "derived",
+   "source": "plan"
+  },
+  "columnDiameter": {
+   "v": 2.2,
+   "level": "derived",
+   "source": "plan",
+   "check": "round or stepped: the dot on the plan is too small to tell"
+  },
+  "wingInnerX": {
+   "v": 52.7,
+   "level": "derived",
+   "source": "plan"
+  },
+  "wingWallX": {
+   "v": 72.6,
+   "level": "derived",
+   "source": "plan"
+  },
+  "wingOuterX": {
+   "v": 88.5,
+   "level": "derived",
+   "source": "plan"
+  },
+  "wingFrontZ": {
+   "v": 174.4,
+   "level": "derived",
+   "source": "plan",
+   "check": "section: 174.4 is used to scale it"
+  },
+  "wingRoomFrontZ": {
+   "v": 167.0,
+   "level": "derived",
+   "source": "plan"
+  },
+  "soffit": {
+   "v": 20.8,
+   "level": "uncertain",
+   "source": "section"
+  },
+  "top": {
+   "v": 29.1,
+   "level": "uncertain",
+   "source": "section"
+  },
+  "terraceX": {
+   "v": 110.0,
+   "level": "derived",
+   "source": "plan",
+   "check": "the outline has more steps further out, simplified here"
+  },
+  "terraceHeight": {
+   "v": 7.0,
+   "level": "uncertain",
+   "source": "model",
+   "check": "the outer steps of the outline may be lower"
+  },
+  "stairSideX": {
+   "v": 79.0,
+   "level": "derived",
+   "source": "plan"
+  },
+  "stairX": {
+   "v": 50.9,
+   "level": "derived",
+   "source": "plan"
+  },
+  "stairZ": {
+   "v": [
+    195.4,
+    241.5
+   ],
+   "level": "derived",
+   "source": "plan"
+  },
+  "flightDepth": {
+   "v": 6.9,
+   "level": "derived",
+   "source": "plan"
+  },
+  "stepsPerFlight": {
+   "v": 11,
+   "level": "assumed",
+   "source": "none"
+  },
+  "linkX": {
+   "v": 75.0,
+   "level": "derived",
+   "source": "plan",
+   "check": "escalator halls beside the foyer, simplified to one block"
+  },
+  "linkTop": {
+   "v": 29.1,
+   "level": "uncertain",
+   "source": "section",
+   "check": "lower than on the section, where a vaulted hall stands over the foyer"
+  },
+  "columnRibs": {
+   "v": 12,
+   "level": "assumed",
+   "source": "none",
+   "check": "the 1939 model photo shows stepped vertical ribs between the piers, the number can't be read"
+  },
+  "sideSlotZ": {
+   "v": [
+    137.9,
+    145.7,
+    153.8
+   ],
+   "level": "derived",
+   "source": "plan",
+   "check": "clearest on one side of the plan, repeated on the other. The three tall openings on the 1939 photo are not these: they are in the wall that faces the square, x 89 to 111"
+  },
+  "sideSlotWidth": {
+   "v": 2.2,
+   "level": "derived",
+   "source": "plan"
+  }
+ },
+ "materials": {
+  "granite": {
+   "level": "documented",
+   "source": "Atarov, 1940: light grey granite outside",
+   "check": "the shade is ours"
+  },
+  "labradorite": {
+   "level": "assumed",
+   "source": "Atarov, 1940, names it for the ground floor",
+   "check": "its use on the stairs and the terrace is ours"
+  },
+  "smoothPiers": {
+   "level": "derived",
+   "source": "1939 model photo"
+  },
+  "ribs": {
+   "level": "derived",
+   "source": "1939 model photo",
+   "check": "spacing and depth are ours"
+  },
+  "notMade": "the figure frieze over the colonnade, the inscriptions, the statues on the roof: visible on the photo, but not readable enough"
+ }
+}

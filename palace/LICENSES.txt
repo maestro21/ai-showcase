@@ -1,0 +1,12 @@
+PALACE OF THE SOVIETS | Interactive public exhibit, 26 December 2026
+This is an original hypothetical reconstruction of the 1937–1939 unbuilt project. No original archive images, private references, personal data or unreleased portrait assets are included. The 3D figure on the Palace is the previously published original procedural study; it is not the separately staged licensed scan version.
+
+3D model, visitor clothing, hairstyles, faces, procedural city/architecture, code and generated visual art: project authors; shared for viewing in this exhibit. No reuse licence is granted for those original project assets.
+
+OpenStreetMap: © OpenStreetMap contributors, https://www.openstreetmap.org/copyright. The complete derived database shipped with the scene is exterior/city/city.json, licensed ODbL 1.0: https://opendatacommons.org/licenses/odbl/1-0/. City places partly informed by OpenStreetMap; historical streets, facade designs and sizes are an interpretation, not a record of Moscow in 1939.
+
+MakeHuman base mesh, skeleton, weights and body shapes: MakeHuman community, CC0 1.0 Universal, https://github.com/makehumancommunity/makehuman/tree/a8bc2d54ff0ac92e78ff71431b1023eda42bf482, licence text in licenses/MAKEHUMAN-CC0.txt. Clothing, hair, faces, poses, and textures are original for this exhibit. Nobody is a portrait of a real person. No MakeHuman program code included.
+
+The granite and marble colour maps use ambientCG CC0 1.0: https://docs.ambientcg.com/license/; Granite002B (https://ambientcg.com/a/Granite002B), Marble026, Marble008, Marble020 (https://ambientcg.com/a/Marble026, https://ambientcg.com/a/Marble008, https://ambientcg.com/a/Marble020). Labradorite and facade textures drawn procedurally for this exhibit. Additional foyer finish and ceiling relief generated as original visual candidates; their appearance is illustrative.
+
+Three.js and its examples: MIT licence, see vendor/LICENSE.

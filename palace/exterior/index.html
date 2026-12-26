@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palace of the Soviets</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="cinematic.css"><link rel="stylesheet" href="../nav/nav.css">
+<script type="importmap">{"imports":{"three":"../vendor/build/three.module.js","three/addons/":"../vendor/examples/jsm/"}}</script></head>
+<body><script src="../nav/arrival.js"></script><main id="viewer"></main>
+<div class="vignette"></div>
+<div class="overlay" id="ui">
+<header><div class="brand"><span class="mark">M</span><span><span data-t="brand.top"></span><br><b data-t="brand.bottom"></b></span></div><div class="num" data-t="section"></div></header>
+<aside class="intro"><span class="tag" data-t="tag"></span><h1><span data-t="name.top"></span><br><em data-t="name.bottom"></em></h1><p class="period" data-t="period"></p><p class="desc" data-t="desc"></p><div class="height"><strong>415</strong><small><span data-t="height.unit"></span><br><span data-t="height.statue"></span></small></div><p class="note" data-t="note"></p><p class="note" id="outlineNote" data-t="outline.note" hidden></p></aside>
+<div class="loading" id="status"></div>
+<div id="legend" hidden><b data-t="legend.title"></b><div><i style="background:#4f86c6"></i><span data-t="level.documented"></span></div><div><i style="background:#5fa777"></i><span data-t="level.derived"></span></div><div><i style="background:#e08a3c"></i><span data-t="level.assumed"></span></div><div><i style="background:#b05fc4"></i><span data-t="level.uncertain"></span></div></div>
+<div id="city-legend" hidden><b data-t="city.title"></b><div><i style="background:#7fa3b8"></i><span data-t="city.today"></span></div><div><i style="background:#c2362b"></i><span data-t="city.proposed"></span></div><div><i style="background:#2f6ea5"></i><span data-t="city.standing"></span></div><div><i style="background:#8c62b5"></i><span data-t="city.estimate"></span></div><div><i style="background:#c9a227"></i><span data-t="city.infill"></span></div></div>
+<footer><nav id="modes"><button class="active" data-mode="hero" data-t="mode.hero"></button><button data-mode="front" data-t="mode.front"></button><button data-mode="ground" data-t="mode.ground"></button><button data-mode="stop" data-t="mode.stop"></button><button data-mode="garden" data-t="mode.garden"></button><button data-mode="steps" data-t="mode.steps"></button><button data-mode="colonnade" data-t="mode.colonnade"></button><button data-mode="hall" data-t="mode.hall"></button><button data-mode="statue" data-t="mode.statue"></button><button data-mode="fly" data-t="mode.fly"></button><button data-mode="city" data-t="mode.city"></button><button data-mode="river" data-t="mode.river"></button><button data-mode="kremlin" data-t="mode.kremlin"></button><button data-mode="street" data-t="mode.street"></button></nav>
+<div class="secondary"><a id="foyer" class="strong" data-t="foyer"></a><button id="sources" data-t="sources"></button><button id="tour"></button><button id="life"></button><button id="outline"></button><button id="sun" data-t="light"></button><button id="quality"></button><button id="hide" title="H" data-t="hide"></button><button id="lang"></button><a id="start" data-t="start"></a></div>
+<div id="help" data-t="help"></div><p id="credit"><span data-t="city.alternative"></span> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" data-t="city.credit"></a></p></footer>
+</div><button id="show" title="H" data-t="show"></button>
+<script type="module" src="cinematic.js"></script>
+</body></html>

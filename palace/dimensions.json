@@ -1,0 +1,283 @@
+{
+ "note": "Metres. x: along the hall, z: towards the main facade, y: up, floor = 0. Unbuilt project. Dimensions are from the 1939 edition only; the 1940 book gives other bounds (70 x 36 x 16) and isn't mixed in.",
+ "levels": {
+  "documented": "stated in a 1939-1940 text",
+  "derived": "measured by us on the 1939 plan or perspective",
+  "assumed": "our assumption, no source",
+  "uncertain": "1939 sources disagree with each other"
+ },
+ "sources": {
+  "plenum": "Plenum of the Union of Soviet Architects, 1939, scan page n30",
+  "rozhin": "I. Rozhin, same book, scan page n46",
+  "plan": "Plan at level 144.50 (1939), scale from the 7.70 m pitch, about 0.5 m accuracy",
+  "perspective": "A. Baransky's perspective (1939), about 10 % accuracy",
+  "none": "no source",
+  "light": "Plenum book, 1939, scan page n24: mostly reflected light from projectors and incandescent lamps"
+ },
+ "values": {
+  "length": {
+   "v": 75.0,
+   "level": "documented",
+   "source": "plenum",
+   "check": "plan: 76.0 between end wall faces"
+  },
+  "bays": {
+   "v": 69.3,
+   "level": "derived",
+   "source": "plan",
+   "check": "9 bays of 7.70"
+  },
+  "height": {
+   "v": 17.0,
+   "level": "documented",
+   "source": "plenum",
+   "check": "the surface it was measured to isn't stated"
+  },
+  "pitch": {
+   "v": 7.7,
+   "level": "documented",
+   "source": "rozhin"
+  },
+  "pylonsPerRow": {
+   "v": 8,
+   "level": "derived",
+   "source": "plan"
+  },
+  "rowOffset": {
+   "v": 10.7,
+   "level": "derived",
+   "source": "plan"
+  },
+  "hallWallZ": {
+   "v": -16.9,
+   "level": "derived",
+   "source": "plan"
+  },
+  "facadeInnerZ": {
+   "v": 15.7,
+   "level": "derived",
+   "source": "plan",
+   "check": "26.4 from the hall-side pylon axis, text says 26"
+  },
+  "facadeOuterZ": {
+   "v": 20.6,
+   "level": "derived",
+   "source": "plan"
+  },
+  "windowPitch": {
+   "v": 15.4,
+   "level": "derived",
+   "source": "plan"
+  },
+  "windowWidth": {
+   "v": 3.5,
+   "level": "derived",
+   "source": "plan"
+  },
+  "pylonX": {
+   "v": 2.9,
+   "level": "derived",
+   "source": "plan"
+  },
+  "pylonZ": {
+   "v": 2.0,
+   "level": "derived",
+   "source": "plan"
+  },
+  "beamSoffit": {
+   "v": 14.9,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "wellHalfWidth": {
+   "v": 4.5,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "bigWellHalf": {
+   "v": 11.4,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "smallWellFrom": {
+   "v": 17.6,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "smallWellTo": {
+   "v": 27.5,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "portalWidth": {
+   "v": 5.2,
+   "level": "uncertain",
+   "source": "perspective",
+   "check": "the 1939 plan shows a solid end wall here"
+  },
+  "portalHeight": {
+   "v": 6.4,
+   "level": "uncertain",
+   "source": "perspective",
+   "check": "the 1939 plan shows a solid end wall here"
+  },
+  "doorHeight": {
+   "v": 5.4,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "doorAxisWidth": {
+   "v": 3.2,
+   "level": "derived",
+   "source": "plan"
+  },
+  "doorSideX": {
+   "v": 14.9,
+   "level": "derived",
+   "source": "plan"
+  },
+  "doorSideWidth": {
+   "v": 5.6,
+   "level": "derived",
+   "source": "plan"
+  },
+  "tabletWidth": {
+   "v": 1.35,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "tabletTop": {
+   "v": 4.8,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "plinthHeight": {
+   "v": 1.2,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "benchHeight": {
+   "v": 0.5,
+   "level": "assumed",
+   "source": "none"
+  },
+  "benchDepth": {
+   "v": 0.6,
+   "level": "assumed",
+   "source": "none"
+  },
+  "aisleCeiling": {
+   "v": 16.0,
+   "level": "assumed",
+   "source": "none"
+  },
+  "windowTop": {
+   "v": 14.0,
+   "level": "assumed",
+   "source": "none"
+  },
+  "wellDepth": {
+   "v": 1.0,
+   "level": "assumed",
+   "source": "none"
+  },
+  "mosaicBottom": {
+   "v": 6.7,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "textFrom": {
+   "v": 6.2,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "textTo": {
+   "v": 8.0,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "textBottom": {
+   "v": 2.3,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "textTop": {
+   "v": 11.8,
+   "level": "derived",
+   "source": "perspective"
+  },
+  "emblemWidth": {
+   "v": 3.9,
+   "level": "uncertain",
+   "source": "perspective"
+  },
+  "emblemBottom": {
+   "v": 8.4,
+   "level": "uncertain",
+   "source": "perspective"
+  },
+  "emblemTop": {
+   "v": 11.5,
+   "level": "uncertain",
+   "source": "perspective"
+  }
+ },
+ "materials": {
+  "pylon": {
+   "level": "documented",
+   "source": "plenum",
+   "slab": [
+    4.0,
+    2.4
+   ]
+  },
+  "floor": {
+   "level": "documented",
+   "source": "plenum",
+   "slab": [
+    1.925,
+    1.925
+   ]
+  },
+  "stone": {
+   "level": "assumed",
+   "source": "none",
+   "slab": [
+    2.4,
+    1.6
+   ]
+  },
+  "light": {
+   "level": "assumed",
+   "source": "none",
+   "slab": [
+    6.0,
+    6.0
+   ]
+  },
+  "metal": {
+   "level": "assumed",
+   "source": "none"
+  },
+  "ceiling": {
+   "level": "assumed",
+   "source": "none"
+  },
+  "mosaic": {
+   "level": "documented",
+   "source": "plenum"
+  },
+  "glass": {
+   "level": "assumed",
+   "source": "none"
+  },
+  "glow": {
+   "level": "derived",
+   "source": "perspective"
+  },
+  "dark": {
+   "level": "assumed",
+   "source": "none"
+  }
+ }
+}

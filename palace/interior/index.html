@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,minimum-scale=1"><title>Main foyer</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../nav/nav.css"><script type="importmap">{"imports":{"three":"../vendor/build/three.module.js","three/addons/":"../vendor/examples/jsm/"}}</script>
+<style>
+body{margin:0;overflow:hidden;background:#222;color:#f4f2ee;font:15px/1.4 system-ui,sans-serif}#view{position:fixed;inset:0;overflow:hidden}#view canvas{display:block}
+.panel{position:fixed;background:#1d1e22e0;border-radius:8px;padding:10px 14px}#top{left:16px;top:16px;max-width:330px}h1{font-size:19px;margin:0 0 4px}p{margin:0}
+#legend{margin-top:8px}#legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px}#legend[hidden]{display:none}
+#label{left:16px;bottom:16px;white-space:pre-line;max-width:min(560px,calc(100vw - 330px))}#bar{right:16px;top:16px;display:flex;flex-wrap:wrap;gap:6px;max-width:min(50vw,calc(100vw - 440px));justify-content:flex-end}
+button{font:inherit;color:inherit;background:#3a3c43;border:1px solid #5c5f68;border-radius:6px;padding:5px 11px;cursor:pointer}#bar a{color:#1d1e22;background:#e8c99a;border-radius:6px;padding:6px 11px;text-decoration:none;flex:none}#bar #start{color:inherit;background:none;border:1px solid #5c5f68}button.on,button[aria-pressed=true]{background:#e9e4d8;color:#1d1e22}
+.clean .panel{display:none!important}
+#endNote{margin-top:8px}#about{display:none}
+.touch{--nav-top:128px}.touch #label{left:160px;max-width:min(560px,calc(100vw - 268px))}body{-webkit-user-select:none;user-select:none}
+@media(max-width:700px),(max-height:500px){#top{left:8px;top:8px;right:8px;max-width:none;padding:8px 12px}#top h1{display:inline-block;margin:0 10px 0 0}#top:not(.open)>*:not(h1):not(#about){display:none}#top.open{background:#1d1e22}#about{display:inline-block}
+#bar{left:8px;right:8px;top:var(--bar-top,62px);max-width:none;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:8px}#bar button{flex:none;padding:9px 12px}#top.open{z-index:2}#label{font-size:13px;padding:8px 10px}}
+/* a long note is cut after a whole line: the lower edge is a border, text never shows there */
+@media(max-width:700px),(max-height:500px){.touch #label{overflow:hidden;line-height:18px;padding-bottom:0;border-bottom:8px solid #1d1e22e0;background-clip:padding-box}}
+@media(max-width:700px){.touch #label{left:8px;right:8px;bottom:160px;max-width:none}}
+@media(max-height:500px) and (min-width:560px){.touch #top{right:auto;width:44vw;box-sizing:border-box;padding:8px 10px}.touch #top h1{font-size:15px;margin:0 6px 0 0}.touch #top.open{width:70vw}.touch #bar{left:calc(44vw + 14px);top:8px}.touch #label{left:150px;right:auto;bottom:14px;max-width:calc(100vw - 382px);max-height:90px}}
+</style></head><body><script src="../nav/arrival.js"></script><main id="view"></main>
+<section class="panel" id="top"><h1 data-t="title"></h1><button id="about" data-t="about"></button><p data-t="note"></p><div id="legend">
+<div><i style="background:#4f86c6"></i><span data-t="level.documented"></span></div><div><i style="background:#5fa777"></i><span data-t="level.derived"></span></div><div><i style="background:#e08a3c"></i><span data-t="level.assumed"></span></div><div><i style="background:#b05fc4"></i><span data-t="level.uncertain"></span></div></div><p id="endNote" data-t="endNote.portal"></p><p id="help" data-t="help" style="margin-top:8px;opacity:.8"></p></section>
+<nav class="panel" id="bar"><button data-view="entrance" data-t="view.entrance"></button><button data-view="perspective" data-t="view.perspective"></button><button data-view="centre" data-t="view.centre"></button><button data-view="aisle" data-t="view.aisle"></button><button data-view="windows" data-t="view.windows"></button><button data-view="end" data-t="view.end"></button><button data-view="hall" data-t="view.hall"></button><button data-view="colonnade" data-t="view.colonnade"></button><button data-mode="materials" data-t="mode.materials"></button><button data-mode="grey" data-t="mode.grey"></button><button data-mode="sources" data-t="mode.sources"></button><button id="people" data-t="people.on"></button><button id="light" data-t="light.day"></button><button id="hallLight"></button><button id="finish" data-t="finish.accepted"></button><button id="end" data-t="end.portal"></button><button id="lang"></button><a id="outside" data-t="outside"></a><a id="start" data-t="start"></a></nav>
+<div class="panel" id="label"></div><script type="module" src="foyer.js"></script></body></html>
