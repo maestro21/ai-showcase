@@ -1,0 +1,25 @@
+{
+  "images": [
+    {
+      "file": "images/raina-original.jpg",
+      "sha256": "9e904c87c7a3fcb222c48ba7c278aaf75e21e643efa5f67cf17da6f95ce36420",
+      "dimensions": "2014 × 1253",
+      "source": "https://commons.wikimedia.org/wiki/File:Rai%C5%86a_bulv%C4%81ris%2C_Riga_-_A._Saule_postcard%2C_1930s.jpg",
+      "rights": "Public domain original; derived AI colorization / upscale labeled."
+    },
+    {
+      "file": "images/raina-color.png",
+      "sha256": "6ff329b3817efe8f94bb011d6cf71c142147666065a788587dacb2c0e8969ac5",
+      "dimensions": "2014 × 1253",
+      "source": "https://commons.wikimedia.org/wiki/File:Rai%C5%86a_bulv%C4%81ris%2C_Riga_-_A._Saule_postcard%2C_1930s.jpg",
+      "rights": "Public domain original; derived AI colorization / upscale labeled."
+    },
+    {
+      "file": "images/raina-uhd.png",
+      "sha256": "6989f0d98f766f56925882ff884464f14d6adab7df71f0aee197a0596fc46e7b",
+      "dimensions": "4028 × 2506",
+      "source": "https://commons.wikimedia.org/wiki/File:Rai%C5%86a_bulv%C4%81ris%2C_Riga_-_A._Saule_postcard%2C_1930s.jpg",
+      "rights": "Public domain original; derived AI colorization / upscale labeled."
+    }
+  ]
+}
