@@ -1,0 +1,10 @@
+FURNISHED STUDIO STUDY — SOURCE NOTICE
+Independent visual study inspired by the Orbi blue and white palette. No affiliation with Orbi, its developer or sellers. This is the invented layout B from the previous public demo. No real apartment, unit number, price, sale status, photo or developer drawing is represented. The view outside is a designed approximation.
+
+Layout, furniture models, material processing and renderer are original project work. New geometry and lighting were built for the synthetic public example only. No model, geometry or lighting from a privately traced actual apartment was included.
+
+MATERIALS: Poly Haven, CC0, https://polyhaven.com/license . Oak Veneer 01 (Jenelle van Heerden), Rough Linen (Rico Cilliers and colormass), Hessian 380, Poly Wool Herringbone, Terry Cloth and Curly Teddy Natural (colormass and Rico Cilliers). Original procedural tile, plaster and art texture processing. No proprietary photographs.
+
+MAP DATA: © OpenStreetMap contributors, Open Database License 1.0. https://www.openstreetmap.org/copyright and https://opendatacommons.org/licenses/odbl/1-0/ . The adapted database is supplied as map-data.json.
+
+SOFTWARE: Three.js and meshoptimizer MIT licences reproduced in THREE-LICENSE.txt and MESHOPT-LICENSE.txt. The remainder of the program and its original shapes/layouts are all rights reserved.
