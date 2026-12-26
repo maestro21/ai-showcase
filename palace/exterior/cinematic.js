@@ -45,7 +45,7 @@ const shots={
  ground:{pos:[-88,2.1,292],target:[-6,58,110],fov:62},
  colonnade:{pos:[-34,8.7,176],target:[14,17,128],fov:58},
  column:{pos:[-14,8.7,151],target:[-21,14,137],fov:52},
- statue:{pos:[-39,403,171],target:[-8,367,0],fov:44},
+ statue:touchy?{pos:[190,410+(MASSING[outline].statue?.base??315)-315,270],target:[0,375+(MASSING[outline].statue?.base??315)-315,10],fov:42}:{pos:[125,390+(MASSING[outline].statue?.base??315)-315,170],target:[0,366+(MASSING[outline].statue?.base??315)-315,0],fov:38},
  source:{pos:[-150,30,330],target:[0,32,120],fov:34},
  wing:{pos:[-205,14,205],target:[-80,24,140],fov:40}, above:{pos:[-190,170,330],target:[0,10,125],fov:40},
  top:{pos:[0,560,138],target:[0,0,137.9],fov:22},

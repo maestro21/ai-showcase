@@ -37,7 +37,7 @@ export function massing1939(model) {
     if (!o.isMesh) return; const drum = o.name.match(/^drum-(\d)/), g = o.geometry; if (/^(podium|stylobate)/.test(o.name)) { drop.push(o); return; } if (!drum && !/^statue/.test(o.name)) return;
     const p = g.attributes.position, e = o.matrixWorld.elements; // the parts have no turns, only places
     if (drum) { const i = +drum[1] - 1, [, r, y0, y1] = ours[i], [, R, Y0, Y1] = M.rounds[i], k = R / r, s = (Y1 - Y0) / (y1 - y0); for (let j = 0; j < p.count; j++) { const y = p.getY(j) + e[13]; p.setXYZ(j, (p.getX(j) + e[12]) * k - e[12], (y > y1 ? Y1 + y - y1 : Y0 + (y - y0) * s) - e[13], (p.getZ(j) + e[14]) * k - e[14]); } }
-    else { const k = /pedestal/.test(o.name) ? 1 : S.height / 93; for (let j = 0; j < p.count; j++) p.setXYZ(j, (p.getX(j) + e[12]) * k - e[12], S.base + (p.getY(j) + e[13] - 315) * k - e[13], (p.getZ(j) + e[14]) * k - e[14]); }
+    else { const k = /pedestal/.test(o.name) ? 1 : S.height / (o.name.startsWith('statue-v6-') ? 100 : 93); for (let j = 0; j < p.count; j++) p.setXYZ(j, (p.getX(j) + e[12]) * k - e[12], S.base + (p.getY(j) + e[13] - 315) * k - e[13], (p.getZ(j) + e[14]) * k - e[14]); }
     p.needsUpdate = true; g.computeBoundingBox(); g.computeBoundingSphere();
   });
   for (const o of drop) o.removeFromParent();
