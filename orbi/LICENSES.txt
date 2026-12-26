@@ -21,9 +21,9 @@ Extract of 24 December 2026, turned into metres and simplified. The adapted
 database is offered under the same licence in map-data.json next to this file.
 
 PICTURES OF MATERIALS
-Poly Haven, CC0 1.0 (public domain): "Laminate Floor 02" by Dario Barresi and
-Charlotte Baglioni, "Rough Linen" by colormass and Rico Cilliers. Recoloured and
-made smaller. https://polyhaven.com/license
+Poly Haven, CC0 1.0 (public domain): "Oak Veneer 01" (Poly Haven CC0 asset), arranged into procedural wood boards,
+"Rough Linen" by colormass and Rico Cilliers, used for neutral fabric grain.
+Colour and arrangement are original material processing. https://polyhaven.com/license
 
 SOFTWARE
 three.js, MIT licence:
