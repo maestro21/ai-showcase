@@ -20,6 +20,13 @@
       "dimensions": "4028 × 2506",
       "source": "https://commons.wikimedia.org/wiki/File:Rai%C5%86a_bulv%C4%81ris%2C_Riga_-_A._Saule_postcard%2C_1930s.jpg",
       "rights": "Public domain original; derived AI colorization / upscale labeled."
+    },
+    {
+      "file": "images/raina-flow-nb3-2k.jpg",
+      "sha256": "a508f675bea5887edbbe00fda75072abb1e22c80f472ec66daccc48fbfacbde1",
+      "dimensions": "2688 × 1512",
+      "source": "https://commons.wikimedia.org/wiki/File:Rai%C5%86a_bulv%C4%81ris%2C_Riga_-_A._Saule_postcard%2C_1930s.jpg",
+      "rights": "PD original, separate labeled artistic AI reconstruction. Not documentary exactness."
     }
   ]
 }
