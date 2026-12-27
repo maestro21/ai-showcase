@@ -1,7 +1,7 @@
 "use strict";
 // Riga galleries, the public static version: it reads manifest.json next to it and needs no server.
 // The state of the page lives in the address (#gallery=maps&district=centre), so a view can be linked and Back works.
-const GALLERIES = ["originals", "maps", "restored", "video"], FILTERS = ["district", "period", "type", "topic", "place", "rights"];
+const GALLERIES = ["originals", "maps", "restored", "video"], FILTERS = ["district", "period", "type", "access", "topic", "place", "rights"];
 const $ = id => document.getElementById(id);
 let data = null, words = {}, lang = "en", byId = new Map(), opened = null;
 
@@ -26,7 +26,16 @@ function go(changes, replace = false) {
   if (replace) { history.replaceState(null, "", address); draw(); } else location.hash = address;
 }
 
+// All records, or only those ready for publishing. The choice stays in this browser. A mark of readiness never hides a record by itself.
+let onlyReady = false; try { onlyReady = localStorage.getItem("riga-galleries-ready") === "yes"; } catch { /* private window */ }
+function drawReady() {
+  $("ready").setAttribute("aria-label", t("ready.label"));
+  $("ready").replaceChildren(...[[false, "ready.all"], [true, "ready.only"]].map(([value, key]) => { const b = el("button", { type: "button", id: value ? "ready-only" : "ready-all", className: value === onlyReady ? "on" : "", textContent: t(key), onclick: () => { onlyReady = value; try { localStorage.setItem("riga-galleries-ready", value ? "yes" : "no"); } catch { /* private window */ } draw(); $(b.id).focus(); } }); b.setAttribute("aria-pressed", value === onlyReady); return b; }));
+}
+function test(r) { return r.ready ? null : el("div", { className: "test" }, el("b", { textContent: t(r.access === "link" ? "linkOnly" : "testMark") }), ` ${t(`reason.${r.reason}`)}`); }
+
 function matches(r, s, skip) {
+  if (onlyReady && !r.ready) return false;
   if (r.gallery !== s.get("gallery")) return false;
   for (const field of FILTERS) if (field !== skip && s.get(field) && !values(r, field).includes(s.get(field))) return false;
   const from = Number(s.get("from")), to = Number(s.get("to"));
@@ -37,7 +46,7 @@ function matches(r, s, skip) {
   }
   const query = (s.get("q") || "").toLowerCase().trim();
   if (!query) return true;
-  const text = [r.title.en, r.title.ru, r.year.en, r.year.ru, r.author.en, r.author.ru, r.text.en, r.text.ru, r.place && data.places[r.place].en, r.place && data.places[r.place].ru, r.district && label("district", r.district)].join(" ").toLowerCase();
+  const text = [r.title.en, r.title.ru, r.year.en, r.year.ru, r.author?.en, r.author?.ru, r.text?.en, r.text?.ru, r.host.en, r.host.ru, r.place && data.places[r.place].en, r.place && data.places[r.place].ru, r.district && label("district", r.district)].join(" ").toLowerCase();
   return query.split(/\s+/).every(word => text.includes(word));
 }
 
@@ -45,8 +54,10 @@ const periodRank = r => r.periods.length ? data.period_ids.indexOf(r.periods[0])
 const yearRank = r => r.from ?? r.to ?? 9999;
 const names = (a, b) => title(a).localeCompare(title(b), lang);
 const last = (a, b, field) => (a[field] ? 0 : 1) - (b[field] ? 0 : 1) || label(field, a[field] || "unknown").localeCompare(label(field, b[field] || "unknown"), lang);
+const pictured = r => data.records.some(x => x.gallery === r.gallery && x.access === "file" && x.district === r.district);
 const SORTS = {
-  district: (a, b) => last(a, b, "district") || periodRank(a) - periodRank(b) || last(a, b, "type") || yearRank(a) - yearRank(b) || names(a, b),
+  // Districts with pictures come first, then those with links only.
+  district: (a, b) => pictured(b) - pictured(a) || last(a, b, "district") || (a.access === "link") - (b.access === "link") || periodRank(a) - periodRank(b) || last(a, b, "type") || yearRank(a) - yearRank(b) || names(a, b),
   oldest: (a, b) => yearRank(a) - yearRank(b) || names(a, b),
   newest: (a, b) => (b.to ?? b.from ?? -1) - (a.to ?? a.from ?? -1) || names(a, b),
   title: names,
@@ -81,26 +92,29 @@ function drawFilters(s) {
 }
 
 function picture(r, big = false) {
-  if (r.file.endsWith(".mp4")) return el("video", { src: `${r.file}#t=0.1`, preload: "metadata", muted: true, playsInline: true, controls: big, loop: big });
+  if (r.access === "link") return el("span", { className: "placeholder" }, t("linkOnly"), el("small", { textContent: r.host[lang] }));
+  if (r.video && big) return el("video", { src: r.file, poster: r.view, preload: "metadata", muted: true, playsInline: true, controls: true, loop: true });
   return el("img", { src: big || r.ai ? r.view : r.thumb, alt: title(r), loading: big ? "eager" : "lazy", className: r.gallery === "maps" ? "contain" : "" });
 }
 
 const pill = (text, tone = "") => el("span", { className: `pill ${tone}`, textContent: text, title: text });
 const open = r => go({ show: r.id });
+const sourceLink = r => el("a", { href: r.source, target: "_blank", rel: "noopener", textContent: r.host[lang] });
 
 function card(r) {
   const root = byId.get(r.root), show = el("button", { className: "image-open", type: "button", onclick: () => open(r) }, picture(r));
   show.setAttribute("aria-label", title(r));
   const box = el("div", { className: "media-box" }, show);
-  if (r.file.endsWith(".mp4")) box.append(el("span", { className: "play", textContent: `▶ ${t("play")}` }));
+  if (r.video) box.append(el("span", { className: "play", textContent: `▶ ${t("play")}` }));
   return el("article", { className: "card" }, box, el("div", { className: "body" },
     r.ai ? el("div", { className: "mark-line" }, el("span", { className: "badge-ai", textContent: t("aiMark") })) : null,
     el("div", { className: "meta-line" }, el("span", { textContent: label("type", r.type) }), el("span", { textContent: r.year[lang] })),
     el("button", { className: "card-title", type: "button", textContent: title(r), onclick: () => open(r) }),
-    el("p", { className: "about", textContent: r.text[lang] }),
+    el("p", { className: "about", textContent: r.text?.[lang] || "" }),
     el("div", { className: "sub", textContent: r.district ? `${t("field.district")}: ${label("district", r.district)}` : "" }),
-    el("div", { className: "sub credit" }, `${r.author[lang]} · ${t("publicDomain")} · `, el("a", { href: r.source, target: "_blank", rel: "noopener", textContent: "Wikimedia Commons" })),
-    root ? el("div", { className: "links" }, el("button", { className: "primary", type: "button", textContent: t("compare"), onclick: () => go({ show: r.id, with: "original" }) })) : r.children.length ? el("div", { className: "links" }, el("button", { className: "linkish", type: "button", textContent: t("seeAi"), onclick: () => open(byId.get(r.children[0])) })) : null));
+    r.access === "link" ? null : el("div", { className: "sub credit" }, `${r.author[lang]} · ${t("publicDomain")} · `, sourceLink(r)),
+    test(r),
+    r.access === "link" ? el("div", { className: "links" }, el("a", { className: "primary", href: r.source, target: "_blank", rel: "noopener", textContent: t("openSource") })) : root ? el("div", { className: "links" }, el("button", { className: "primary", type: "button", textContent: t("compare"), onclick: () => go({ show: r.id, with: "original" }) })) : r.children.length ? el("div", { className: "links" }, el("button", { className: "linkish", type: "button", textContent: t("seeAi"), onclick: () => open(byId.get(r.children[0])) })) : null));
 }
 
 function side(r, caption) {
@@ -108,35 +122,51 @@ function side(r, caption) {
   return el("figure", {}, el("div", { className: "frame" }, picture(r, true)), line);
 }
 
+// Links that show why the district is set.
+function proofOf(r, fact) {
+  const proof = r.districtEvidence;
+  if (proof) { const line = el("span", {}, `${proof[lang]}. ${t(`confidence.${proof.confidence}`)}.`); proof.links.forEach((link, i) => line.append(" ", el("a", { href: link, target: "_blank", rel: "noopener", textContent: `${t("evidenceLink")} ${i + 1}` }))); fact("field.evidence", line); }
+}
+
 function drawDetail(r) {
   const root = byId.get(r.root), both = root && state().get("with") === "original";
+  if (r.access === "link") {
+    const facts = el("dl"), fact = (key, value) => facts.append(el("dt", { textContent: t(key) }), el("dd", {}, value));
+    fact("field.date", r.year[lang]); fact("field.district", label("district", r.district || "unknown")); proofOf(r, fact); fact("field.type", label("type", r.type)); fact("field.source", sourceLink(r));
+    $("body").replaceChildren(el("div", { className: "facts" }, el("h2", { id: "detailTitle", textContent: title(r) }), test(r), el("a", { className: "primary", href: r.source, target: "_blank", rel: "noopener", textContent: t("openSource") }), facts));
+    return;
+  }
   const pair = el("div", { className: both ? "pair" : "pair one" }, both ? side(root, t("original")) : null, side(r, t(`one.${r.gallery}`)));
   const facts = el("dl"), fact = (key, value) => facts.append(el("dt", { textContent: t(key) }), el("dd", {}, value));
-  fact("field.date", r.year[lang]); fact("field.period", values(r, "period").map(p => label("period", p)).join(" / ")); fact("field.district", label("district", r.district || "unknown")); fact("field.place", label("place", r.place || "unknown"));
+  fact("field.date", r.year[lang]); fact("field.period", values(r, "period").map(p => label("period", p)).join(" / ")); fact("field.district", label("district", r.district || "unknown")); proofOf(r, fact);
+  fact("field.place", label("place", r.place || "unknown"));
   fact("field.type", label("type", r.type)); fact("field.author", r.author[lang]);
-  fact("field.rights", `${t("publicDomain")} (Wikimedia Commons: ${r.license})${r.ai ? `. ${t("rightsOfOriginal")}` : ""}`); if (r.ai) fact("field.method", "Google Flow / Nano Banana 3");
-  fact("field.source", el("a", { href: r.source, target: "_blank", rel: "noopener", textContent: "Wikimedia Commons" }));
-  const other = root ? el("button", { className: "primary", type: "button", id: "compare", textContent: t(both ? "hideOriginal" : "compare"), onclick: () => { go({ with: both ? "" : "original" }, true); $("compare")?.focus(); } }) : r.children.length ? el("button", { className: "ghost", type: "button", textContent: t("seeAi"), onclick: () => go({ show: r.children[0], with: "original" }, true) }) : null;
-  $("body").replaceChildren(pair, el("div", { className: "facts" }, other, r.ai ? el("div", { className: "warn", textContent: t(r.gallery === "video" ? "aiVideo" : "aiPhoto") }) : null, el("h2", { id: "detailTitle", textContent: title(r) }), el("p", { textContent: r.text[lang] }), facts));
+  fact("field.rights", `${t("publicDomain")} (${r.host[lang]}: ${r.license})${r.ai ? `. ${t("rightsOfOriginal")}` : ""}`); if (r.ai) fact("field.method", r.method);
+  fact("field.source", sourceLink(r));
+  const other = root ? el("button", { className: "primary", type: "button", id: "compare", textContent: t(both ? "hideOriginal" : "compare"), onclick: () => { go({ with: both ? "" : "original" }, true); $("compare")?.focus(); } }) : r.children.length ? el("div", { className: "versions" }, ...r.children.map(id => el("button", { className: "ghost", type: "button", textContent: `${t("ai")} · ${title(byId.get(id))}`, onclick: () => go({ show: id, with: "original" }, true) }))) : null;
+  $("body").replaceChildren(pair, el("div", { className: "facts" }, other, r.ai ? el("div", { className: "warn", textContent: t(r.gallery === "video" ? "aiVideo" : "aiPhoto") }) : null, el("h2", { id: "detailTitle", textContent: title(r) }), el("p", { textContent: r.text[lang] }), r.invented ? el("p", { className: "invented" }, el("b", { textContent: `${t("invented")}: ` }), r.invented[lang]) : null, test(r), facts));
 }
+
+const files = g => data.records.filter(r => r.gallery === g && r.access === "file" && (!onlyReady || r.ready));
+const links = g => data.records.filter(r => r.gallery === g && r.access === "link" && !onlyReady).length;
 
 function drawHome() {
   $("tiles").replaceChildren(...GALLERIES.map(g => {
-    const own = data.records.filter(r => r.gallery === g), cover = [...own].sort((a, b) => (b.size?.[0] || 0) - (a.size?.[0] || 0))[0];
-    return el("a", { className: "tile", href: `#gallery=${g}` }, el("span", { className: "pic" }, cover ? picture(cover) : el("span", { className: "placeholder", textContent: "—" }), cover?.ai ? el("span", { className: "badge-ai", textContent: t("ai") }) : null), el("span", { className: "text" }, el("strong", { textContent: t(`gallery.${g}`) }), el("b", { textContent: plural("fileCount", own.length) }), el("small", { textContent: own.length ? "" : t("noRights") })));
+    const own = files(g), linked = links(g), cover = [...own].sort((a, b) => b.ready - a.ready || (b.size?.[0] || 0) - (a.size?.[0] || 0))[0];
+    return el("a", { className: "tile", href: `#gallery=${g}` }, el("span", { className: "pic" }, cover ? picture(cover) : el("span", { className: "placeholder", textContent: "—" }), cover?.ai ? el("span", { className: "badge-ai", textContent: t("ai") }) : null), el("span", { className: "text" }, el("strong", { textContent: t(`gallery.${g}`) }), el("b", { textContent: plural("fileCount", own.length) }), el("small", { textContent: linked ? plural("linkCount", linked) : own.length ? "" : t(onlyReady ? "noReady" : "noRights") })));
   }));
   $("hidden").textContent = plural("hidden", data.hidden);
 }
 
 function draw() {
   if (!data) return;
-  const s = state(), gallery = GALLERIES.includes(s.get("gallery")) ? s.get("gallery") : null, counts = g => data.records.filter(r => r.gallery === g).length;
+  const s = state(), gallery = GALLERIES.includes(s.get("gallery")) ? s.get("gallery") : null, counts = g => files(g).length + links(g);
   document.documentElement.lang = lang; document.title = gallery ? `${t(`gallery.${gallery}`)} · ${t("riga")}` : t("title");
   for (const node of document.querySelectorAll("[data-i]")) node.textContent = t(node.dataset.i);
   $("lang").textContent = t("otherLanguage"); $("close").setAttribute("aria-label", t("close")); $("crumb").textContent = gallery ? `${t("riga")} / ${t(`gallery.${gallery}`)}` : t("riga");
   $("nav").replaceChildren(...[null, ...GALLERIES].map(g => { const b = el("button", { type: "button", className: g === gallery ? "active" : "", onclick: () => { location.hash = g ? `gallery=${g}` : ""; } }, el("span", { textContent: t(g ? `gallery.${g}` : "all") }), g ? el("span", { className: "nav-count", textContent: counts(g) }) : null); if (g === gallery) b.setAttribute("aria-current", "page"); return b; }));
   $("updated").textContent = t("updated", { date: new Date(`${data.updated}T12:00:00`).toLocaleDateString(lang, { day: "numeric", month: "long", year: "numeric" }) });
-  $("home").hidden = !!gallery; $("gallery").hidden = !gallery;
+  drawReady(); $("home").hidden = !!gallery; $("gallery").hidden = !gallery;
   if (!gallery) drawHome();
   else {
     $("heading").textContent = t(`gallery.${gallery}`); $("lead").textContent = t(`lead.${gallery}`);
@@ -153,7 +183,7 @@ function draw() {
       if (box) box.append(card(r)); else cards.push(card(r));
     }
     $("grid").className = grouped ? "grouped" : "grid";
-    $("grid").replaceChildren(...(cards.length ? cards : [el("div", { className: "empty", textContent: t(counts(gallery) ? "empty" : "noRights") })]));
+    $("grid").replaceChildren(...(cards.length ? cards : [el("div", { className: "empty", textContent: t(counts(gallery) ? "empty" : onlyReady ? "noReady" : "noRights") })]));
     $("count").textContent = plural("shown", found.length);
   }
   document.body.dataset.ready = "true";
@@ -181,7 +211,7 @@ addEventListener("hashchange", () => { draw(); if (!state().get("show")) scrollT
     // index.ru.html is always Russian. Otherwise the choice of the visitor wins, then the language of the browser.
     const answer = await fetch("manifest.json", { cache: "no-cache" }); if (!answer.ok) throw new Error(answer.status);
     data = await answer.json(); byId = new Map(data.records.map(r => [r.id, r]));
-    for (const r of data.records) r.children = data.records.filter(x => x.root === r.id).map(x => x.id);
+    for (const r of data.records) r.children = data.records.filter(x => x.root === r.id).sort((a, b) => b.ready - a.ready).map(x => x.id);
     await language(document.documentElement.dataset.language || (["en", "ru"].includes(saved) ? saved : navigator.language.toLowerCase().startsWith("ru") ? "ru" : "en"));
   } catch { $("problem").hidden = false; $("problem").textContent = "The galleries did not load. Reload the page. / Галереи не загрузились. Обновите страницу."; }
 })();
