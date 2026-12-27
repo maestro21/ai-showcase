@@ -1,46 +1,1177 @@
 {
-  "images": [
-    {
-      "file": "images/raina-original.jpg",
-      "sha256": "9e904c87c7a3fcb222c48ba7c278aaf75e21e643efa5f67cf17da6f95ce36420",
-      "dimensions": "2014 × 1253",
-      "source": "https://commons.wikimedia.org/wiki/File:Rai%C5%86a_bulv%C4%81ris%2C_Riga_-_A._Saule_postcard%2C_1930s.jpg",
-      "rights": "Public domain original; derived AI colorization / upscale labeled."
-    },
-    {
-      "file": "images/raina-color.png",
-      "sha256": "6ff329b3817efe8f94bb011d6cf71c142147666065a788587dacb2c0e8969ac5",
-      "dimensions": "2014 × 1253",
-      "source": "https://commons.wikimedia.org/wiki/File:Rai%C5%86a_bulv%C4%81ris%2C_Riga_-_A._Saule_postcard%2C_1930s.jpg",
-      "rights": "Public domain original; derived AI colorization / upscale labeled."
-    },
-    {
-      "file": "images/raina-uhd.png",
-      "sha256": "6989f0d98f766f56925882ff884464f14d6adab7df71f0aee197a0596fc46e7b",
-      "dimensions": "4028 × 2506",
-      "source": "https://commons.wikimedia.org/wiki/File:Rai%C5%86a_bulv%C4%81ris%2C_Riga_-_A._Saule_postcard%2C_1930s.jpg",
-      "rights": "Public domain original; derived AI colorization / upscale labeled."
-    },
-    {
-      "file": "images/raina-flow-nb3-2k.jpg",
-      "sha256": "a508f675bea5887edbbe00fda75072abb1e22c80f472ec66daccc48fbfacbde1",
-      "dimensions": "2688 × 1512",
-      "source": "https://commons.wikimedia.org/wiki/File:Rai%C5%86a_bulv%C4%81ris%2C_Riga_-_A._Saule_postcard%2C_1930s.jpg",
-      "rights": "PD original, separate labeled artistic AI reconstruction. Not documentary exactness."
-    },
-    {
-      "file": "images/alexander-original.jpg",
-      "sha256": "be0906c3991f4a6d2089e9bf44b68fa68a8af059ad19b3846aef32648abe5299",
-      "dimensions": "583 × 377",
-      "source": "https://commons.wikimedia.org/wiki/File:Alexanderboulevard_Riga.jpg",
-      "rights": "Public domain original (Commons: PD-EU-no author disclosure, PD-US-expired)."
-    },
-    {
-      "file": "images/alexander-flow-nb3-2k.jpg",
-      "sha256": "0b0cb858372a1a4155232b0001a50e145eb35283e52a79e2008396c40d012099",
-      "dimensions": "2304 × 1728",
-      "source": "https://commons.wikimedia.org/wiki/File:Alexanderboulevard_Riga.jpg",
-      "rights": "PD original, separate labeled artistic AI reconstruction. Not documentary exactness."
-    }
-  ]
+ "updated": "2026-12-27",
+ "checked": "2026-12-27",
+ "hidden": 164,
+ "records": [
+  {
+   "id": "1d39e27ba0fe0104f9bc",
+   "gallery": "originals",
+   "ai": false,
+   "type": "archival",
+   "title": {
+    "en": "Courtyard of the Riga Cathedral",
+    "ru": "Двор Домского собора"
+   },
+   "from": 1910,
+   "to": 1910,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": "religious",
+   "place": null,
+   "district": "old-town",
+   "file": "images/cathedral-courtyard.jpg",
+   "view": "preview/cathedral-courtyard-1600.jpg",
+   "thumb": "preview/cathedral-courtyard-640.jpg",
+   "viewSize": [
+    540,
+    760
+   ],
+   "size": [
+    540,
+    760
+   ],
+   "root": null,
+   "year": {
+    "en": "about 1910",
+    "ru": "около 1910"
+   },
+   "author": {
+    "en": "C. Schulz or unknown",
+    "ru": "К. Шульц или неизвестен"
+   },
+   "text": {
+    "en": "The inner courtyard of the Dome with its garden, from a photo album of Riga.",
+    "ru": "Внутренний двор Домского собора с садом, из фотоальбома о Риге."
+   },
+   "license": "PD-RusEmpire",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Riga-26_Dom-church-courtyard.jpg",
+   "sha256": "0dd31e757936e0c325a1d5818ccc0b6f728110cf28fa4528df45897b17830a5a"
+  },
+  {
+   "id": "c61a1ac4c2ee3d7fa494",
+   "gallery": "originals",
+   "ai": false,
+   "type": "archival",
+   "title": {
+    "en": "Visit of Nicholas II, 1910",
+    "ru": "Визит Николая II, 1910"
+   },
+   "from": 1910,
+   "to": 1910,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": "events",
+   "place": null,
+   "district": null,
+   "file": "images/nicholas-visit-1910.jpg",
+   "view": "preview/nicholas-visit-1910-1600.jpg",
+   "thumb": "preview/nicholas-visit-1910-640.jpg",
+   "viewSize": [
+    803,
+    499
+   ],
+   "size": [
+    803,
+    499
+   ],
+   "root": null,
+   "year": {
+    "en": "3 July 1910",
+    "ru": "3 июля 1910"
+   },
+   "author": {
+    "en": "Unknown",
+    "ru": "Неизвестен"
+   },
+   "text": {
+    "en": "Naval officers salute as the launch with Emperor Nicholas II passes. Behind it is the imperial yacht Standart.",
+    "ru": "Морские офицеры отдают честь: мимо идёт катер с императором Николаем II. За ним стоит императорская яхта «Штандарт»."
+   },
+   "license": "PD-anon-70-EU",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Czar_nikolai_II_visit_riga_1910.jpg",
+   "sha256": "df018c85923793aadd7986c38d613bafdb955ea901d27f9a8b77dd29b537bfaf"
+  },
+  {
+   "id": "e2c81f48a631d7b4bb5f",
+   "gallery": "originals",
+   "ai": false,
+   "type": "archival",
+   "title": {
+    "en": "Riga jubilee exhibition, Esplanade, 1901",
+    "ru": "Юбилейная выставка Риги, Эспланада, 1901"
+   },
+   "from": 1901,
+   "to": 1901,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": "events",
+   "place": "esplanade",
+   "district": "centre",
+   "file": "images/jubilee-exhibition-1901.png",
+   "view": "preview/jubilee-exhibition-1901-1600.jpg",
+   "thumb": "preview/jubilee-exhibition-1901-640.jpg",
+   "viewSize": [
+    1594,
+    1062
+   ],
+   "size": [
+    1594,
+    1062
+   ],
+   "root": null,
+   "year": {
+    "en": "1901",
+    "ru": "1901"
+   },
+   "author": {
+    "en": "Unknown",
+    "ru": "Неизвестен"
+   },
+   "text": {
+    "en": "A souvenir print of the Riga jubilee exhibition of 1901 with its temporary pavilions.",
+    "ru": "Сувенирный рисунок рижской юбилейной выставки 1901 года с её временными павильонами."
+   },
+   "license": "PD-anon-70-EU",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Exposition._Riga._Esplanade._1901.png",
+   "sha256": "7228352f3fc6930716ef3936872b7d2e9b5913d4d94636ddb538ced970b1aaa0"
+  },
+  {
+   "id": "7cc2ba72caa6571590a2",
+   "gallery": "originals",
+   "ai": false,
+   "type": "archival",
+   "title": {
+    "en": "Great Choral Synagogue, 1900",
+    "ru": "Большая хоральная синагога, 1900"
+   },
+   "from": 1900,
+   "to": 1900,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": "religious",
+   "place": "synagogue",
+   "district": null,
+   "file": "images/choral-synagogue-1900.jpg",
+   "view": "preview/choral-synagogue-1900-1600.jpg",
+   "thumb": "preview/choral-synagogue-1900-640.jpg",
+   "viewSize": [
+    1600,
+    1047
+   ],
+   "size": [
+    1834,
+    1200
+   ],
+   "root": null,
+   "year": {
+    "en": "1900",
+    "ru": "1900"
+   },
+   "author": {
+    "en": "F. Schmitz (photo), P. Neldner (publisher)",
+    "ru": "Ф. Шмиц (фото), П. Нельднер (издатель)"
+   },
+   "text": {
+    "en": "The Great Choral Synagogue on a winter postcard. The building was burned down in July 1941.",
+    "ru": "Большая хоральная синагога на зимней открытке. Здание сожгли в июле 1941 года."
+   },
+   "license": "PD-old-70-expired",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Riga._Die_Synagoge_(01).jpg",
+   "sha256": "bcfda79dec20dad3861e3d8d30eab0cb6ffe52d4109c4adf21a3eb88df004741"
+  },
+  {
+   "id": "c5ef9b827220cbb8548b",
+   "gallery": "originals",
+   "ai": false,
+   "type": "archival",
+   "title": {
+    "en": "Corner of Totleben and Alexander boulevards, date unknown",
+    "ru": "Перекресток Тотлебена и Александровского бульваров, дата требует проверки"
+   },
+   "from": null,
+   "to": null,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": "streets",
+   "place": "brivibas-boulevard",
+   "district": "centre",
+   "file": "images/totleben-boulevard.jpg",
+   "view": "preview/totleben-boulevard-1600.jpg",
+   "thumb": "preview/totleben-boulevard-640.jpg",
+   "viewSize": [
+    1242,
+    785
+   ],
+   "size": [
+    1242,
+    785
+   ],
+   "root": null,
+   "year": {
+    "en": "date unknown",
+    "ru": "дата неизвестна"
+   },
+   "author": {
+    "en": "Unknown",
+    "ru": "Неизвестен"
+   },
+   "text": {
+    "en": "The corner of Totleben and Alexander boulevards with riders in uniform and an awning shop front.",
+    "ru": "Угол бульваров Тотлебена и Александровского: всадники в форме и витрины под маркизами."
+   },
+   "license": "PD-RusEmpire",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Totl%C4%93bena_bulv%C4%81ra_krustojums_ar_Aleksandra_bulv%C4%81ri.jpg",
+   "sha256": "507bc72b9e27b530dead103fcaf43ce1af522f37f323f0b803210deb7533e54a"
+  },
+  {
+   "id": "b2c85ae55da312bdacce",
+   "gallery": "originals",
+   "ai": false,
+   "type": "postcard",
+   "title": {
+    "en": "A street in Riga in the snow",
+    "ru": "Улица Риги под снегом"
+   },
+   "from": null,
+   "to": 1917,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": "streets",
+   "place": null,
+   "district": null,
+   "file": "images/snow-street.jpg",
+   "view": "preview/snow-street-1600.jpg",
+   "thumb": "preview/snow-street-640.jpg",
+   "viewSize": [
+    1036,
+    1600
+   ],
+   "size": [
+    2874,
+    4440
+   ],
+   "root": null,
+   "year": {
+    "en": "about 1900",
+    "ru": "около 1900"
+   },
+   "author": {
+    "en": "Library of Congress collection, photographer unknown",
+    "ru": "Собрание Библиотеки Конгресса, фотограф неизвестен"
+   },
+   "text": {
+    "en": "A narrow lane in the snow, on a photo postcard. The exact place is not known.",
+    "ru": "Узкий переулок под снегом, фотооткрытка. Точное место неизвестно."
+   },
+   "license": "PD-old-70-1923",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Street_in_Riga%2C_Latvia%2C_with_snow_LCCN2012648281.jpg",
+   "sha256": "d9b2ff8b37cc2b3b119eed719db17288485798a0405d9890be7d612e51325814"
+  },
+  {
+   "id": "ce8516920a2ae45b6fa0",
+   "gallery": "originals",
+   "ai": false,
+   "type": "archival",
+   "title": {
+    "en": "Cobbled street in Riga",
+    "ru": "Мощёная улица Риги"
+   },
+   "from": 1900,
+   "to": 1900,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": "streets",
+   "place": null,
+   "district": null,
+   "file": "images/cobblestone-street.jpg",
+   "view": "preview/cobblestone-street-1600.jpg",
+   "thumb": "preview/cobblestone-street-640.jpg",
+   "viewSize": [
+    1044,
+    1600
+   ],
+   "size": [
+    2898,
+    4440
+   ],
+   "root": null,
+   "year": {
+    "en": "about 1900",
+    "ru": "около 1900"
+   },
+   "author": {
+    "en": "Library of Congress collection, photographer unknown",
+    "ru": "Собрание Библиотеки Конгресса, фотограф неизвестен"
+   },
+   "text": {
+    "en": "A cobbled lane with an arch between old walls, on a photo postcard. The exact place is not known.",
+    "ru": "Мощёный переулок с аркой между старыми стенами, фотооткрытка. Точное место неизвестно."
+   },
+   "license": "PD-old-70-1923",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cobblestone_street_in_Riga,_Latvia_LCCN2012648280.jpg",
+   "sha256": "bdb8006ec4121dfde7f2558d97873abdf5efda6f426a205efeefdc6d93613b90"
+  },
+  {
+   "id": "3e94838fe8becad08b2a",
+   "gallery": "originals",
+   "ai": false,
+   "type": "postcard",
+   "title": {
+    "en": "Alexander Boulevard, postcard",
+    "ru": "Александровский бульвар, открытка"
+   },
+   "from": 1910,
+   "to": 1910,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": "streets",
+   "place": "brivibas-boulevard",
+   "district": "centre",
+   "file": "images/alexander-original.jpg",
+   "view": "preview/alexander-original-1600.jpg",
+   "thumb": "preview/alexander-original-640.jpg",
+   "viewSize": [
+    583,
+    377
+   ],
+   "size": [
+    583,
+    377
+   ],
+   "root": null,
+   "year": {
+    "en": "1910",
+    "ru": "1910"
+   },
+   "author": {
+    "en": "Unknown",
+    "ru": "Неизвестен"
+   },
+   "text": {
+    "en": "Alexander Boulevard, now Brīvības Boulevard, with trams and the statue of Peter the Great.",
+    "ru": "Александровский бульвар, сейчас бульвар Бривибас: трамваи и памятник Петру I."
+   },
+   "license": "PD-EU-no author disclosure, PD-US-expired",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Alexanderboulevard_Riga.jpg",
+   "sha256": "be0906c3991f4a6d2089e9bf44b68fa68a8af059ad19b3846aef32648abe5299"
+  },
+  {
+   "id": "2c4f567fa9b5bd91fd2a",
+   "gallery": "originals",
+   "ai": false,
+   "type": "postcard",
+   "title": {
+    "en": "Raiņa Boulevard, postcard",
+    "ru": "Бульвар Райниса, открытка"
+   },
+   "from": 1930,
+   "to": 1939,
+   "periods": [
+    "first-republic"
+   ],
+   "topic": "streets",
+   "place": "raina-boulevard",
+   "district": "centre",
+   "file": "images/raina-original.jpg",
+   "view": "preview/raina-original-1600.jpg",
+   "thumb": "preview/raina-original-640.jpg",
+   "viewSize": [
+    1600,
+    995
+   ],
+   "size": [
+    2014,
+    1253
+   ],
+   "root": null,
+   "year": {
+    "en": "1930s",
+    "ru": "1930-е"
+   },
+   "author": {
+    "en": "Unknown photographer, published by A. Saule",
+    "ru": "Фотограф неизвестен, издатель А. Сауле"
+   },
+   "text": {
+    "en": "Raiņa Boulevard after rain, with a flower bed and a cyclist. The card was posted by 30 June 1939.",
+    "ru": "Бульвар Райниса после дождя: клумба и велосипедист. Открытка издана не позднее 30 июня 1939 года."
+   },
+   "license": "PD-anon-70-EU, PD-1996",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rai%C5%86a_bulv%C4%81ris%2C_Riga_-_A._Saule_postcard%2C_1930s.jpg",
+   "sha256": "9e904c87c7a3fcb222c48ba7c278aaf75e21e643efa5f67cf17da6f95ce36420"
+  },
+  {
+   "id": "ad1daf8f89c247ff7641",
+   "gallery": "originals",
+   "ai": false,
+   "type": "archival",
+   "title": {
+    "en": "Alexander Boulevard without the statue of Peter I",
+    "ru": "Александровский бульвар, без статуи Петра I"
+   },
+   "from": 1917,
+   "to": 1920,
+   "periods": [
+    "war-transition",
+    "first-republic"
+   ],
+   "topic": "streets",
+   "place": "brivibas-boulevard",
+   "district": "centre",
+   "file": "images/alexander-boulevard-empty-pedestal.jpg",
+   "view": "preview/alexander-boulevard-empty-pedestal-1600.jpg",
+   "thumb": "preview/alexander-boulevard-empty-pedestal-640.jpg",
+   "viewSize": [
+    827,
+    533
+   ],
+   "size": [
+    827,
+    533
+   ],
+   "root": null,
+   "year": {
+    "en": "1917–1920",
+    "ru": "1917–1920"
+   },
+   "author": {
+    "en": "Unknown",
+    "ru": "Неизвестен"
+   },
+   "text": {
+    "en": "Alexander Boulevard after the statue of Peter the Great was taken away: only the pedestal is left.",
+    "ru": "Александровский бульвар без памятника Петру I: остался только постамент."
+   },
+   "license": "PD-EU-no author disclosure, PD-US-expired",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Riga_alexander_boulevard.jpg",
+   "sha256": "fd082b8857bd530e670b4b066b6537bb01177366d8845cef4d5df2fb2516c6e2"
+  },
+  {
+   "id": "bb7d5166fa018a52bdea",
+   "gallery": "originals",
+   "ai": false,
+   "type": "archival",
+   "title": {
+    "en": "Riga port and market on the Daugava embankment",
+    "ru": "Рижский порт и рынок на набережной Даугавы"
+   },
+   "from": 1900,
+   "to": 1910,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": "trade",
+   "place": "daugava-embankment",
+   "district": null,
+   "file": "images/port-market.png",
+   "view": "preview/port-market-1600.jpg",
+   "thumb": "preview/port-market-640.jpg",
+   "viewSize": [
+    1600,
+    982
+   ],
+   "size": [
+    1665,
+    1022
+   ],
+   "root": null,
+   "year": {
+    "en": "1900–1910",
+    "ru": "1900–1910"
+   },
+   "author": {
+    "en": "Unknown",
+    "ru": "Неизвестен"
+   },
+   "text": {
+    "en": "The market on the bank of the Daugava. The spire of St. Peter’s Church rises behind it.",
+    "ru": "Рынок на берегу Даугавы. За ним виден шпиль церкви Святого Петра."
+   },
+   "license": "PD-old-70",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:R%C4%ABgas_osta_un_Daugavmalas_tirgus_%281900-1910%29.png",
+   "sha256": "5090d21a0eab110104d307978c88441231b5c945e45720191f508b809e3d333d"
+  },
+  {
+   "id": "26f548bf7a0e72a1cf44",
+   "gallery": "originals",
+   "ai": false,
+   "type": "archival",
+   "title": {
+    "en": "Spīķeri warehouses",
+    "ru": "Склады Спикери"
+   },
+   "from": 1920,
+   "to": 1929,
+   "periods": [
+    "first-republic"
+   ],
+   "topic": "trade",
+   "place": "spikeri",
+   "district": null,
+   "file": "images/spikeri-warehouses.jpg",
+   "view": "preview/spikeri-warehouses-1600.jpg",
+   "thumb": "preview/spikeri-warehouses-640.jpg",
+   "viewSize": [
+    1600,
+    1089
+   ],
+   "size": [
+    2048,
+    1394
+   ],
+   "root": null,
+   "year": {
+    "en": "early 1920s",
+    "ru": "начало 1920-х"
+   },
+   "author": {
+    "en": "Pēteris Šmits",
+    "ru": "Петерис Шмитс"
+   },
+   "text": {
+    "en": "The Spīķeri warehouses near the Daugava. Architect Friedrich Hess.",
+    "ru": "Склады Спикери у Даугавы. Архитектор Фридрих Гесс."
+   },
+   "license": "PD-old-70-expired",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Riga_Spikeri_warehouses_1920s.jpg",
+   "sha256": "63919e13bae603358a4cf9d44f7df127cafcbf17856e51037f64f702384c3633"
+  },
+  {
+   "id": "518c26389c9c587d94f0",
+   "gallery": "originals",
+   "ai": false,
+   "type": "archival",
+   "title": {
+    "en": "Old Town Hall and square",
+    "ru": "Старая ратуша и площадь"
+   },
+   "from": 1917,
+   "to": 1920,
+   "periods": [
+    "war-transition",
+    "first-republic"
+   ],
+   "topic": "architecture",
+   "place": "town-hall-square",
+   "district": "old-town",
+   "file": "images/town-hall.jpg",
+   "view": "preview/town-hall-1600.jpg",
+   "thumb": "preview/town-hall-640.jpg",
+   "viewSize": [
+    827,
+    533
+   ],
+   "size": [
+    827,
+    533
+   ],
+   "root": null,
+   "year": {
+    "en": "1917–1920",
+    "ru": "1917–1920"
+   },
+   "author": {
+    "en": "Unknown",
+    "ru": "Неизвестен"
+   },
+   "text": {
+    "en": "The old Town Hall with cabs waiting in the square.",
+    "ru": "Старая ратуша, на площади ждут извозчики."
+   },
+   "license": "PD-EU-no author disclosure, PD-US-expired",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Riga_town_hall.jpg",
+   "sha256": "ca088f98079bed13cc13237ff9c5b32dfe3e24578d6521b89455bea3cd8b6e35"
+  },
+  {
+   "id": "3442fb3cd7f68b5130a8",
+   "gallery": "originals",
+   "ai": false,
+   "type": "archival",
+   "title": {
+    "en": "Charles Street and the Old Town from the station",
+    "ru": "Карлова улица и Старый город от вокзала"
+   },
+   "from": 1917,
+   "to": 1917,
+   "periods": [
+    "war-transition"
+   ],
+   "topic": "streets",
+   "place": "13-janvara-street",
+   "district": null,
+   "file": "images/charles-street.jpg",
+   "view": "preview/charles-street-1600.jpg",
+   "thumb": "preview/charles-street-640.jpg",
+   "viewSize": [
+    825,
+    528
+   ],
+   "size": [
+    825,
+    528
+   ],
+   "root": null,
+   "year": {
+    "en": "1917",
+    "ru": "1917"
+   },
+   "author": {
+    "en": "Unknown",
+    "ru": "Неизвестен"
+   },
+   "text": {
+    "en": "Charles Street and the Old Town seen from the railway station, with the spires of St. Peter’s, St. John’s and the Dome.",
+    "ru": "Карлова улица и Старый город от вокзала: шпили церквей Святого Петра и Святого Иоанна и Домского собора."
+   },
+   "license": "PD-EU-no author disclosure, PD-US-expired",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Riga_charles_street.jpg",
+   "sha256": "6af42d680bda8452dd799bcadfc5c2fd702dd413dbdff7b47954eeb5b85654ac"
+  },
+  {
+   "id": "ea364d0b38e83c65c06f",
+   "gallery": "originals",
+   "ai": false,
+   "type": "photochrom",
+   "title": {
+    "en": "Theatre and promenade",
+    "ru": "Театр и променад"
+   },
+   "from": 1890,
+   "to": 1900,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": null,
+   "place": "aspazijas-boulevard",
+   "district": "centre",
+   "file": "images/photochrom-theatre.jpg",
+   "view": "preview/photochrom-theatre-1600.jpg",
+   "thumb": "preview/photochrom-theatre-640.jpg",
+   "viewSize": [
+    1600,
+    1151
+   ],
+   "size": [
+    3196,
+    2300
+   ],
+   "root": null,
+   "year": {
+    "en": "1890–1900",
+    "ru": "1890–1900"
+   },
+   "author": {
+    "en": "Library of Congress, Photochrom Collection",
+    "ru": "Библиотека Конгресса, собрание фотохромов"
+   },
+   "text": {
+    "en": "The city theatre, now the Opera, and the park by the canal. Photochrom print. The colours were added in printing, so this is not a colour photograph.",
+    "ru": "Городской театр, сейчас Опера, и парк у канала. Фотохром. Цвет добавлен при печати, это не цветная фотография."
+   },
+   "license": "PD-USGov",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Riga_Theater_Promenade_1890-1900.jpg",
+   "sha256": "6ac867afce9e0bb3756fd52b168ab01f43c4b3e138563e3597c0f8141fccd074"
+  },
+  {
+   "id": "ff4eadaa886e6edd9121",
+   "gallery": "originals",
+   "ai": false,
+   "type": "photochrom",
+   "title": {
+    "en": "Polytechnic",
+    "ru": "Политехникум"
+   },
+   "from": 1890,
+   "to": 1900,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": null,
+   "place": "raina-boulevard",
+   "district": "centre",
+   "file": "images/photochrom-polytechnic.jpg",
+   "view": "preview/photochrom-polytechnic-1600.jpg",
+   "thumb": "preview/photochrom-polytechnic-640.jpg",
+   "viewSize": [
+    1600,
+    1141
+   ],
+   "size": [
+    3165,
+    2257
+   ],
+   "root": null,
+   "year": {
+    "en": "1890–1900",
+    "ru": "1890–1900"
+   },
+   "author": {
+    "en": "Library of Congress, Photochrom Collection",
+    "ru": "Библиотека Конгресса, собрание фотохромов"
+   },
+   "text": {
+    "en": "The Riga Polytechnic behind the park. Photochrom print. The colours were added in printing, so this is not a colour photograph.",
+    "ru": "Рижский политехникум за парком. Фотохром. Цвет добавлен при печати, это не цветная фотография."
+   },
+   "license": "PD-USGov",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Riga_Polytechnic_1890-1900.jpg",
+   "sha256": "c885c9581c507aaab82bb091cfc6681a2de59d6a4c48eebc55d0b7babcf578ea"
+  },
+  {
+   "id": "f713c8266be44d8ee081",
+   "gallery": "originals",
+   "ai": false,
+   "type": "photochrom",
+   "title": {
+    "en": "The quay",
+    "ru": "Набережная"
+   },
+   "from": 1890,
+   "to": 1900,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": null,
+   "place": "daugava-embankment",
+   "district": null,
+   "file": "images/photochrom-quay.jpg",
+   "view": "preview/photochrom-quay-1600.jpg",
+   "thumb": "preview/photochrom-quay-640.jpg",
+   "viewSize": [
+    1600,
+    1156
+   ],
+   "size": [
+    3151,
+    2276
+   ],
+   "root": null,
+   "year": {
+    "en": "1890–1900",
+    "ru": "1890–1900"
+   },
+   "author": {
+    "en": "Library of Congress, Photochrom Collection",
+    "ru": "Библиотека Конгресса, собрание фотохромов"
+   },
+   "text": {
+    "en": "Ships at the Daugava quay, with the Dome behind them. Photochrom print. The colours were added in printing, so this is not a colour photograph.",
+    "ru": "Корабли у набережной Даугавы, за ними Домский собор. Фотохром. Цвет добавлен при печати, это не цветная фотография."
+   },
+   "license": "PD-USGov",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Riga_Quay_1890-1900.jpg",
+   "sha256": "02fd41263b332dca5b1eb27620290fa147a839fbf9117344590897f973f46d49"
+  },
+  {
+   "id": "61375c84c9294ea94ca5",
+   "gallery": "originals",
+   "ai": false,
+   "type": "photochrom",
+   "title": {
+    "en": "Panorama from the quay",
+    "ru": "Панорама с набережной"
+   },
+   "from": 1890,
+   "to": 1900,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": null,
+   "place": "daugava-embankment",
+   "district": null,
+   "file": "images/photochrom-panorama.jpg",
+   "view": "preview/photochrom-panorama-1600.jpg",
+   "thumb": "preview/photochrom-panorama-640.jpg",
+   "viewSize": [
+    1600,
+    1162
+   ],
+   "size": [
+    3137,
+    2278
+   ],
+   "root": null,
+   "year": {
+    "en": "1890–1900",
+    "ru": "1890–1900"
+   },
+   "author": {
+    "en": "Library of Congress, Photochrom Collection",
+    "ru": "Библиотека Конгресса, собрание фотохромов"
+   },
+   "text": {
+    "en": "The Old Town seen across the Daugava. Photochrom print. The colours were added in printing, so this is not a colour photograph.",
+    "ru": "Старый город с другой стороны Даугавы. Фотохром. Цвет добавлен при печати, это не цветная фотография."
+   },
+   "license": "PD-USGov",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Riga_Panorama_1890-1900.jpg",
+   "sha256": "2c53046cd5b1ca296b208f209d1defe39cb38ce1f4abedc724a0d5a52fa61899"
+  },
+  {
+   "id": "cfaaa7dc9eeb2b3adc7a",
+   "gallery": "maps",
+   "ai": false,
+   "type": "map",
+   "title": {
+    "en": "Panorama of Riga, 1572 (published 1581)",
+    "ru": "Панорама Риги 1572 (издание 1581)"
+   },
+   "from": 1572,
+   "to": 1572,
+   "periods": [
+    "free-city"
+   ],
+   "topic": "maps",
+   "place": null,
+   "district": null,
+   "file": "images/map-1572.jpg",
+   "view": "preview/map-1572-1600.jpg",
+   "thumb": "preview/map-1572-640.jpg",
+   "viewSize": [
+    1600,
+    651
+   ],
+   "size": [
+    2456,
+    999
+   ],
+   "root": null,
+   "year": {
+    "en": "1572, published 1581",
+    "ru": "1572, издано 1581"
+   },
+   "author": {
+    "en": "Braun and Hogenberg",
+    "ru": "Браун и Хогенберг"
+   },
+   "text": {
+    "en": "A view of Riga from the Daugava, engraved for “Civitates Orbis Terrarum”.",
+    "ru": "Вид Риги с Даугавы, гравюра для атласа «Civitates Orbis Terrarum»."
+   },
+   "license": "PD-art-100",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Riga,_1572.jpg",
+   "sha256": "1653c095ffd4e6fd22f5d761e910743b1130e05437d4eb6047e529fbcbb1f6b6"
+  },
+  {
+   "id": "b7ba2a238e6d77732d2d",
+   "gallery": "maps",
+   "ai": false,
+   "type": "map",
+   "title": {
+    "en": "Plan of Riga about 1637 (published 1652)",
+    "ru": "План Риги около 1637 (публикация 1652)"
+   },
+   "from": 1637,
+   "to": 1637,
+   "periods": [
+    "swedish"
+   ],
+   "topic": "maps",
+   "place": null,
+   "district": null,
+   "file": "images/map-1637.jpg",
+   "view": "preview/map-1637-1600.jpg",
+   "thumb": "preview/map-1637-640.jpg",
+   "viewSize": [
+    1600,
+    1316
+   ],
+   "size": [
+    2315,
+    1904
+   ],
+   "root": null,
+   "year": {
+    "en": "about 1637, published 1652",
+    "ru": "около 1637, издано 1652"
+   },
+   "author": {
+    "en": "Matthäus Merian",
+    "ru": "Маттеус Мериан"
+   },
+   "text": {
+    "en": "The walled city with its bastions and ships on the Daugava.",
+    "ru": "Город в кольце бастионов и корабли на Даугаве."
+   },
+   "license": "PD-Art, PD-old-auto-expired",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Riga_map_around_1637.jpg",
+   "sha256": "5c01c02b3d9e0a9f4460668e27ef764f773f2de7076d02329a80a92f3e57e0d3"
+  },
+  {
+   "id": "c0ae54f7e6887e6abbcc",
+   "gallery": "maps",
+   "ai": false,
+   "type": "map",
+   "title": {
+    "en": "Plan of Riga and its surroundings",
+    "ru": "План Риги и её окрестностей"
+   },
+   "from": 1876,
+   "to": 1876,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": "maps",
+   "place": null,
+   "district": null,
+   "reduced": true,
+   "file": "images/map-1876.jpg",
+   "view": "preview/map-1876-1600.jpg",
+   "thumb": "preview/map-1876-640.jpg",
+   "viewSize": [
+    1600,
+    1167
+   ],
+   "size": [
+    5000,
+    3647
+   ],
+   "root": null,
+   "year": {
+    "en": "1876",
+    "ru": "1876"
+   },
+   "author": {
+    "en": "R. Stegman (cartographer), Deubner (publisher)",
+    "ru": "Р. Стегман (картограф), Дейбнер (издатель)"
+   },
+   "text": {
+    "en": "A plan of Riga and its surroundings.",
+    "ru": "План Риги и её окрестностей."
+   },
+   "license": "PD-US-expired, PD-France",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Plan_der_Gouvernements_Stadt_Riga%2C_nebst_Umgebung%2C_emendirt..._im_Jahre_1876_-_von..._R._Stegman_-_btv1b53021127h.jpg",
+   "sha256": "04330f566ddb020916da25bbfedf101507f7991db6e9a2df2d7003f54713da0e"
+  },
+  {
+   "id": "15a627bcdc0e4c8c0821",
+   "gallery": "maps",
+   "ai": false,
+   "type": "map",
+   "title": {
+    "en": "Plan of Riga about 1900",
+    "ru": "План Риги около 1900 года"
+   },
+   "from": 1900,
+   "to": 1900,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": "maps",
+   "place": null,
+   "district": null,
+   "file": "images/map-1900.jpg",
+   "view": "preview/map-1900-1600.jpg",
+   "thumb": "preview/map-1900-640.jpg",
+   "viewSize": [
+    1600,
+    1333
+   ],
+   "size": [
+    2051,
+    1709
+   ],
+   "root": null,
+   "year": {
+    "en": "before 1905",
+    "ru": "до 1905"
+   },
+   "author": {
+    "en": "Meyers Konversations-Lexikon",
+    "ru": "Энциклопедия Мейера"
+   },
+   "text": {
+    "en": "A plan of Riga from the Meyers encyclopedia, with the Old Town in the corner.",
+    "ru": "План Риги из энциклопедии Мейера, в углу отдельно Старый город."
+   },
+   "license": "PD-old-100-expired",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Riga_Lageplan_1900_B.jpg",
+   "sha256": "09c6aa257a44dc84a502d32d780a97ff483530255b108aec2aaeabc15548093e"
+  },
+  {
+   "id": "3a903450f2806f57d2ff",
+   "gallery": "restored",
+   "ai": true,
+   "type": "colour",
+   "title": {
+    "en": "Alexander Boulevard, about 1910",
+    "ru": "Александровский бульвар, около 1910"
+   },
+   "from": 1910,
+   "to": 1910,
+   "periods": [
+    "empire-growth"
+   ],
+   "topic": "streets",
+   "place": "brivibas-boulevard",
+   "district": "centre",
+   "file": "images/alexander-flow-nb3-2k.jpg",
+   "view": "preview/alexander-flow-nb3-2k-1600.jpg",
+   "thumb": "preview/alexander-flow-nb3-2k-640.jpg",
+   "viewSize": [
+    1600,
+    1200
+   ],
+   "size": [
+    2304,
+    1728
+   ],
+   "root": "3e94838fe8becad08b2a",
+   "year": {
+    "en": "about 1910",
+    "ru": "около 1910"
+   },
+   "author": {
+    "en": "AI version of a postcard by an unknown author",
+    "ru": "ИИ-версия открытки неизвестного автора"
+   },
+   "text": {
+    "en": "Alexander Boulevard, now Brīvības Boulevard, with trams and the statue of Peter the Great. The scan is only 583 × 377 pixels, so people, windows, signs and leaves are mostly invented.",
+    "ru": "Александровский бульвар, сейчас бульвар Бривибас: трамваи и памятник Петру I. Скан всего 583 × 377 пикселей, поэтому люди, окна, вывески и листва в основном выдуманы."
+   },
+   "license": "PD-EU-no author disclosure, PD-US-expired",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Alexanderboulevard_Riga.jpg",
+   "sha256": "0b0cb858372a1a4155232b0001a50e145eb35283e52a79e2008396c40d012099"
+  },
+  {
+   "id": "c2f881218bbb011d43b4",
+   "gallery": "restored",
+   "ai": true,
+   "type": "colour",
+   "title": {
+    "en": "Raiņa Boulevard, 1930s",
+    "ru": "Бульвар Райниса, 1930-е"
+   },
+   "from": 1930,
+   "to": 1939,
+   "periods": [
+    "first-republic"
+   ],
+   "topic": "streets",
+   "place": "raina-boulevard",
+   "district": "centre",
+   "file": "images/raina-flow-nb3-2k.jpg",
+   "view": "preview/raina-flow-nb3-2k-1600.jpg",
+   "thumb": "preview/raina-flow-nb3-2k-640.jpg",
+   "viewSize": [
+    1600,
+    900
+   ],
+   "size": [
+    2688,
+    1512
+   ],
+   "root": "2c4f567fa9b5bd91fd2a",
+   "year": {
+    "en": "1930s",
+    "ru": "1930-е"
+   },
+   "author": {
+    "en": "AI version of a postcard published by A. Saule",
+    "ru": "ИИ-версия открытки издателя А. Сауле"
+   },
+   "text": {
+    "en": "Raiņa Boulevard after rain, with a flower bed and a cyclist. The view is cropped to 16:9; small lettering and people were redrawn.",
+    "ru": "Бульвар Райниса после дождя: клумба и велосипедист. Кадр обрезан до 16:9, мелкие надписи и люди перерисованы."
+   },
+   "license": "PD-anon-70-EU, PD-1996",
+   "rights": "public-domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rai%C5%86a_bulv%C4%81ris%2C_Riga_-_A._Saule_postcard%2C_1930s.jpg",
+   "sha256": "a508f675bea5887edbbe00fda75072abb1e22c80f472ec66daccc48fbfacbde1"
+  }
+ ],
+ "places": {
+  "town-hall-square": {
+   "en": "Town Hall Square",
+   "ru": "Ратушная площадь"
+  },
+  "brivibas-boulevard": {
+   "en": "Brīvības (Alexander) Boulevard",
+   "ru": "Бульвар Бривибас (Александровский)"
+  },
+  "raina-boulevard": {
+   "en": "Raiņa Boulevard",
+   "ru": "Бульвар Райниса"
+  },
+  "aspazijas-boulevard": {
+   "en": "Aspazijas (Theatre) Boulevard and Opera",
+   "ru": "Бульвар Аспазияс (Театральный) и Опера"
+  },
+  "esplanade": {
+   "en": "Esplanade",
+   "ru": "Эспланада"
+  },
+  "13-janvara-street": {
+   "en": "13. janvāra (Charles) Street",
+   "ru": "Улица 13 Января (Карлова)"
+  },
+  "spikeri": {
+   "en": "Spīķeri warehouses",
+   "ru": "Склады Спикери"
+  },
+  "daugava-embankment": {
+   "en": "Daugava embankment",
+   "ru": "Набережная Даугавы"
+  },
+  "synagogue": {
+   "en": "Great Choral Synagogue",
+   "ru": "Большая хоральная синагога"
+  }
+ },
+ "districts": {
+  "old-town": {
+   "en": "Old Town",
+   "ru": "Старый город"
+  },
+  "centre": {
+   "en": "Centre",
+   "ru": "Центр"
+  }
+ },
+ "period_ids": [
+  "medieval",
+  "free-city",
+  "polish",
+  "swedish",
+  "empire-early",
+  "empire-growth",
+  "war-transition",
+  "first-republic",
+  "occupation-war",
+  "soviet-early",
+  "soviet-microdistricts",
+  "restored-republic",
+  "future"
+ ]
 }
