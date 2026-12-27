@@ -27,6 +27,20 @@
       "dimensions": "2688 × 1512",
       "source": "https://commons.wikimedia.org/wiki/File:Rai%C5%86a_bulv%C4%81ris%2C_Riga_-_A._Saule_postcard%2C_1930s.jpg",
       "rights": "PD original, separate labeled artistic AI reconstruction. Not documentary exactness."
+    },
+    {
+      "file": "images/alexander-original.jpg",
+      "sha256": "be0906c3991f4a6d2089e9bf44b68fa68a8af059ad19b3846aef32648abe5299",
+      "dimensions": "583 × 377",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexanderboulevard_Riga.jpg",
+      "rights": "Public domain original (Commons: PD-EU-no author disclosure, PD-US-expired)."
+    },
+    {
+      "file": "images/alexander-flow-nb3-2k.jpg",
+      "sha256": "0b0cb858372a1a4155232b0001a50e145eb35283e52a79e2008396c40d012099",
+      "dimensions": "2304 × 1728",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexanderboulevard_Riga.jpg",
+      "rights": "PD original, separate labeled artistic AI reconstruction. Not documentary exactness."
     }
   ]
 }
