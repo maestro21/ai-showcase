@@ -11,28 +11,28 @@
   ],
   "files": {
     "LICENSES.txt": {
-      "bytes": 1365,
-      "sha256": "d1daa2ebfff67d8aa784fbf6e59dbcf37ddaf67693a05b1494eda2ab807f2014"
+      "bytes": 1355,
+      "sha256": "b0d0b34a590b4a7ee6b1d3d3814479725f69daaad09e85d045fd6b08e876bc38"
     },
     "MESHOPT-LICENSE.txt": {
-      "bytes": 1100,
-      "sha256": "2c420c79ff65dea863ce1990a173ebd1e6e5778116d498e54738ae5002799509"
+      "bytes": 1079,
+      "sha256": "f03037ca7bad1e3eb7f4a63fa6084a8baabd5ba30d3c239a9a7f35705d873e26"
     },
     "THREE-LICENSE.txt": {
-      "bytes": 1102,
-      "sha256": "5d5dad8147523d59bc15cca838ae0bdaae7075230ec49132c551a1d18e7b3412"
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
     },
     "assets/index-D1l9UULs.css": {
-      "bytes": 2312,
-      "sha256": "eb83e2329143bb8f03c40beedc7651f749a5f39018ea9075d78898631f0b880c"
+      "bytes": 2311,
+      "sha256": "f8ead42474eb4536b470e1469851c0effc4a7eb28d31ac573e1c10e363975207"
     },
     "assets/index-Dw44icyG.js": {
-      "bytes": 736100,
-      "sha256": "54fcd0cc9c679c77cfb890bddbe638e4f4b70febd14256b52810e15ea8eea695"
+      "bytes": 731555,
+      "sha256": "5e5870f2e62581e96af81e8840cbae9799801a34a1e2b5fa4a4bcdc095d6a8b2"
     },
     "index.html": {
-      "bytes": 2042,
-      "sha256": "b75b4c7355c3a038b7c95d42d83d4e7137decfc3d816a6902edefa70d2becf64"
+      "bytes": 2037,
+      "sha256": "5fcf480a65a5e9452f37636b3b17e7cdefc9efceff6c962e4ebf66d0722321b8"
     },
     "look/full/curtain-blue-color.webp": {
       "bytes": 749964,
@@ -263,8 +263,8 @@
       "sha256": "6ad3e50c54b1b006c3b9abf4a196703109390571e6e4b9193bf9e8b163b353ed"
     },
     "map-data.json": {
-      "bytes": 77407,
-      "sha256": "1acd12a68fd5340bfe06fdd2aef5f1fe7785911f6cb1ec9386f15eb48a53f409"
+      "bytes": 77406,
+      "sha256": "5f77c9e5c966b492ecd9ae1be0f8e2514f2245049f63a5eaf7645ba836809916"
     }
   },
   "geometryVerification": {
