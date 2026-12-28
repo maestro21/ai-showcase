@@ -1,56 +1,246 @@
 {
-  "baseCommit": "83c1649e53982d35ca5219b2955d9576e4273dfc",
+  "baseCommit": "3faf216b67f164e40c197b5b372400ddceec574d",
+  "bedTailoring": {
+    "bed-blue-pillow": {
+      "physicalSizeMetres": [
+        0.51,
+        0.374
+      ],
+      "runtime": {
+        "full": {
+          "color": [
+            1024,
+            1024
+          ],
+          "normal": [
+            1024,
+            1024
+          ],
+          "rough": [
+            512,
+            512
+          ]
+        },
+        "light": {
+          "color": [
+            768,
+            768
+          ],
+          "normal": [
+            512,
+            512
+          ],
+          "rough": [
+            256,
+            256
+          ]
+        }
+      },
+      "sourceLicense": "CC0 existing fabric scans listed above; original procedural folds/seams",
+      "sourceMaterial": "fabric-blue"
+    },
+    "bed-duvet-edge": {
+      "physicalSizeMetres": [
+        0.271,
+        0.32
+      ],
+      "runtime": {
+        "full": {
+          "color": [
+            1024,
+            1024
+          ],
+          "normal": [
+            512,
+            512
+          ],
+          "rough": [
+            256,
+            256
+          ]
+        },
+        "light": {
+          "color": [
+            512,
+            512
+          ],
+          "normal": [
+            256,
+            256
+          ],
+          "rough": [
+            256,
+            256
+          ]
+        }
+      },
+      "sourceLicense": "CC0 existing fabric scans listed above; original procedural folds/seams",
+      "sourceMaterial": "linen-white"
+    },
+    "bed-duvet-top": {
+      "physicalSizeMetres": [
+        1.45,
+        1.588
+      ],
+      "runtime": {
+        "full": {
+          "color": [
+            2048,
+            2048
+          ],
+          "normal": [
+            1024,
+            1024
+          ],
+          "rough": [
+            512,
+            512
+          ]
+        },
+        "light": {
+          "color": [
+            768,
+            768
+          ],
+          "normal": [
+            512,
+            512
+          ],
+          "rough": [
+            256,
+            256
+          ]
+        }
+      },
+      "sourceLicense": "CC0 existing fabric scans listed above; original procedural folds/seams",
+      "sourceMaterial": "linen-white"
+    },
+    "bed-runner": {
+      "physicalSizeMetres": [
+        0.521,
+        1.617
+      ],
+      "runtime": {
+        "full": {
+          "color": [
+            2048,
+            2048
+          ],
+          "normal": [
+            1024,
+            1024
+          ],
+          "rough": [
+            512,
+            512
+          ]
+        },
+        "light": {
+          "color": [
+            768,
+            768
+          ],
+          "normal": [
+            512,
+            512
+          ],
+          "rough": [
+            256,
+            256
+          ]
+        }
+      },
+      "sourceLicense": "CC0 existing fabric scans listed above; original procedural folds/seams",
+      "sourceMaterial": "throw-blue"
+    },
+    "bed-white-pillow": {
+      "physicalSizeMetres": [
+        0.708,
+        0.445
+      ],
+      "runtime": {
+        "full": {
+          "color": [
+            1024,
+            1024
+          ],
+          "normal": [
+            1024,
+            1024
+          ],
+          "rough": [
+            512,
+            512
+          ]
+        },
+        "light": {
+          "color": [
+            768,
+            768
+          ],
+          "normal": [
+            512,
+            512
+          ],
+          "rough": [
+            256,
+            256
+          ]
+        }
+      },
+      "sourceLicense": "CC0 existing fabric scans listed above; original procedural folds/seams",
+      "sourceMaterial": "linen-white"
+    }
+  },
   "browserQA": [
     {
-      "gpuTextureMemoryMiB": 176.33333333333326,
+      "gpuTextureMemoryMiB": 219.3333333333334,
       "httpErrors": 0,
       "jsErrors": 0,
       "mode": "full",
       "triangles": 61159
     },
     {
-      "gpuTextureMemoryMiB": 63.083333333333336,
+      "gpuTextureMemoryMiB": 83.75000000000003,
       "httpErrors": 0,
       "jsErrors": 0,
       "mode": "light",
-      "triangles": 53241
+      "triangles": 47807
     }
   ],
   "changedFiles": [
-    "LICENSES.txt",
-    "look/full/fabric-blue-color.webp",
-    "look/full/fabric-blue-normal.webp",
-    "look/full/fabric-blue-rough.webp",
-    "look/full/fabric-sand-color.webp",
-    "look/full/fabric-sand-normal.webp",
-    "look/full/fabric-sand-rough.webp",
-    "look/full/light-things.webp",
-    "look/full/linen-white-color.webp",
-    "look/full/linen-white-normal.webp",
-    "look/full/linen-white-rough.webp",
-    "look/full/rug-blue-color.webp",
-    "look/full/rug-blue-normal.webp",
-    "look/full/rug-blue-rough.webp",
-    "look/full/throw-blue-color.webp",
-    "look/full/throw-blue-normal.webp",
-    "look/full/throw-blue-rough.webp",
-    "look/light/fabric-blue-color.webp",
-    "look/light/fabric-blue-normal.webp",
-    "look/light/fabric-blue-rough.webp",
-    "look/light/fabric-sand-color.webp",
-    "look/light/fabric-sand-normal.webp",
-    "look/light/fabric-sand-rough.webp",
-    "look/light/light-things.webp",
-    "look/light/linen-white-color.webp",
-    "look/light/linen-white-normal.webp",
-    "look/light/linen-white-rough.webp",
-    "look/light/rug-blue-color.webp",
-    "look/light/rug-blue-normal.webp",
-    "look/light/rug-blue-rough.webp",
-    "look/light/throw-blue-color.webp",
-    "look/light/throw-blue-normal.webp",
-    "look/light/throw-blue-rough.webp",
-    "look/look.json"
+    "look/full/bed-blue-pillow-color.webp",
+    "look/full/bed-blue-pillow-normal.webp",
+    "look/full/bed-blue-pillow-rough.webp",
+    "look/full/bed-duvet-edge-color.webp",
+    "look/full/bed-duvet-edge-normal.webp",
+    "look/full/bed-duvet-edge-rough.webp",
+    "look/full/bed-duvet-top-color.webp",
+    "look/full/bed-duvet-top-normal.webp",
+    "look/full/bed-duvet-top-rough.webp",
+    "look/full/bed-runner-color.webp",
+    "look/full/bed-runner-normal.webp",
+    "look/full/bed-runner-rough.webp",
+    "look/full/bed-white-pillow-color.webp",
+    "look/full/bed-white-pillow-normal.webp",
+    "look/full/bed-white-pillow-rough.webp",
+    "look/light/bed-blue-pillow-color.webp",
+    "look/light/bed-blue-pillow-normal.webp",
+    "look/light/bed-blue-pillow-rough.webp",
+    "look/light/bed-duvet-edge-color.webp",
+    "look/light/bed-duvet-edge-normal.webp",
+    "look/light/bed-duvet-edge-rough.webp",
+    "look/light/bed-duvet-top-color.webp",
+    "look/light/bed-duvet-top-normal.webp",
+    "look/light/bed-duvet-top-rough.webp",
+    "look/light/bed-runner-color.webp",
+    "look/light/bed-runner-normal.webp",
+    "look/light/bed-runner-rough.webp",
+    "look/light/bed-white-pillow-color.webp",
+    "look/light/bed-white-pillow-normal.webp",
+    "look/light/bed-white-pillow-rough.webp",
+    "look/look.json",
+    "look/model.bin"
   ],
   "files": {
     "LICENSES.txt": {
@@ -77,6 +267,126 @@
       "bytes": 2037,
       "sha256": "5fcf480a65a5e9452f37636b3b17e7cdefc9efceff6c962e4ebf66d0722321b8"
     },
+    "look/full/bed-blue-pillow-color.webp": {
+      "bytes": 604600,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "7cdeb7267e6f7f0919d692af2fd68e5ad27fa3d99120222556118f563718642c"
+    },
+    "look/full/bed-blue-pillow-normal.webp": {
+      "bytes": 510248,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "3d9f39603079c74cadd8abb17637a4dbb09492310c27153778cd05b608b2ebd0"
+    },
+    "look/full/bed-blue-pillow-rough.webp": {
+      "bytes": 45010,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "1fd35853af90eddac2ec5e77c11779826ccdd9cd97d91f02e86b7a944ad66f6c"
+    },
+    "look/full/bed-duvet-edge-color.webp": {
+      "bytes": 303702,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "04cc46d6d60a25190e2fb88fa4c3abb191b5359e21dd3093bd8c37ecfe0b50b7"
+    },
+    "look/full/bed-duvet-edge-normal.webp": {
+      "bytes": 41808,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "dc1ca1e418aa1821a7c1da6d39abdfbc190906dd556caf08052209f0521dd76b"
+    },
+    "look/full/bed-duvet-edge-rough.webp": {
+      "bytes": 12078,
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "fd2459cf6a2f9bbbdc20732ef1cccb1187dbaf45403763db4212141b9cc4b90c"
+    },
+    "look/full/bed-duvet-top-color.webp": {
+      "bytes": 1191156,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "66efba6ceee66f2fa57d146f9f248fba6324070857786d0e55b851cafef1465a"
+    },
+    "look/full/bed-duvet-top-normal.webp": {
+      "bytes": 191052,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "5f59f0015f7e8ea28b4ef9ecfa78c0dff9157f33937834264c87581139ce5467"
+    },
+    "look/full/bed-duvet-top-rough.webp": {
+      "bytes": 54078,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "1894c8e5f2cbff1b2f39bb908987bee529c73e3518b70a87c13ae21edefebc3e"
+    },
+    "look/full/bed-runner-color.webp": {
+      "bytes": 1013874,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "eb0dc88dce28180b6b620e1c95ed4c02658251c0fdf033f9df5a69693b134a94"
+    },
+    "look/full/bed-runner-normal.webp": {
+      "bytes": 564882,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "3d2a0a5e0d808e0e23fe84dcf28d6e3a8f0f99d7082089133035c04aea3ed901"
+    },
+    "look/full/bed-runner-rough.webp": {
+      "bytes": 77406,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "5a8c2a89036b6731b90d95e2bbf1d3ebed0880c84402dec6db55dbd3342c54a5"
+    },
+    "look/full/bed-white-pillow-color.webp": {
+      "bytes": 318604,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "81c7e96746b6fd7db296fb03dc2978227d967221a145d41f816f467a035a43dd"
+    },
+    "look/full/bed-white-pillow-normal.webp": {
+      "bytes": 195518,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "3b133e00f0cd6e6f198064c2a20bd4c26e606a3d576826b731465678289bfed5"
+    },
+    "look/full/bed-white-pillow-rough.webp": {
+      "bytes": 53938,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "1147e0e6f75647abfa2c1f1a7fe899e32178db083d803c0057b9ce1ac9457a96"
+    },
     "look/full/curtain-blue-color.webp": {
       "bytes": 749964,
       "sha256": "5ea091668bb4449fcdcf8062bf7c576ac29d585c7f671e5408ba01ea04e5842a"
@@ -91,50 +401,26 @@
     },
     "look/full/fabric-blue-color.webp": {
       "bytes": 659990,
-      "dimensions": [
-        1024,
-        1024
-      ],
       "sha256": "a6d964c3096d19a699aebc7a0299eed14080bd13800e6deccfebf34eacd47ece"
     },
     "look/full/fabric-blue-normal.webp": {
       "bytes": 704364,
-      "dimensions": [
-        1024,
-        1024
-      ],
       "sha256": "17a58ca9afdf4c69076ae926576239c03c0ab28a5d16e5923e822b2d3d63d0b8"
     },
     "look/full/fabric-blue-rough.webp": {
       "bytes": 67392,
-      "dimensions": [
-        512,
-        512
-      ],
       "sha256": "7df932f26153629ffc191e5d3a71b6026fd1bf710cc583413136350fd924067d"
     },
     "look/full/fabric-sand-color.webp": {
       "bytes": 2350010,
-      "dimensions": [
-        2048,
-        2048
-      ],
       "sha256": "0199c4b9694452e34fe0aebacde6e4f5e134b43de002512244dec48b414721d0"
     },
     "look/full/fabric-sand-normal.webp": {
       "bytes": 671828,
-      "dimensions": [
-        1024,
-        1024
-      ],
       "sha256": "67ff5db882e765d1857a7eb98668674a8e68b23cee5b3c22c73432229e54e63c"
     },
     "look/full/fabric-sand-rough.webp": {
       "bytes": 91004,
-      "dimensions": [
-        512,
-        512
-      ],
       "sha256": "ce696ae3d9c09cf751ce320ef5e59d42d1b26c6a98959a2e307fd0f2691854bd"
     },
     "look/full/floor-oak-color.webp": {
@@ -155,34 +441,18 @@
     },
     "look/full/light-things.webp": {
       "bytes": 1291388,
-      "dimensions": [
-        2048,
-        2048
-      ],
       "sha256": "48df20664f6c37e7665aed20cae9399c140fe064213f3287cb3d7f6464bd3b29"
     },
     "look/full/linen-white-color.webp": {
       "bytes": 1785512,
-      "dimensions": [
-        2048,
-        2048
-      ],
       "sha256": "ada2bcef7c14517c54cc03edaf2f14b33fe088c17787188bd89bff7fe022f096"
     },
     "look/full/linen-white-normal.webp": {
       "bytes": 617128,
-      "dimensions": [
-        1024,
-        1024
-      ],
       "sha256": "601d01708f4f644716dde6fba874edaeb8565c57552ccf4b0146ac6ca03c53d3"
     },
     "look/full/linen-white-rough.webp": {
       "bytes": 81162,
-      "dimensions": [
-        512,
-        512
-      ],
       "sha256": "fed2a1264b0ea39d9876778515785b501e6001cc4108982c0bba23a168b27e7a"
     },
     "look/full/marble-color.webp": {
@@ -199,26 +469,14 @@
     },
     "look/full/rug-blue-color.webp": {
       "bytes": 240570,
-      "dimensions": [
-        1024,
-        1024
-      ],
       "sha256": "5afe6dc1eaf753b503178f2f06f05fddd26936f3af00730745cfab9d8a510f3d"
     },
     "look/full/rug-blue-normal.webp": {
       "bytes": 376650,
-      "dimensions": [
-        1024,
-        1024
-      ],
       "sha256": "a3138989beed480ecce6775206b438093cbfa0b55971c982cd61abe39f723536"
     },
     "look/full/rug-blue-rough.webp": {
       "bytes": 101352,
-      "dimensions": [
-        512,
-        512
-      ],
       "sha256": "ae0c8128b5b82df55d35e22438f82dbba4b54a622942ae64ee380bf7f96fbe34"
     },
     "look/full/terry-white-color.webp": {
@@ -231,26 +489,14 @@
     },
     "look/full/throw-blue-color.webp": {
       "bytes": 327836,
-      "dimensions": [
-        1024,
-        1024
-      ],
       "sha256": "04629aa1f46ade21dae7e9a8685ae5527a0a1597bad27dbc8464d5ea7c68915f"
     },
     "look/full/throw-blue-normal.webp": {
       "bytes": 554798,
-      "dimensions": [
-        1024,
-        1024
-      ],
       "sha256": "2c73ff6094eaf477b02f59ccf5fdd6df51699a07a2d7f33a0725f98274a380fa"
     },
     "look/full/throw-blue-rough.webp": {
       "bytes": 84998,
-      "dimensions": [
-        512,
-        512
-      ],
       "sha256": "2d600f06a3bdb34b65dccbac8aef36afac5325317c3941e1c5a47dda45925ff0"
     },
     "look/full/tile-floor-color.webp": {
@@ -297,56 +543,152 @@
       "bytes": 50014,
       "sha256": "ee953a454095f78c5617cc0ec0cb8711bb7dd57411b254b6295efc114ac5d56d"
     },
+    "look/light/bed-blue-pillow-color.webp": {
+      "bytes": 347318,
+      "dimensions": [
+        768,
+        768
+      ],
+      "sha256": "f3c71291a30526f4dcee4455b48b1ce2d84876109764ceee812c041ab1891a8f"
+    },
+    "look/light/bed-blue-pillow-normal.webp": {
+      "bytes": 129010,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "0bf49dfc51e09667248148df199a8e650bb89acff6f11eb69950a4a685476527"
+    },
+    "look/light/bed-blue-pillow-rough.webp": {
+      "bytes": 11608,
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "f36a5de364abfa57f02dd6b53d04d90d094127809b27b618fcf0e15622c8b1a3"
+    },
+    "look/light/bed-duvet-edge-color.webp": {
+      "bytes": 70382,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "3b2201bbe8d1ea8f575e7716c3886e361c0eebd07d65bd44976cfe529fbe0b7f"
+    },
+    "look/light/bed-duvet-edge-normal.webp": {
+      "bytes": 10762,
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "b4ccb10a82b5f3d16530b9542ba2005a24aef26b826cc4e8bca136e3dd3377c5"
+    },
+    "look/light/bed-duvet-edge-rough.webp": {
+      "bytes": 12078,
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "fd2459cf6a2f9bbbdc20732ef1cccb1187dbaf45403763db4212141b9cc4b90c"
+    },
+    "look/light/bed-duvet-top-color.webp": {
+      "bytes": 186502,
+      "dimensions": [
+        768,
+        768
+      ],
+      "sha256": "f7e6b91d87340313a8fe79ee73b409ca3dfe02ea59743e2162cd223ae7d9373a"
+    },
+    "look/light/bed-duvet-top-normal.webp": {
+      "bytes": 53402,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "e84164ec6244291c681c6d9a822dea99c567d81acc36522da744c7d3f045f9be"
+    },
+    "look/light/bed-duvet-top-rough.webp": {
+      "bytes": 14034,
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "6d8eddc76e58bc78e105443ed803d1890be5518cb74e3b2016d07bfae17d16e7"
+    },
+    "look/light/bed-runner-color.webp": {
+      "bytes": 154134,
+      "dimensions": [
+        768,
+        768
+      ],
+      "sha256": "20ff367494de29804b0192e696e584bd1480b9f61b435835809502a48a33a4b8"
+    },
+    "look/light/bed-runner-normal.webp": {
+      "bytes": 154278,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "7a445e32cdb0dad7bb81500aa8bdc0d002a0bcb470077d81ef550cd61b0009d8"
+    },
+    "look/light/bed-runner-rough.webp": {
+      "bytes": 19376,
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "0649c38d93f88c95533c32b53602affc8e2cc06e8c566bfd56d4220e94ec8ec7"
+    },
+    "look/light/bed-white-pillow-color.webp": {
+      "bytes": 176014,
+      "dimensions": [
+        768,
+        768
+      ],
+      "sha256": "06a938d91f7293c76d27be12844fe144102327e860fc9d8d94c8c214ba423969"
+    },
+    "look/light/bed-white-pillow-normal.webp": {
+      "bytes": 50384,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "232478d3399eb0f553ed966659b7999545d2ed138137976f50bc86dda48b68f4"
+    },
+    "look/light/bed-white-pillow-rough.webp": {
+      "bytes": 13898,
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "c8481f81ed1d7934fa2455552d9c0bb4c46b3333717d63b0750ef074fec9d5ee"
+    },
     "look/light/curtain-blue-color.webp": {
       "bytes": 141040,
       "sha256": "64dc561d1f1759512a6098c97879ad0d542e86024e207cb88376251cc9857580"
     },
     "look/light/fabric-blue-color.webp": {
       "bytes": 352714,
-      "dimensions": [
-        768,
-        768
-      ],
       "sha256": "182f5638d624ccd94657f6f21aab2f2915f5dc2c3a3b1b7a28dc6e59e8f19237"
     },
     "look/light/fabric-blue-normal.webp": {
       "bytes": 149892,
-      "dimensions": [
-        512,
-        512
-      ],
       "sha256": "a358eb140a82d6c7d48c298e67c233c525fdcd18fc2ea67035fa22af00ae54ad"
     },
     "look/light/fabric-blue-rough.webp": {
       "bytes": 11602,
-      "dimensions": [
-        256,
-        256
-      ],
       "sha256": "0c54ea7bb33f355a7661ea4d69b97c4f5104fd7498b447cc0ee5fbb07616410d"
     },
     "look/light/fabric-sand-color.webp": {
       "bytes": 281908,
-      "dimensions": [
-        768,
-        768
-      ],
       "sha256": "966214e92436650c6378f96e30c0b89e4caa3ad028a5a0b140aa7cdf38830850"
     },
     "look/light/fabric-sand-normal.webp": {
       "bytes": 116300,
-      "dimensions": [
-        512,
-        512
-      ],
       "sha256": "68cf0815b6ee5622208255a95b59e2c54a9104fe949dbed8694a64c494c5bf9c"
     },
     "look/light/fabric-sand-rough.webp": {
       "bytes": 15442,
-      "dimensions": [
-        256,
-        256
-      ],
       "sha256": "b81a4ee8fb101fc7ed66bd6311c05f00ca5e501d6acd133bdcb1cbfc31675bba"
     },
     "look/light/floor-oak-color.webp": {
@@ -363,34 +705,18 @@
     },
     "look/light/light-things.webp": {
       "bytes": 586694,
-      "dimensions": [
-        1024,
-        1024
-      ],
       "sha256": "9283078560b2dd32077da850207bf8d17c84446856065df3e998999953cf3a23"
     },
     "look/light/linen-white-color.webp": {
       "bytes": 224292,
-      "dimensions": [
-        768,
-        768
-      ],
       "sha256": "ee570983c9881420914e88006102a4dd007231985da2abefc36ada01056d7ab4"
     },
     "look/light/linen-white-normal.webp": {
       "bytes": 103996,
-      "dimensions": [
-        512,
-        512
-      ],
       "sha256": "17dc16c291c0bf18c93228ecf846ee2ba5f89ddb2a6fc49a504dd2b76104f72e"
     },
     "look/light/linen-white-rough.webp": {
       "bytes": 12240,
-      "dimensions": [
-        256,
-        256
-      ],
       "sha256": "89e61b3297fc9b8177a2c1fb45e0bb0019eea943abdc72f8f38773101dc58bae"
     },
     "look/light/marble-color.webp": {
@@ -399,26 +725,14 @@
     },
     "look/light/rug-blue-color.webp": {
       "bytes": 161648,
-      "dimensions": [
-        768,
-        768
-      ],
       "sha256": "9a43d355ffc4c641c325123c58121fed001b37f4ac6a95a9d08785c66fef4934"
     },
     "look/light/rug-blue-normal.webp": {
       "bytes": 125578,
-      "dimensions": [
-        512,
-        512
-      ],
       "sha256": "1a1dc09ea8bb160270171b50eaa522056f6fd3a7dc38a6e56390d06f5d1eca3b"
     },
     "look/light/rug-blue-rough.webp": {
       "bytes": 29936,
-      "dimensions": [
-        256,
-        256
-      ],
       "sha256": "1127cd2540d5a4bc5748b07828114399024e82f39d972c08967b651f13f2c815"
     },
     "look/light/terry-white-color.webp": {
@@ -427,26 +741,14 @@
     },
     "look/light/throw-blue-color.webp": {
       "bytes": 151580,
-      "dimensions": [
-        768,
-        768
-      ],
       "sha256": "0ddc59feeb23b93bf99562623f46ad4bc167ff53264a174d46b668e34c8df5b5"
     },
     "look/light/throw-blue-normal.webp": {
       "bytes": 158866,
-      "dimensions": [
-        512,
-        512
-      ],
       "sha256": "55486723eed4d2afd0bf9c2aaec82b028880ce67ed961e7e1376920a678dd0f9"
     },
     "look/light/throw-blue-rough.webp": {
       "bytes": 20088,
-      "dimensions": [
-        256,
-        256
-      ],
       "sha256": "b8e344210bbb43f7f2331b03830fb300753234ce9097ebc6613488e643e39aa4"
     },
     "look/light/tile-floor-color.webp": {
@@ -466,38 +768,26 @@
       "sha256": "9e474ec9777a2091df757993ba2e47a636cd538686c9095db7fe6ddf002f7ce7"
     },
     "look/look.json": {
-      "bytes": 11219,
-      "sha256": "37616006c1d155811bdd4b686f8b3d9ed17f59bcf55e1812ede2d37770dc448d"
+      "bytes": 13711,
+      "sha256": "b05e228e89ceab4dee9aabe08418e30a828f64c504e85ea5e37c09edbea7bdfd"
     },
     "look/model.bin": {
-      "bytes": 541947,
-      "sha256": "6ad3e50c54b1b006c3b9abf4a196703109390571e6e4b9193bf9e8b163b353ed"
+      "bytes": 637772,
+      "sha256": "ea47d255a71790e16facbd34c022df827e0d9018e2bb17c9f761bd1c37531365"
     },
     "map-data.json": {
       "bytes": 77406,
       "sha256": "5f77c9e5c966b492ecd9ae1be0f8e2514f2245049f63a5eaf7645ba836809916"
     }
   },
-  "geometrySHA256": "6ad3e50c54b1b006c3b9abf4a196703109390571e6e4b9193bf9e8b163b353ed",
-  "geometryVerification": "All original packed model bytes unchanged. No model or geometry copied from private T01.",
-  "lighting": {
-    "coveredPixels": 781115,
-    "edgePadPixels": 86529,
-    "fullContinuous": [
-      2048,
-      2048
-    ],
-    "mobileContinuous": [
-      1024,
-      1024
-    ],
-    "noNewRaytrace": true,
-    "oldNativeLightmap": [
-      1024,
-      1024
-    ],
-    "protectedPixels": 1750626,
-    "seconds": 6.673583999974653
+  "geometry": {
+    "decodeRoundtrip": true,
+    "newModelSHA": "ea47d255a71790e16facbd34c022df827e0d9018e2bb17c9f761bd1c37531365",
+    "newVertices": 59892,
+    "oldModelSHA": "6ad3e50c54b1b006c3b9abf4a196703109390571e6e4b9193bf9e8b163b353ed",
+    "oldVertexBuffersPrefixIdentical": true,
+    "oldVertices": 52390,
+    "triangles": 62259
   },
   "materialProvenance": {
     "fabric-blue": {
@@ -702,7 +992,12 @@
     }
   },
   "privacy": "No private apartment model, source photography, unit numbers, pricing, credentials or listings copied.",
-  "release": "2026-12-28-orbi-studio-textile-quality-v3",
+  "release": "2026-12-28-orbi-studio-bed-tailoring-v4",
   "scene": "Independent illustrative sample B; no real apartment or developer drawing.",
-  "updates": "Navy upholstery, white and sand linen, blue runner and pile carpet PBR. Five materials have colour/normal/roughness on full and light. Continuous interpolation of existing B light rays removes stair-stepped shading on upholstery and pillows; full 2048 / mobile 1024 atlas. No new ray tracing or geometry changes."
+  "sofaComparison": {
+    "maxRGBDiff": 1,
+    "pctChannelsChangedOver2": 0.0,
+    "sofaCropRGBMeanAbsDiff": 0.003022875816993464
+  },
+  "updates": "New bed-specific UVs and PBR atlases for pristine hotel duvet, folded top, sewn side hem, pillowcase seams, and hemmed blue runner. Subtle geometric duvet folds up to 20mm; all original bed and furniture vertices retained, only bed-specific copies receive new UVs and bounded displacements. Same triangle count, furniture layout, prior sofa, carpet, colours, public lighting and street view."
 }
