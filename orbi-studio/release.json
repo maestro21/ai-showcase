@@ -1,5 +1,5 @@
 {
-  "baseCommit": "3faf216b67f164e40c197b5b372400ddceec574d",
+  "baseCommit": "c794015e00101789fc6d5c2c70980eeaf5bbe0e5",
   "bedTailoring": {
     "bed-blue-pillow": {
       "physicalSizeMetres": [
@@ -192,6 +192,31 @@
       "sourceMaterial": "linen-white"
     }
   },
+  "bedWeave": {
+    "bluePillowAndRunnerOnly": true,
+    "browserQA": [
+      {
+        "displayedTriangles": 46568,
+        "foreignRequests": 0,
+        "gpuTextureMemoryMiB": 219.33333333333334,
+        "httpErrors": 0,
+        "jsErrors": 0,
+        "mode": "full"
+      },
+      {
+        "displayedTriangles": 41198,
+        "foreignRequests": 0,
+        "gpuTextureMemoryMiB": 83.75,
+        "httpErrors": 0,
+        "jsErrors": 0,
+        "mode": "light"
+      }
+    ],
+    "geometryUnchanged": true,
+    "physicalYarnCrossingMetres": 0.0032,
+    "source": "Poly Haven Rough Linen (CC0), original procedural weave and material processing",
+    "sourceURL": "https://polyhaven.com/a/rough_linen"
+  },
   "browserQA": [
     {
       "gpuTextureMemoryMiB": 219.3333333333334,
@@ -212,35 +237,15 @@
     "look/full/bed-blue-pillow-color.webp",
     "look/full/bed-blue-pillow-normal.webp",
     "look/full/bed-blue-pillow-rough.webp",
-    "look/full/bed-duvet-edge-color.webp",
-    "look/full/bed-duvet-edge-normal.webp",
-    "look/full/bed-duvet-edge-rough.webp",
-    "look/full/bed-duvet-top-color.webp",
-    "look/full/bed-duvet-top-normal.webp",
-    "look/full/bed-duvet-top-rough.webp",
     "look/full/bed-runner-color.webp",
     "look/full/bed-runner-normal.webp",
     "look/full/bed-runner-rough.webp",
-    "look/full/bed-white-pillow-color.webp",
-    "look/full/bed-white-pillow-normal.webp",
-    "look/full/bed-white-pillow-rough.webp",
     "look/light/bed-blue-pillow-color.webp",
     "look/light/bed-blue-pillow-normal.webp",
     "look/light/bed-blue-pillow-rough.webp",
-    "look/light/bed-duvet-edge-color.webp",
-    "look/light/bed-duvet-edge-normal.webp",
-    "look/light/bed-duvet-edge-rough.webp",
-    "look/light/bed-duvet-top-color.webp",
-    "look/light/bed-duvet-top-normal.webp",
-    "look/light/bed-duvet-top-rough.webp",
     "look/light/bed-runner-color.webp",
     "look/light/bed-runner-normal.webp",
-    "look/light/bed-runner-rough.webp",
-    "look/light/bed-white-pillow-color.webp",
-    "look/light/bed-white-pillow-normal.webp",
-    "look/light/bed-white-pillow-rough.webp",
-    "look/look.json",
-    "look/model.bin"
+    "look/light/bed-runner-rough.webp"
   ],
   "files": {
     "LICENSES.txt": {
@@ -268,28 +273,28 @@
       "sha256": "5fcf480a65a5e9452f37636b3b17e7cdefc9efceff6c962e4ebf66d0722321b8"
     },
     "look/full/bed-blue-pillow-color.webp": {
-      "bytes": 604600,
+      "bytes": 561372,
       "dimensions": [
         1024,
         1024
       ],
-      "sha256": "7cdeb7267e6f7f0919d692af2fd68e5ad27fa3d99120222556118f563718642c"
+      "sha256": "28e8e25f9c97dcc2d29b494c5366569649e92e651c949793ba5cc4b147ee08a2"
     },
     "look/full/bed-blue-pillow-normal.webp": {
-      "bytes": 510248,
+      "bytes": 624994,
       "dimensions": [
         1024,
         1024
       ],
-      "sha256": "3d9f39603079c74cadd8abb17637a4dbb09492310c27153778cd05b608b2ebd0"
+      "sha256": "84973dccaefc6c93412a57e616e46c9b0169edd5922a1cad8c3437bddfdad835"
     },
     "look/full/bed-blue-pillow-rough.webp": {
-      "bytes": 45010,
+      "bytes": 58296,
       "dimensions": [
         512,
         512
       ],
-      "sha256": "1fd35853af90eddac2ec5e77c11779826ccdd9cd97d91f02e86b7a944ad66f6c"
+      "sha256": "46b966d5bf7579c755947d7e511e29977b5dd9b97e7cdf3e307cba7b1a8266dd"
     },
     "look/full/bed-duvet-edge-color.webp": {
       "bytes": 303702,
@@ -340,28 +345,28 @@
       "sha256": "1894c8e5f2cbff1b2f39bb908987bee529c73e3518b70a87c13ae21edefebc3e"
     },
     "look/full/bed-runner-color.webp": {
-      "bytes": 1013874,
+      "bytes": 1549084,
       "dimensions": [
         2048,
         2048
       ],
-      "sha256": "eb0dc88dce28180b6b620e1c95ed4c02658251c0fdf033f9df5a69693b134a94"
+      "sha256": "61296966a966829f2017017d55fa03b67affe5c19d5f4b9ce13df49d9b8949b7"
     },
     "look/full/bed-runner-normal.webp": {
-      "bytes": 564882,
+      "bytes": 565178,
       "dimensions": [
         1024,
         1024
       ],
-      "sha256": "3d2a0a5e0d808e0e23fe84dcf28d6e3a8f0f99d7082089133035c04aea3ed901"
+      "sha256": "9c9984d00d810f250a484e9b734252d7ce4937b4ab1367bfb58f7f5def9f36bc"
     },
     "look/full/bed-runner-rough.webp": {
-      "bytes": 77406,
+      "bytes": 80008,
       "dimensions": [
         512,
         512
       ],
-      "sha256": "5a8c2a89036b6731b90d95e2bbf1d3ebed0880c84402dec6db55dbd3342c54a5"
+      "sha256": "8bee22c8a291f6b020bff5cacee3551e15b3194ced7204dccef1dca313120615"
     },
     "look/full/bed-white-pillow-color.webp": {
       "bytes": 318604,
@@ -544,28 +549,28 @@
       "sha256": "ee953a454095f78c5617cc0ec0cb8711bb7dd57411b254b6295efc114ac5d56d"
     },
     "look/light/bed-blue-pillow-color.webp": {
-      "bytes": 347318,
+      "bytes": 319614,
       "dimensions": [
         768,
         768
       ],
-      "sha256": "f3c71291a30526f4dcee4455b48b1ce2d84876109764ceee812c041ab1891a8f"
+      "sha256": "7bacc0e98f238bdc294b56743511968cd2783b08eb65fcc46edb0c16b7a5eb46"
     },
     "look/light/bed-blue-pillow-normal.webp": {
-      "bytes": 129010,
+      "bytes": 136080,
       "dimensions": [
         512,
         512
       ],
-      "sha256": "0bf49dfc51e09667248148df199a8e650bb89acff6f11eb69950a4a685476527"
+      "sha256": "7dbad6cbe186afc085ba7939b21a90eb5752a7ed886719c6ea9c964d39de00b0"
     },
     "look/light/bed-blue-pillow-rough.webp": {
-      "bytes": 11608,
+      "bytes": 15046,
       "dimensions": [
         256,
         256
       ],
-      "sha256": "f36a5de364abfa57f02dd6b53d04d90d094127809b27b618fcf0e15622c8b1a3"
+      "sha256": "ac95198c02caa059d8db6873e1f5a4417f5eeaf0442f1d4638eec4113b2f6dad"
     },
     "look/light/bed-duvet-edge-color.webp": {
       "bytes": 70382,
@@ -616,28 +621,28 @@
       "sha256": "6d8eddc76e58bc78e105443ed803d1890be5518cb74e3b2016d07bfae17d16e7"
     },
     "look/light/bed-runner-color.webp": {
-      "bytes": 154134,
+      "bytes": 224800,
       "dimensions": [
         768,
         768
       ],
-      "sha256": "20ff367494de29804b0192e696e584bd1480b9f61b435835809502a48a33a4b8"
+      "sha256": "372fc1218821721fa354936d3d0ec0364494cb74cf24d0f763d7e686495ce241"
     },
     "look/light/bed-runner-normal.webp": {
-      "bytes": 154278,
+      "bytes": 147544,
       "dimensions": [
         512,
         512
       ],
-      "sha256": "7a445e32cdb0dad7bb81500aa8bdc0d002a0bcb470077d81ef550cd61b0009d8"
+      "sha256": "45939e823adfeac555fd8a1b5fad7a928a0c0b048cf0b4da63332380bfb30d84"
     },
     "look/light/bed-runner-rough.webp": {
-      "bytes": 19376,
+      "bytes": 20522,
       "dimensions": [
         256,
         256
       ],
-      "sha256": "0649c38d93f88c95533c32b53602affc8e2cc06e8c566bfd56d4220e94ec8ec7"
+      "sha256": "f239d362523690bc4e4e2d24a85045fec9a9930d89a300ea792dd14f14b8276c"
     },
     "look/light/bed-white-pillow-color.webp": {
       "bytes": 176014,
@@ -992,12 +997,12 @@
     }
   },
   "privacy": "No private apartment model, source photography, unit numbers, pricing, credentials or listings copied.",
-  "release": "2026-12-28-orbi-studio-bed-tailoring-v4",
+  "release": "2026-12-28-orbi-studio-bedding-weave-v5",
   "scene": "Independent illustrative sample B; no real apartment or developer drawing.",
   "sofaComparison": {
     "maxRGBDiff": 1,
     "pctChannelsChangedOver2": 0.0,
     "sofaCropRGBMeanAbsDiff": 0.003022875816993464
   },
-  "updates": "New bed-specific UVs and PBR atlases for pristine hotel duvet, folded top, sewn side hem, pillowcase seams, and hemmed blue runner. Subtle geometric duvet folds up to 20mm; all original bed and furniture vertices retained, only bed-specific copies receive new UVs and bounded displacements. Same triangle count, furniture layout, prior sofa, carpet, colours, public lighting and street view."
+  "updates": "Bedding-only refined navy bed runner and blue pillow PBR textile detail; CC0 Rough Linen and 3.2mm procedural yarn crossings, palette preserved. Same geometry, layout, sofa, curtains and lighting."
 }
