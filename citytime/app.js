@@ -1,5 +1,6 @@
 // The page: one state (date, view, house, paper, language), everything on the screen is drawn from it.
 import { currentLanguage, date, firstLanguage, has, number, setLanguage, t } from './i18n.js';
+import {loadObjects,objectCard,makeUrl,text as objectText,name as objectName} from './object-photos.js';
 import { createPlan } from './plan.js';
 import { countHouses, erasAt, readHash, stopOf, writeHash } from './status.js';
 
@@ -17,7 +18,7 @@ const h = (name, attributes = {}, ...children) => {
 };
 const outside = (href, text) => h('a', { href, target: '_blank', rel: 'noopener noreferrer' }, text);
 
-let area, state, plan, model = null, modelComing = null;
+let objectIndex,area, state, plan, model = null, modelComing = null;
 const scale = h('li', { class: 'scale', 'aria-hidden': 'true' });
 const houseOf = (id) => area.structures.find((s) => s.structure_id === id) ?? null;
 const addressOf = ({ address }) => t('address.format', { street: t(`street.${address.street}`), house: address.house });
@@ -142,8 +143,13 @@ function render() {
 
   plan.update(state, stop);
   if (model) { $('stage').dataset.shown = model.update(state); model.speak(t('view.model.label', { year })); }
-  const house = houseOf(state.house);
+  const house = houseOf(state.house),lang=currentLanguage(),yearForLink=planned?2030:state.year;
+  const site=objectIndex?.sites.find(s=>s.structureId===house?.structure_id);
   $('side').replaceChildren(house ? houseCard(house) : planned ? worksCard() : startCard());
+  const nav=h('section',{class:'object-card'},h('a',{href:makeUrl('3d',site,yearForLink)},objectText('view3d',lang)),' / ',h('a',{href:makeUrl('map',site,yearForLink)},objectText('viewMap',lang)));
+  if(site)nav.append(objectCard(site,yearForLink,lang,{links:false}));else if(!house)nav.append(h('ul',{},objectIndex?.sites.map(s=>h('li',{},h('a',{href:makeUrl('3d',s,yearForLink)},objectName(s,lang))))??[]));
+  $('side').append(nav);
+  document.querySelector('.georiga-link').href=makeUrl('3d',site,yearForLink);
 }
 
 async function showModel() {
@@ -193,6 +199,7 @@ async function start() {
   const answer = await fetch('data/area.json');
   if (!answer.ok) throw new Error(`HTTP ${answer.status}`);
   area = await answer.json();
+  objectIndex=await loadObjects();
   area.three = (await (await fetch('vendor/three/version.json')).json()).version;
   state = readHash(location.hash, area);
   plan = createPlan($('plan'), area, { onSelect: (id) => select(id), onView: (metres) => { const step = [10, 20, 50, 100].find((n) => n / metres > 56) ?? 100; scale.style.setProperty('--bar', `${step / metres}px`); scale.textContent = t('scale.metres', { n: step }); } });

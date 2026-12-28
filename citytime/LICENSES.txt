@@ -16,3 +16,5 @@ Georeferenced and cropped for this pilot. All detailed source links and attribut
 
 Three.js 0.188.0 MIT license in vendor/three/LICENSE.
 CityTime public exhibit is an independent demonstration. No official endorsement, no private property listing or individual resident data.
+
+Object photo records: data/objects.json specifies per-file source, photographer/credit, rights statement, licence URL, SHA-256, date and archival/AI classification. Public-domain 19th/early 20th-century originals and period prints, unchanged 1943 Bundesarchiv scan CC BY-SA 3.0 Germany, and one previously published AI study from public-domain source. The study is an interpretation, not historical evidence. No external photos with uncertain rights copied. Links to official sources and private-image-free archive references are not mirrored. Scenario markers are district-level, not construction footprints.

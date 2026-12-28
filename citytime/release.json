@@ -1,48 +1,18 @@
 {
   "schema": 1,
   "date": "2026-12-28",
-  "scope": "Static public CityTime: official open-data geometry and historical pilot; raw/private source files excluded.",
-  "sourceLicense": "CC BY 4.0 and Public Domain Mark; see LICENSES.txt",
+  "scope": "Static unified CityTime: official open-data geometry and historical pilot, public licensed site photos and linked source evidence; future scenario not as-built geometry.",
+  "sourceLicense": "GEO RIGA CC BY 4.0, historical plan/public-domain files, rights and attribution per object photo record (PD / CC BY-SA 3.0 DE); see LICENSES.txt.",
   "files": [
     {
-      "file": "icon.svg",
-      "bytes": 244,
-      "sha256": "4fd0180a31f7bab5f672be01a62228f8294e8ff0426b46d559e7b4802cb072c0"
-    },
-    {
-      "file": "i18n.js",
-      "bytes": 1879,
-      "sha256": "6445bfcebd856450c6ddc9cb0e3b493dd461fc664a57ff1c74be3fd57da64f85"
-    },
-    {
-      "file": "status.js",
-      "bytes": 3368,
-      "sha256": "4e134dc82d847525648b89bfb2fee36e84e73f9c17c45535de71bedb9a4cea22"
-    },
-    {
-      "file": "plan.js",
-      "bytes": 10777,
-      "sha256": "18e2fbe5951fe0c1b6e0f6532d9aaf42418d909fb17fa54b017c2f82be0b2d70"
-    },
-    {
-      "file": "model.js",
-      "bytes": 9715,
-      "sha256": "ceeb2df778872de51f8013492c5b985a88afed630918b32528945c55a5f8b483"
+      "file": "LICENSES.txt",
+      "bytes": 2443,
+      "sha256": "38929e779a6d3ae5edd5723df3a6c644c48307a793736bb79cbb16f747dae0ee"
     },
     {
       "file": "app.js",
-      "bytes": 15432,
-      "sha256": "e9d661b837399f02a27d245b50ac971a8dc7107d3a85f31a9115b03bb28c37e5"
-    },
-    {
-      "file": "style.css",
-      "bytes": 14573,
-      "sha256": "8d0ab9c841cca83214589032bb993af2af9179f864d53b9be2500396233f5e82"
-    },
-    {
-      "file": "index.html",
-      "bytes": 3399,
-      "sha256": "22d3a462ea214febacd920aecd5537a69c80d5f2fff5d7db54d81464f696e83a"
+      "bytes": 16235,
+      "sha256": "9a20416095de673719a0f789b40bd2cd0371a8660ff3bd027175ff6ec63a347a"
     },
     {
       "file": "data/area.glb",
@@ -50,499 +20,9 @@
       "sha256": "b4f493376c7009d3fceca8b2f073a0afcc8c6efa1628459e9424652edd80880b"
     },
     {
-      "file": "data/plan-1864.webp",
-      "bytes": 117986,
-      "sha256": "ea7870fc41ccc0f440aac9c6133b58af3204eb601ac89de30113a8dfce086d95"
-    },
-    {
-      "file": "data/outlines.geojson",
-      "bytes": 68815,
-      "sha256": "41ad5ecc03e906b7032e561cb9ac64170d227b0187c423c794b2138baa4f697d"
-    },
-    {
       "file": "data/area.json",
       "bytes": 273722,
       "sha256": "100ccae77ca143f15cd1f7920295aff473fd1ad005938c12506cb46ea58f6257"
-    },
-    {
-      "file": "data/georiga/manifest.json",
-      "bytes": 1611560,
-      "sha256": "66c6e7958219d6edc526f12025d35a02b44bc6b7bea3fe3f000030b41af7e867"
-    },
-    {
-      "file": "data/georiga/catalog.json",
-      "bytes": 87669,
-      "sha256": "1c519f53a6400f5656a45c8d906ed6e483711aea3af97a313f0bc89f0d7bc16b"
-    },
-    {
-      "file": "data/georiga/boundaries.json",
-      "bytes": 62192,
-      "sha256": "3967454d93ef92e44c32c1974b97b3a6c41463ae5ab985bca30cd3d06ff2a048"
-    },
-    {
-      "file": "data/georiga/centrs/-1_0.glb",
-      "bytes": 39048,
-      "sha256": "f34d8ea647e8eb9d07d1930b55d37de799803a637418e43a9962258bc8d81d39"
-    },
-    {
-      "file": "data/georiga/centrs/-1_1.glb",
-      "bytes": 320616,
-      "sha256": "6f5f2b367f9c597f2c704780e8b935a1ad8063bfdd3fb586f205b094efaaf7c6"
-    },
-    {
-      "file": "data/georiga/centrs/-1_2.glb",
-      "bytes": 89612,
-      "sha256": "69746411814a3c1d3c4b45375820780d3d3cb5b2cc6acc634eaf0e65b7ac2bb1"
-    },
-    {
-      "file": "data/georiga/centrs/-1_3.glb",
-      "bytes": 580584,
-      "sha256": "91f45f754f9b32a8883ff7d7fe43251f8791553d2421b8bd502835102b204ec6"
-    },
-    {
-      "file": "data/georiga/centrs/-1_4.glb",
-      "bytes": 402348,
-      "sha256": "893cc695ba7f336941dc89014ef7285305735a375f5085e44e8392a22037db5a"
-    },
-    {
-      "file": "data/georiga/centrs/-1_5.glb",
-      "bytes": 3168,
-      "sha256": "88eb6bd09421cb9ff1188b8592df538828669db9cf82195566bff1a0b4f8cd6e"
-    },
-    {
-      "file": "data/georiga/centrs/-2_0.glb",
-      "bytes": 176736,
-      "sha256": "29479bb7abb6f8faec6ab62924ed849ad4d8d41e47ebab05fd5982a14e1e4113"
-    },
-    {
-      "file": "data/georiga/centrs/-2_1.glb",
-      "bytes": 239316,
-      "sha256": "258f98ce07e5e26f8285ac07ec717bab42d946982e25a9bae23b1da757d07585"
-    },
-    {
-      "file": "data/georiga/centrs/-2_2.glb",
-      "bytes": 27584,
-      "sha256": "f8adbc4644dcaf484dbcab35c5c3e2177c95da03fbb2c4b18473c75cb1887008"
-    },
-    {
-      "file": "data/georiga/centrs/-2_3.glb",
-      "bytes": 459412,
-      "sha256": "f9971eb25ca77c0fa4e4585cbe40267f729df07d904746bd2f5f8fb24315ce8a"
-    },
-    {
-      "file": "data/georiga/centrs/-2_4.glb",
-      "bytes": 545240,
-      "sha256": "6f8b00835938db87099079a67fb325e0991e379aef45255eb3907e9dfc055e46"
-    },
-    {
-      "file": "data/georiga/centrs/-2_5.glb",
-      "bytes": 19852,
-      "sha256": "f64f7879fd9f224b2562a0e731a6fa0d032050c2ee74b7ec4df0d1ac2db54c63"
-    },
-    {
-      "file": "data/georiga/centrs/-3_0.glb",
-      "bytes": 47300,
-      "sha256": "7b89933d9f4a5db83e51f3abec19d99ea8389e010d8dde830f0f5974a23f4631"
-    },
-    {
-      "file": "data/georiga/centrs/-3_1.glb",
-      "bytes": 162928,
-      "sha256": "87fc55c0dd08805da2807086f7eecc870dd842e70997781b659101dfe7f3d7f6"
-    },
-    {
-      "file": "data/georiga/centrs/-3_2.glb",
-      "bytes": 55488,
-      "sha256": "696f616d78f190ad813fef9807187d2fe0080f497819be5643c2106f6770284e"
-    },
-    {
-      "file": "data/georiga/centrs/-3_3.glb",
-      "bytes": 196712,
-      "sha256": "7ee4299758eff4ebf7653f7048068e5f2fecf04426db399d2a732669e5352267"
-    },
-    {
-      "file": "data/georiga/centrs/-3_4.glb",
-      "bytes": 116428,
-      "sha256": "ad7df143625c80912e95d7b0b7698f1967fb21cf0e5e69e4d87400cab54c4b6a"
-    },
-    {
-      "file": "data/georiga/centrs/0_-1.glb",
-      "bytes": 4948,
-      "sha256": "c0c5094a4804ac5a59f2a99ca968ca7e6699a138994ae57d5a883b26c44abd4b"
-    },
-    {
-      "file": "data/georiga/centrs/0_0.glb",
-      "bytes": 65560,
-      "sha256": "5ca2e1a76f286e41df398f4a41374c9787ebe1b6268039eb73bfeef47ca30cf9"
-    },
-    {
-      "file": "data/georiga/centrs/0_1.glb",
-      "bytes": 268612,
-      "sha256": "8cbc9dc60a1386dcedc1a78a3bc9802b485639053f71cc7092a877637d8896cd"
-    },
-    {
-      "file": "data/georiga/centrs/0_2.glb",
-      "bytes": 486632,
-      "sha256": "07346f56da478e91c43327e26dc11353e854ca99b17453bbdde48081e0fa64ef"
-    },
-    {
-      "file": "data/georiga/centrs/0_3.glb",
-      "bytes": 471460,
-      "sha256": "5f3d180f0594363d40801a95c958c8cbecc258667606a681c0cc1d907fec3877"
-    },
-    {
-      "file": "data/georiga/centrs/0_4.glb",
-      "bytes": 326696,
-      "sha256": "9b51ed136072cf9204e2ece1aab1ed98f785c52debd6686b42d7fd90bc5492ef"
-    },
-    {
-      "file": "data/georiga/centrs/1_-1.glb",
-      "bytes": 188568,
-      "sha256": "803a8470f9406a0fb129adc29046580ac00d2ce48b26e2c4e6114b97a873daaf"
-    },
-    {
-      "file": "data/georiga/centrs/1_-2.glb",
-      "bytes": 88104,
-      "sha256": "4609b45585ed6bb2c1aaf9766f5b32d23fac25f87675da4f8eec6c992ed2a7cb"
-    },
-    {
-      "file": "data/georiga/centrs/1_0.glb",
-      "bytes": 451120,
-      "sha256": "86f1899a182a006b30b4c25207abec2c5f140c9b296821b7e5eacafca660658a"
-    },
-    {
-      "file": "data/georiga/centrs/1_1.glb",
-      "bytes": 338512,
-      "sha256": "ac7a5e431aecabb30d9db08e14eb4feecc8b314f54a3b60eea0f5040a2b1d872"
-    },
-    {
-      "file": "data/georiga/centrs/1_2.glb",
-      "bytes": 666336,
-      "sha256": "bdbb1b0b8a2eca421eee0e1122d49f9037263078e958448c66881004b173fbf6"
-    },
-    {
-      "file": "data/georiga/centrs/1_3.glb",
-      "bytes": 401824,
-      "sha256": "a3cd10908fdf0defdb7ab267dcc3f6b089ce967fb4c8a50eeaade82a6bed5bb3"
-    },
-    {
-      "file": "data/georiga/centrs/1_4.glb",
-      "bytes": 110412,
-      "sha256": "3ad2266adc41c85b7349e2e79e6849ae20decb916c9065dccc93bcee44f30c7d"
-    },
-    {
-      "file": "data/georiga/centrs/2_-1.glb",
-      "bytes": 329464,
-      "sha256": "cbb1944e0ebe383e634f04e02c67121308b799b08ca36c34aff65739ccf999f7"
-    },
-    {
-      "file": "data/georiga/centrs/2_-2.glb",
-      "bytes": 197120,
-      "sha256": "9a852d09b040685c8f93fea2282d4793189f214d027840c4f60e988b27ae54ca"
-    },
-    {
-      "file": "data/georiga/centrs/2_-3.glb",
-      "bytes": 5232,
-      "sha256": "982fe38fd445bbb7340bc9f02c4c103b08f9617054dd63e826f524d8d3ca606b"
-    },
-    {
-      "file": "data/georiga/centrs/2_0.glb",
-      "bytes": 322124,
-      "sha256": "3ce9ee9a10e3182c47418e9b70e5f1488d5afa07f3cb042245aa2d21cdc300dc"
-    },
-    {
-      "file": "data/georiga/centrs/2_1.glb",
-      "bytes": 529152,
-      "sha256": "74ce94d252247a0d98ea23b42f8ddbdbaa955280d5672c4f6362ec711305e81f"
-    },
-    {
-      "file": "data/georiga/centrs/2_2.glb",
-      "bytes": 689224,
-      "sha256": "298e355358c1d870ed0c925ff1f01699bdaa3a9fcb06d161fdf63d8841c34e4a"
-    },
-    {
-      "file": "data/georiga/centrs/2_3.glb",
-      "bytes": 456076,
-      "sha256": "eb90c6b26cf52e54ac681b483e17a40a44ebbdb4b81bc48f57f4d042ff1ab314"
-    },
-    {
-      "file": "data/georiga/centrs/2_4.glb",
-      "bytes": 92708,
-      "sha256": "15754cc44797620a1a5fcfa497b10a8270e45368174ccb42acfbeb2f87aa6e02"
-    },
-    {
-      "file": "data/georiga/centrs/2_5.glb",
-      "bytes": 37424,
-      "sha256": "7ce627b66dcb5447d5e87bdb8b3dcdd9cad66e59d598bbec68e37302e7cce0ea"
-    },
-    {
-      "file": "data/georiga/centrs/3_-1.glb",
-      "bytes": 780912,
-      "sha256": "335aa224fa57459c63e63308b2471573519d237fefad541aacb8bf7690d74e45"
-    },
-    {
-      "file": "data/georiga/centrs/3_-2.glb",
-      "bytes": 301324,
-      "sha256": "5e631e7f1d1dcace8fe2cc7c6eb522249d16d5aaaf89f2bf40f0767cfe1745cc"
-    },
-    {
-      "file": "data/georiga/centrs/3_0.glb",
-      "bytes": 476680,
-      "sha256": "fbfde6a4173e425bc81b543ae738e1d9dabedbf69655ac20c4e5a9bb75202642"
-    },
-    {
-      "file": "data/georiga/centrs/3_1.glb",
-      "bytes": 631624,
-      "sha256": "e868baf43bc29416adb5778decae280524c7a82ec7c7a1b99a0c1e8e5880afcb"
-    },
-    {
-      "file": "data/georiga/centrs/3_2.glb",
-      "bytes": 676192,
-      "sha256": "ff330d22734fae429d3966a33509e36021b2033bf340c55c1a859ac1392a4c59"
-    },
-    {
-      "file": "data/georiga/centrs/3_3.glb",
-      "bytes": 600956,
-      "sha256": "53eee5befa856db4d0524d345850c788702561458152e8e52787ebe7e0144ba3"
-    },
-    {
-      "file": "data/georiga/centrs/3_4.glb",
-      "bytes": 259444,
-      "sha256": "4d5d12f71b9e634024e145b7fd04c5402527bc0c15eb9cc18757991de9bc7cc6"
-    },
-    {
-      "file": "data/georiga/centrs/3_5.glb",
-      "bytes": 186016,
-      "sha256": "52f5782c5e59e645bf985b52763316e9adddd7c25c16e0ddc5d4d468a750ad2c"
-    },
-    {
-      "file": "data/georiga/centrs/3_6.glb",
-      "bytes": 41336,
-      "sha256": "4d1c979d754c6e3479daff5dad9194d7802da71c404c46682e5e4ed7584e3934"
-    },
-    {
-      "file": "data/georiga/centrs/4_-1.glb",
-      "bytes": 41760,
-      "sha256": "799d08ec6164709beaf8571d3e676e3222467bded1f3b2eea6f5d6a111dd779f"
-    },
-    {
-      "file": "data/georiga/centrs/4_-2.glb",
-      "bytes": 2424,
-      "sha256": "89bc4eb922ca7b5ca6ca6ffb7868389fc72141195afb444b5ea7cb34cd1f090e"
-    },
-    {
-      "file": "data/georiga/centrs/4_0.glb",
-      "bytes": 409868,
-      "sha256": "fdf8536464a2ec3735743653e034b53bf8d4918ed2db631c48c153e0ac3c8faa"
-    },
-    {
-      "file": "data/georiga/centrs/4_1.glb",
-      "bytes": 555952,
-      "sha256": "8ce13e4b34ac2e9a9c0b55196b82c1363f583aef8464ccdaa183fdea55090d86"
-    },
-    {
-      "file": "data/georiga/centrs/4_2.glb",
-      "bytes": 464804,
-      "sha256": "07b88cc46561416aadf7d0f7c8c2e6ffb4237c97551460dd2e437f490f9c0cc2"
-    },
-    {
-      "file": "data/georiga/centrs/4_3.glb",
-      "bytes": 292584,
-      "sha256": "3a09ad45ddac35e2555c3426d38e26b305c316e89a781a521a6b5e6dde9e2ae0"
-    },
-    {
-      "file": "data/georiga/centrs/4_4.glb",
-      "bytes": 250196,
-      "sha256": "6846731fab397395bab288b5e8d160c7d75679f7797826f76deac57fc8bc3dbb"
-    },
-    {
-      "file": "data/georiga/centrs/4_5.glb",
-      "bytes": 275528,
-      "sha256": "b3da1be87e521ba1cfbce01ce48f7e6209c43b722dc78c3c819cc8ae6382dc30"
-    },
-    {
-      "file": "data/georiga/centrs/4_6.glb",
-      "bytes": 104892,
-      "sha256": "c3b0a7ecec408b044f62effd209597b8ec9698ca52df09ce4bac0387e3e7a121"
-    },
-    {
-      "file": "data/georiga/centrs/4_7.glb",
-      "bytes": 18636,
-      "sha256": "b0acf512adcff8d31ef9dae2b02e7f4fc9749e559cbcefcc5ebe8bbfe672e60d"
-    },
-    {
-      "file": "data/georiga/centrs/4_8.glb",
-      "bytes": 28408,
-      "sha256": "5e610afb66b39a7679117af416ec27fdd82ae0bd28aa71bea7c808ee83247444"
-    },
-    {
-      "file": "data/georiga/centrs/5_0.glb",
-      "bytes": 53800,
-      "sha256": "564472e9c91f5cebe954d541bad20c6655b204d96b63fc78474a2e12818e83ea"
-    },
-    {
-      "file": "data/georiga/centrs/5_1.glb",
-      "bytes": 386872,
-      "sha256": "b6c56e7c64b116a0ba4e7dd8877d9e44b24aff52617b414584ecd6ae196b34ca"
-    },
-    {
-      "file": "data/georiga/centrs/5_2.glb",
-      "bytes": 422676,
-      "sha256": "f53b3cb4efeaa0ff76360f0dc3c926959df7e9e1388a2fb924cd8ffe77657a70"
-    },
-    {
-      "file": "data/georiga/centrs/5_3.glb",
-      "bytes": 344464,
-      "sha256": "deaaa7837cd40c87ff07ba1fe8410406365135e4c75abb01428eaba61b0284f5"
-    },
-    {
-      "file": "data/georiga/centrs/5_4.glb",
-      "bytes": 353240,
-      "sha256": "6fd602c15675c53c6e6abdc87981678b08a6665c3f3c2550f43adb786ba5b424"
-    },
-    {
-      "file": "data/georiga/centrs/5_5.glb",
-      "bytes": 228976,
-      "sha256": "6f0aaa21a9ef14cd9835d425a425f1aa31b9898c09cd1fe751208eac0d771a69"
-    },
-    {
-      "file": "data/georiga/centrs/5_6.glb",
-      "bytes": 181072,
-      "sha256": "e4130f503380b481f82c459ed939c8f6890bc3a381042378713379149477eaff"
-    },
-    {
-      "file": "data/georiga/centrs/5_7.glb",
-      "bytes": 50828,
-      "sha256": "2f0813c98c7b99bc5a46ebbbce940002f8c5a58325392dcd851e16836e207432"
-    },
-    {
-      "file": "data/georiga/centrs/5_8.glb",
-      "bytes": 40748,
-      "sha256": "0f358d9b89384be0c18eb91d97bf9d28b992ac3fb472e65c15c980c2f2d78d56"
-    },
-    {
-      "file": "data/georiga/centrs/6_1.glb",
-      "bytes": 83320,
-      "sha256": "9515f62444927ae773f4acc41fb1071f18d7c6646daf9e8dadbfdb467bd04230"
-    },
-    {
-      "file": "data/georiga/centrs/6_2.glb",
-      "bytes": 304976,
-      "sha256": "6dca399b02695a6f7c13764cd6be0861b36a6bc5932896c4e15c51b931d39249"
-    },
-    {
-      "file": "data/georiga/centrs/6_3.glb",
-      "bytes": 143772,
-      "sha256": "df381480348a78694686a56590f5bdeb05e9aec8449871de8062f357f20d4a98"
-    },
-    {
-      "file": "data/georiga/centrs/6_4.glb",
-      "bytes": 287176,
-      "sha256": "4210b8ccaeb626be31cf414f90598531a38e395a75fa15d567621f7e23de234a"
-    },
-    {
-      "file": "data/georiga/centrs/6_5.glb",
-      "bytes": 190572,
-      "sha256": "88ed1747795a281a1979ef95210eeed46552bd7a16b01e741909d74e363c68f0"
-    },
-    {
-      "file": "data/georiga/centrs/6_6.glb",
-      "bytes": 12924,
-      "sha256": "7655e25b8232fe5a5c9d31b1ce2ee8c37965bf4995b2786e462d2d4bcede87aa"
-    },
-    {
-      "file": "data/georiga/centrs/7_2.glb",
-      "bytes": 46264,
-      "sha256": "ed43ea73dcd6d7815ecb95ff4a07870bbc3146345869f84a53e8dd67d551cf80"
-    },
-    {
-      "file": "data/georiga/centrs/7_3.glb",
-      "bytes": 290176,
-      "sha256": "e80330852a8d6c3d54f1f67207db348dcf9f2c591750dd581c87165c3a97a9a3"
-    },
-    {
-      "file": "data/georiga/centrs/7_4.glb",
-      "bytes": 175456,
-      "sha256": "47f401cb3693adc21cfa3c11512a5f9f842ff418d2b54d7e1bc666e4cb31e85a"
-    },
-    {
-      "file": "data/georiga/centrs/7_5.glb",
-      "bytes": 5824,
-      "sha256": "2c686e0f6e21e887a3833acf09c6a86b4225d80353771bc3c4584d85926038df"
-    },
-    {
-      "file": "data/georiga/centrs/8_3.glb",
-      "bytes": 23676,
-      "sha256": "756cc156973addf3bed877a74b274c7eaaea145424984c1abde5b979893ac46e"
-    },
-    {
-      "file": "data/georiga/vecpilseta/-1_-1.glb",
-      "bytes": 885892,
-      "sha256": "4ba7111762c078901f8ff09102b9f8a54e38f78897e50cec631772d8dcf27e32"
-    },
-    {
-      "file": "data/georiga/vecpilseta/-1_-2.glb",
-      "bytes": 799664,
-      "sha256": "16d6acc0c8db0c1279afee53d1d78275adce5b1bdc5db4208155ef389e940d8e"
-    },
-    {
-      "file": "data/georiga/vecpilseta/-1_-3.glb",
-      "bytes": 346836,
-      "sha256": "668c3e964e448e52fd5cdd8137d6d64a1d0304f6caa159c684254388d240a176"
-    },
-    {
-      "file": "data/georiga/vecpilseta/-1_0.glb",
-      "bytes": 342908,
-      "sha256": "d2178f29f8d355dd48875a8c55c01362880a675b6195ccb9c0fe4c14f72fb861"
-    },
-    {
-      "file": "data/georiga/vecpilseta/-2_-1.glb",
-      "bytes": 1146372,
-      "sha256": "71b137ee243c03032a04767653e54a07868548d27fedfd285f5e64225dc33634"
-    },
-    {
-      "file": "data/georiga/vecpilseta/-2_-2.glb",
-      "bytes": 210852,
-      "sha256": "190511ccded65b1df32d900b774336337063056e70599611c77593ce9ecb6083"
-    },
-    {
-      "file": "data/georiga/vecpilseta/-2_0.glb",
-      "bytes": 91412,
-      "sha256": "5bb2f9851d564031507d186799e01f1bcef030bb44fd627d1ee1342a61841b33"
-    },
-    {
-      "file": "data/georiga/vecpilseta/-3_-1.glb",
-      "bytes": 3648,
-      "sha256": "9f0b341ef3fde7d0de88689348464ce939f20a809d652c74da24d23a150f5a69"
-    },
-    {
-      "file": "data/georiga/vecpilseta/0_-1.glb",
-      "bytes": 657144,
-      "sha256": "d8fdbf12eac246d0f5110571cb97e0480635f919f1f353ad61710b644edc0f7b"
-    },
-    {
-      "file": "data/georiga/vecpilseta/0_-2.glb",
-      "bytes": 1446300,
-      "sha256": "7e2dfdf2c6bbf93143e971309105a77234329d18cdffcd6e99da87152076d8cc"
-    },
-    {
-      "file": "data/georiga/vecpilseta/0_-3.glb",
-      "bytes": 633296,
-      "sha256": "e0fb45cd1a0f3a2b7b80f990e337f6d5e10ccc0cca480e0baf3b9039dfe43465"
-    },
-    {
-      "file": "data/georiga/vecpilseta/0_0.glb",
-      "bytes": 7872,
-      "sha256": "f2728f2faedba368bea6f8e991c75b646c4842dbfa7529af59d7c8b75ffb8fb2"
-    },
-    {
-      "file": "data/georiga/vecpilseta/1_-2.glb",
-      "bytes": 199076,
-      "sha256": "81c5129684fd43fa025e54ae40f27899083fdf5eb03a69e545d5e0dbea9f113e"
-    },
-    {
-      "file": "data/georiga/vecpilseta/1_-3.glb",
-      "bytes": 58080,
-      "sha256": "c8d4f50e8addcde071c0a9284ab4acdfcf8f10b21c8818fe6f33bcd26841199b"
     },
     {
       "file": "data/georiga/agenskalns/-10_-1.glb",
@@ -2670,6 +2150,11 @@
       "sha256": "48fab7a764cab60fe272f45ad37b49fe0217348991af2f3b9b68a1fb71eac838"
     },
     {
+      "file": "data/georiga/boundaries.json",
+      "bytes": 62192,
+      "sha256": "3967454d93ef92e44c32c1974b97b3a6c41463ae5ab985bca30cd3d06ff2a048"
+    },
+    {
       "file": "data/georiga/brasa/10_7.glb",
       "bytes": 31664,
       "sha256": "e913fb4f9bcc0fad921c1a5ade2abf513ed35bee787df35d6a321ef82f439ee5"
@@ -3408,6 +2893,406 @@
       "file": "data/georiga/bulli/-42_22.glb",
       "bytes": 2552,
       "sha256": "fdb8b3e63ecd26a0b5b2685534bfd8930f6506e045792fb539639dfd40453b9e"
+    },
+    {
+      "file": "data/georiga/catalog.json",
+      "bytes": 87669,
+      "sha256": "1c519f53a6400f5656a45c8d906ed6e483711aea3af97a313f0bc89f0d7bc16b"
+    },
+    {
+      "file": "data/georiga/centrs/-1_0.glb",
+      "bytes": 39048,
+      "sha256": "f34d8ea647e8eb9d07d1930b55d37de799803a637418e43a9962258bc8d81d39"
+    },
+    {
+      "file": "data/georiga/centrs/-1_1.glb",
+      "bytes": 320616,
+      "sha256": "6f5f2b367f9c597f2c704780e8b935a1ad8063bfdd3fb586f205b094efaaf7c6"
+    },
+    {
+      "file": "data/georiga/centrs/-1_2.glb",
+      "bytes": 89612,
+      "sha256": "69746411814a3c1d3c4b45375820780d3d3cb5b2cc6acc634eaf0e65b7ac2bb1"
+    },
+    {
+      "file": "data/georiga/centrs/-1_3.glb",
+      "bytes": 580584,
+      "sha256": "91f45f754f9b32a8883ff7d7fe43251f8791553d2421b8bd502835102b204ec6"
+    },
+    {
+      "file": "data/georiga/centrs/-1_4.glb",
+      "bytes": 402348,
+      "sha256": "893cc695ba7f336941dc89014ef7285305735a375f5085e44e8392a22037db5a"
+    },
+    {
+      "file": "data/georiga/centrs/-1_5.glb",
+      "bytes": 3168,
+      "sha256": "88eb6bd09421cb9ff1188b8592df538828669db9cf82195566bff1a0b4f8cd6e"
+    },
+    {
+      "file": "data/georiga/centrs/-2_0.glb",
+      "bytes": 176736,
+      "sha256": "29479bb7abb6f8faec6ab62924ed849ad4d8d41e47ebab05fd5982a14e1e4113"
+    },
+    {
+      "file": "data/georiga/centrs/-2_1.glb",
+      "bytes": 239316,
+      "sha256": "258f98ce07e5e26f8285ac07ec717bab42d946982e25a9bae23b1da757d07585"
+    },
+    {
+      "file": "data/georiga/centrs/-2_2.glb",
+      "bytes": 27584,
+      "sha256": "f8adbc4644dcaf484dbcab35c5c3e2177c95da03fbb2c4b18473c75cb1887008"
+    },
+    {
+      "file": "data/georiga/centrs/-2_3.glb",
+      "bytes": 459412,
+      "sha256": "f9971eb25ca77c0fa4e4585cbe40267f729df07d904746bd2f5f8fb24315ce8a"
+    },
+    {
+      "file": "data/georiga/centrs/-2_4.glb",
+      "bytes": 545240,
+      "sha256": "6f8b00835938db87099079a67fb325e0991e379aef45255eb3907e9dfc055e46"
+    },
+    {
+      "file": "data/georiga/centrs/-2_5.glb",
+      "bytes": 19852,
+      "sha256": "f64f7879fd9f224b2562a0e731a6fa0d032050c2ee74b7ec4df0d1ac2db54c63"
+    },
+    {
+      "file": "data/georiga/centrs/-3_0.glb",
+      "bytes": 47300,
+      "sha256": "7b89933d9f4a5db83e51f3abec19d99ea8389e010d8dde830f0f5974a23f4631"
+    },
+    {
+      "file": "data/georiga/centrs/-3_1.glb",
+      "bytes": 162928,
+      "sha256": "87fc55c0dd08805da2807086f7eecc870dd842e70997781b659101dfe7f3d7f6"
+    },
+    {
+      "file": "data/georiga/centrs/-3_2.glb",
+      "bytes": 55488,
+      "sha256": "696f616d78f190ad813fef9807187d2fe0080f497819be5643c2106f6770284e"
+    },
+    {
+      "file": "data/georiga/centrs/-3_3.glb",
+      "bytes": 196712,
+      "sha256": "7ee4299758eff4ebf7653f7048068e5f2fecf04426db399d2a732669e5352267"
+    },
+    {
+      "file": "data/georiga/centrs/-3_4.glb",
+      "bytes": 116428,
+      "sha256": "ad7df143625c80912e95d7b0b7698f1967fb21cf0e5e69e4d87400cab54c4b6a"
+    },
+    {
+      "file": "data/georiga/centrs/0_-1.glb",
+      "bytes": 4948,
+      "sha256": "c0c5094a4804ac5a59f2a99ca968ca7e6699a138994ae57d5a883b26c44abd4b"
+    },
+    {
+      "file": "data/georiga/centrs/0_0.glb",
+      "bytes": 65560,
+      "sha256": "5ca2e1a76f286e41df398f4a41374c9787ebe1b6268039eb73bfeef47ca30cf9"
+    },
+    {
+      "file": "data/georiga/centrs/0_1.glb",
+      "bytes": 268612,
+      "sha256": "8cbc9dc60a1386dcedc1a78a3bc9802b485639053f71cc7092a877637d8896cd"
+    },
+    {
+      "file": "data/georiga/centrs/0_2.glb",
+      "bytes": 486632,
+      "sha256": "07346f56da478e91c43327e26dc11353e854ca99b17453bbdde48081e0fa64ef"
+    },
+    {
+      "file": "data/georiga/centrs/0_3.glb",
+      "bytes": 471460,
+      "sha256": "5f3d180f0594363d40801a95c958c8cbecc258667606a681c0cc1d907fec3877"
+    },
+    {
+      "file": "data/georiga/centrs/0_4.glb",
+      "bytes": 326696,
+      "sha256": "9b51ed136072cf9204e2ece1aab1ed98f785c52debd6686b42d7fd90bc5492ef"
+    },
+    {
+      "file": "data/georiga/centrs/1_-1.glb",
+      "bytes": 188568,
+      "sha256": "803a8470f9406a0fb129adc29046580ac00d2ce48b26e2c4e6114b97a873daaf"
+    },
+    {
+      "file": "data/georiga/centrs/1_-2.glb",
+      "bytes": 88104,
+      "sha256": "4609b45585ed6bb2c1aaf9766f5b32d23fac25f87675da4f8eec6c992ed2a7cb"
+    },
+    {
+      "file": "data/georiga/centrs/1_0.glb",
+      "bytes": 451120,
+      "sha256": "86f1899a182a006b30b4c25207abec2c5f140c9b296821b7e5eacafca660658a"
+    },
+    {
+      "file": "data/georiga/centrs/1_1.glb",
+      "bytes": 338512,
+      "sha256": "ac7a5e431aecabb30d9db08e14eb4feecc8b314f54a3b60eea0f5040a2b1d872"
+    },
+    {
+      "file": "data/georiga/centrs/1_2.glb",
+      "bytes": 666336,
+      "sha256": "bdbb1b0b8a2eca421eee0e1122d49f9037263078e958448c66881004b173fbf6"
+    },
+    {
+      "file": "data/georiga/centrs/1_3.glb",
+      "bytes": 401824,
+      "sha256": "a3cd10908fdf0defdb7ab267dcc3f6b089ce967fb4c8a50eeaade82a6bed5bb3"
+    },
+    {
+      "file": "data/georiga/centrs/1_4.glb",
+      "bytes": 110412,
+      "sha256": "3ad2266adc41c85b7349e2e79e6849ae20decb916c9065dccc93bcee44f30c7d"
+    },
+    {
+      "file": "data/georiga/centrs/2_-1.glb",
+      "bytes": 329464,
+      "sha256": "cbb1944e0ebe383e634f04e02c67121308b799b08ca36c34aff65739ccf999f7"
+    },
+    {
+      "file": "data/georiga/centrs/2_-2.glb",
+      "bytes": 197120,
+      "sha256": "9a852d09b040685c8f93fea2282d4793189f214d027840c4f60e988b27ae54ca"
+    },
+    {
+      "file": "data/georiga/centrs/2_-3.glb",
+      "bytes": 5232,
+      "sha256": "982fe38fd445bbb7340bc9f02c4c103b08f9617054dd63e826f524d8d3ca606b"
+    },
+    {
+      "file": "data/georiga/centrs/2_0.glb",
+      "bytes": 322124,
+      "sha256": "3ce9ee9a10e3182c47418e9b70e5f1488d5afa07f3cb042245aa2d21cdc300dc"
+    },
+    {
+      "file": "data/georiga/centrs/2_1.glb",
+      "bytes": 529152,
+      "sha256": "74ce94d252247a0d98ea23b42f8ddbdbaa955280d5672c4f6362ec711305e81f"
+    },
+    {
+      "file": "data/georiga/centrs/2_2.glb",
+      "bytes": 689224,
+      "sha256": "298e355358c1d870ed0c925ff1f01699bdaa3a9fcb06d161fdf63d8841c34e4a"
+    },
+    {
+      "file": "data/georiga/centrs/2_3.glb",
+      "bytes": 456076,
+      "sha256": "eb90c6b26cf52e54ac681b483e17a40a44ebbdb4b81bc48f57f4d042ff1ab314"
+    },
+    {
+      "file": "data/georiga/centrs/2_4.glb",
+      "bytes": 92708,
+      "sha256": "15754cc44797620a1a5fcfa497b10a8270e45368174ccb42acfbeb2f87aa6e02"
+    },
+    {
+      "file": "data/georiga/centrs/2_5.glb",
+      "bytes": 37424,
+      "sha256": "7ce627b66dcb5447d5e87bdb8b3dcdd9cad66e59d598bbec68e37302e7cce0ea"
+    },
+    {
+      "file": "data/georiga/centrs/3_-1.glb",
+      "bytes": 780912,
+      "sha256": "335aa224fa57459c63e63308b2471573519d237fefad541aacb8bf7690d74e45"
+    },
+    {
+      "file": "data/georiga/centrs/3_-2.glb",
+      "bytes": 301324,
+      "sha256": "5e631e7f1d1dcace8fe2cc7c6eb522249d16d5aaaf89f2bf40f0767cfe1745cc"
+    },
+    {
+      "file": "data/georiga/centrs/3_0.glb",
+      "bytes": 476680,
+      "sha256": "fbfde6a4173e425bc81b543ae738e1d9dabedbf69655ac20c4e5a9bb75202642"
+    },
+    {
+      "file": "data/georiga/centrs/3_1.glb",
+      "bytes": 631624,
+      "sha256": "e868baf43bc29416adb5778decae280524c7a82ec7c7a1b99a0c1e8e5880afcb"
+    },
+    {
+      "file": "data/georiga/centrs/3_2.glb",
+      "bytes": 676192,
+      "sha256": "ff330d22734fae429d3966a33509e36021b2033bf340c55c1a859ac1392a4c59"
+    },
+    {
+      "file": "data/georiga/centrs/3_3.glb",
+      "bytes": 600956,
+      "sha256": "53eee5befa856db4d0524d345850c788702561458152e8e52787ebe7e0144ba3"
+    },
+    {
+      "file": "data/georiga/centrs/3_4.glb",
+      "bytes": 259444,
+      "sha256": "4d5d12f71b9e634024e145b7fd04c5402527bc0c15eb9cc18757991de9bc7cc6"
+    },
+    {
+      "file": "data/georiga/centrs/3_5.glb",
+      "bytes": 186016,
+      "sha256": "52f5782c5e59e645bf985b52763316e9adddd7c25c16e0ddc5d4d468a750ad2c"
+    },
+    {
+      "file": "data/georiga/centrs/3_6.glb",
+      "bytes": 41336,
+      "sha256": "4d1c979d754c6e3479daff5dad9194d7802da71c404c46682e5e4ed7584e3934"
+    },
+    {
+      "file": "data/georiga/centrs/4_-1.glb",
+      "bytes": 41760,
+      "sha256": "799d08ec6164709beaf8571d3e676e3222467bded1f3b2eea6f5d6a111dd779f"
+    },
+    {
+      "file": "data/georiga/centrs/4_-2.glb",
+      "bytes": 2424,
+      "sha256": "89bc4eb922ca7b5ca6ca6ffb7868389fc72141195afb444b5ea7cb34cd1f090e"
+    },
+    {
+      "file": "data/georiga/centrs/4_0.glb",
+      "bytes": 409868,
+      "sha256": "fdf8536464a2ec3735743653e034b53bf8d4918ed2db631c48c153e0ac3c8faa"
+    },
+    {
+      "file": "data/georiga/centrs/4_1.glb",
+      "bytes": 555952,
+      "sha256": "8ce13e4b34ac2e9a9c0b55196b82c1363f583aef8464ccdaa183fdea55090d86"
+    },
+    {
+      "file": "data/georiga/centrs/4_2.glb",
+      "bytes": 464804,
+      "sha256": "07b88cc46561416aadf7d0f7c8c2e6ffb4237c97551460dd2e437f490f9c0cc2"
+    },
+    {
+      "file": "data/georiga/centrs/4_3.glb",
+      "bytes": 292584,
+      "sha256": "3a09ad45ddac35e2555c3426d38e26b305c316e89a781a521a6b5e6dde9e2ae0"
+    },
+    {
+      "file": "data/georiga/centrs/4_4.glb",
+      "bytes": 250196,
+      "sha256": "6846731fab397395bab288b5e8d160c7d75679f7797826f76deac57fc8bc3dbb"
+    },
+    {
+      "file": "data/georiga/centrs/4_5.glb",
+      "bytes": 275528,
+      "sha256": "b3da1be87e521ba1cfbce01ce48f7e6209c43b722dc78c3c819cc8ae6382dc30"
+    },
+    {
+      "file": "data/georiga/centrs/4_6.glb",
+      "bytes": 104892,
+      "sha256": "c3b0a7ecec408b044f62effd209597b8ec9698ca52df09ce4bac0387e3e7a121"
+    },
+    {
+      "file": "data/georiga/centrs/4_7.glb",
+      "bytes": 18636,
+      "sha256": "b0acf512adcff8d31ef9dae2b02e7f4fc9749e559cbcefcc5ebe8bbfe672e60d"
+    },
+    {
+      "file": "data/georiga/centrs/4_8.glb",
+      "bytes": 28408,
+      "sha256": "5e610afb66b39a7679117af416ec27fdd82ae0bd28aa71bea7c808ee83247444"
+    },
+    {
+      "file": "data/georiga/centrs/5_0.glb",
+      "bytes": 53800,
+      "sha256": "564472e9c91f5cebe954d541bad20c6655b204d96b63fc78474a2e12818e83ea"
+    },
+    {
+      "file": "data/georiga/centrs/5_1.glb",
+      "bytes": 386872,
+      "sha256": "b6c56e7c64b116a0ba4e7dd8877d9e44b24aff52617b414584ecd6ae196b34ca"
+    },
+    {
+      "file": "data/georiga/centrs/5_2.glb",
+      "bytes": 422676,
+      "sha256": "f53b3cb4efeaa0ff76360f0dc3c926959df7e9e1388a2fb924cd8ffe77657a70"
+    },
+    {
+      "file": "data/georiga/centrs/5_3.glb",
+      "bytes": 344464,
+      "sha256": "deaaa7837cd40c87ff07ba1fe8410406365135e4c75abb01428eaba61b0284f5"
+    },
+    {
+      "file": "data/georiga/centrs/5_4.glb",
+      "bytes": 353240,
+      "sha256": "6fd602c15675c53c6e6abdc87981678b08a6665c3f3c2550f43adb786ba5b424"
+    },
+    {
+      "file": "data/georiga/centrs/5_5.glb",
+      "bytes": 228976,
+      "sha256": "6f0aaa21a9ef14cd9835d425a425f1aa31b9898c09cd1fe751208eac0d771a69"
+    },
+    {
+      "file": "data/georiga/centrs/5_6.glb",
+      "bytes": 181072,
+      "sha256": "e4130f503380b481f82c459ed939c8f6890bc3a381042378713379149477eaff"
+    },
+    {
+      "file": "data/georiga/centrs/5_7.glb",
+      "bytes": 50828,
+      "sha256": "2f0813c98c7b99bc5a46ebbbce940002f8c5a58325392dcd851e16836e207432"
+    },
+    {
+      "file": "data/georiga/centrs/5_8.glb",
+      "bytes": 40748,
+      "sha256": "0f358d9b89384be0c18eb91d97bf9d28b992ac3fb472e65c15c980c2f2d78d56"
+    },
+    {
+      "file": "data/georiga/centrs/6_1.glb",
+      "bytes": 83320,
+      "sha256": "9515f62444927ae773f4acc41fb1071f18d7c6646daf9e8dadbfdb467bd04230"
+    },
+    {
+      "file": "data/georiga/centrs/6_2.glb",
+      "bytes": 304976,
+      "sha256": "6dca399b02695a6f7c13764cd6be0861b36a6bc5932896c4e15c51b931d39249"
+    },
+    {
+      "file": "data/georiga/centrs/6_3.glb",
+      "bytes": 143772,
+      "sha256": "df381480348a78694686a56590f5bdeb05e9aec8449871de8062f357f20d4a98"
+    },
+    {
+      "file": "data/georiga/centrs/6_4.glb",
+      "bytes": 287176,
+      "sha256": "4210b8ccaeb626be31cf414f90598531a38e395a75fa15d567621f7e23de234a"
+    },
+    {
+      "file": "data/georiga/centrs/6_5.glb",
+      "bytes": 190572,
+      "sha256": "88ed1747795a281a1979ef95210eeed46552bd7a16b01e741909d74e363c68f0"
+    },
+    {
+      "file": "data/georiga/centrs/6_6.glb",
+      "bytes": 12924,
+      "sha256": "7655e25b8232fe5a5c9d31b1ce2ee8c37965bf4995b2786e462d2d4bcede87aa"
+    },
+    {
+      "file": "data/georiga/centrs/7_2.glb",
+      "bytes": 46264,
+      "sha256": "ed43ea73dcd6d7815ecb95ff4a07870bbc3146345869f84a53e8dd67d551cf80"
+    },
+    {
+      "file": "data/georiga/centrs/7_3.glb",
+      "bytes": 290176,
+      "sha256": "e80330852a8d6c3d54f1f67207db348dcf9f2c591750dd581c87165c3a97a9a3"
+    },
+    {
+      "file": "data/georiga/centrs/7_4.glb",
+      "bytes": 175456,
+      "sha256": "47f401cb3693adc21cfa3c11512a5f9f842ff418d2b54d7e1bc666e4cb31e85a"
+    },
+    {
+      "file": "data/georiga/centrs/7_5.glb",
+      "bytes": 5824,
+      "sha256": "2c686e0f6e21e887a3833acf09c6a86b4225d80353771bc3c4584d85926038df"
+    },
+    {
+      "file": "data/georiga/centrs/8_3.glb",
+      "bytes": 23676,
+      "sha256": "756cc156973addf3bed877a74b274c7eaaea145424984c1abde5b979893ac46e"
     },
     {
       "file": "data/georiga/ciekurkalns/10_10.glb",
@@ -8755,21 +8640,6 @@
       "sha256": "a907237f8f728e432945b18697224047c6efe9c40381740e742c0a75a7df32a3"
     },
     {
-      "file": "data/georiga/latgale/1_-3.glb",
-      "bytes": 90428,
-      "sha256": "cd184a970d4d2b7aeba46654cc1ab209b89e6d9311b368f8e8ad48394d92166e"
-    },
-    {
-      "file": "data/georiga/latgale/1_-4.glb",
-      "bytes": 204888,
-      "sha256": "8f90481feca3d14c9db01f94c131fda11abe9718de83a89200e376e9fb6eeadd"
-    },
-    {
-      "file": "data/georiga/latgale/1_-5.glb",
-      "bytes": 50100,
-      "sha256": "c692d31fe9e9f9dfd0d2b1baabcb5af55ab4ef44855dec053c6f838ae432f6ca"
-    },
-    {
       "file": "data/georiga/latgale/10_-10.glb",
       "bytes": 13868,
       "sha256": "13da662296538b7a5198875231d6946a39387932ca2d8b659019712b8418ac6d"
@@ -9013,6 +8883,21 @@
       "file": "data/georiga/latgale/15_-9.glb",
       "bytes": 2204,
       "sha256": "804d4ebec285c67b62fa0efce13b17fcac2e1598f6a0b69299f768b37d826be1"
+    },
+    {
+      "file": "data/georiga/latgale/1_-3.glb",
+      "bytes": 90428,
+      "sha256": "cd184a970d4d2b7aeba46654cc1ab209b89e6d9311b368f8e8ad48394d92166e"
+    },
+    {
+      "file": "data/georiga/latgale/1_-4.glb",
+      "bytes": 204888,
+      "sha256": "8f90481feca3d14c9db01f94c131fda11abe9718de83a89200e376e9fb6eeadd"
+    },
+    {
+      "file": "data/georiga/latgale/1_-5.glb",
+      "bytes": 50100,
+      "sha256": "c692d31fe9e9f9dfd0d2b1baabcb5af55ab4ef44855dec053c6f838ae432f6ca"
     },
     {
       "file": "data/georiga/latgale/2_-3.glb",
@@ -9503,6 +9388,11 @@
       "file": "data/georiga/mangalsala/-9_46.glb",
       "bytes": 9556,
       "sha256": "70a9b83f2a33123b8befdb411be34b8b46eb6322c9be8119f1df22d72a22ce1f"
+    },
+    {
+      "file": "data/georiga/manifest.json",
+      "bytes": 1611560,
+      "sha256": "66c6e7958219d6edc526f12025d35a02b44bc6b7bea3fe3f000030b41af7e867"
     },
     {
       "file": "data/georiga/mezaparks/10_14.glb",
@@ -15815,26 +15705,6 @@
       "sha256": "b3546cd95d8b288f566d3a721040edf640f379a78ec5e1bce52a6b4454ac3d05"
     },
     {
-      "file": "data/georiga/trisciems/1_37.glb",
-      "bytes": 15028,
-      "sha256": "81b3a434da948cc7ea6fbf4745218d5c1ad1f209f7fd3feed05244f7e709308c"
-    },
-    {
-      "file": "data/georiga/trisciems/1_38.glb",
-      "bytes": 118740,
-      "sha256": "a7e6be84e4de0bc09b765caa316cfba598b3b93216786b6050bef197cd6829b4"
-    },
-    {
-      "file": "data/georiga/trisciems/1_39.glb",
-      "bytes": 42220,
-      "sha256": "41a900e3c24d2844e14f3be3bb117e9c715183d693c417feb24545803ff2fdc4"
-    },
-    {
-      "file": "data/georiga/trisciems/1_40.glb",
-      "bytes": 25448,
-      "sha256": "4cc11314b992cdde0634a885e0f3dc5111b648840e29aaf70c2dcd7b08e3d74b"
-    },
-    {
       "file": "data/georiga/trisciems/10_45.glb",
       "bytes": 9548,
       "sha256": "6a40ee8d033c55e200080ff5783676ddb53fafe12eab00bb6d6853138341051a"
@@ -15858,6 +15728,26 @@
       "file": "data/georiga/trisciems/12_45.glb",
       "bytes": 3596,
       "sha256": "2e91f6e06160cf2f8161f995b1c873deb93f9d1a07bc96f1aa1876f11c79d52a"
+    },
+    {
+      "file": "data/georiga/trisciems/1_37.glb",
+      "bytes": 15028,
+      "sha256": "81b3a434da948cc7ea6fbf4745218d5c1ad1f209f7fd3feed05244f7e709308c"
+    },
+    {
+      "file": "data/georiga/trisciems/1_38.glb",
+      "bytes": 118740,
+      "sha256": "a7e6be84e4de0bc09b765caa316cfba598b3b93216786b6050bef197cd6829b4"
+    },
+    {
+      "file": "data/georiga/trisciems/1_39.glb",
+      "bytes": 42220,
+      "sha256": "41a900e3c24d2844e14f3be3bb117e9c715183d693c417feb24545803ff2fdc4"
+    },
+    {
+      "file": "data/georiga/trisciems/1_40.glb",
+      "bytes": 25448,
+      "sha256": "4cc11314b992cdde0634a885e0f3dc5111b648840e29aaf70c2dcd7b08e3d74b"
     },
     {
       "file": "data/georiga/trisciems/2_37.glb",
@@ -16455,6 +16345,26 @@
       "sha256": "ee7cc86c154855057ea7ff8563b9af98fbf6ff1c4e37a78068ab0b170cd301fd"
     },
     {
+      "file": "data/georiga/vecmilgravis/-10_42.glb",
+      "bytes": 3932,
+      "sha256": "2eef7894890ade60093b882e356cf7e8362d66a5951630778b8e1d207aea23b5"
+    },
+    {
+      "file": "data/georiga/vecmilgravis/-10_43.glb",
+      "bytes": 2936,
+      "sha256": "852b95bf2a44b6e2c6c281b3c92eb13044bbb29a87daa034d5174c732a69adca"
+    },
+    {
+      "file": "data/georiga/vecmilgravis/-11_42.glb",
+      "bytes": 37776,
+      "sha256": "031e7338be8541241a7a9d8ec587d5006cea05b853e45547923af47d46ea2a65"
+    },
+    {
+      "file": "data/georiga/vecmilgravis/-11_43.glb",
+      "bytes": 3412,
+      "sha256": "430b07e2ec5c84a8ff0168b88a8656880cc64eb3e34799a04872e5f3df3e5675"
+    },
+    {
       "file": "data/georiga/vecmilgravis/-1_33.glb",
       "bytes": 89484,
       "sha256": "f9d49e8b6d266385183e58ef15fa3c084301b39dc1e613abc5c8398a3ee41719"
@@ -16488,26 +16398,6 @@
       "file": "data/georiga/vecmilgravis/-1_39.glb",
       "bytes": 17116,
       "sha256": "550b63fa8eefcbdcea309bddec47ba2e58239e3d82d941406d0f068b1b2d1794"
-    },
-    {
-      "file": "data/georiga/vecmilgravis/-10_42.glb",
-      "bytes": 3932,
-      "sha256": "2eef7894890ade60093b882e356cf7e8362d66a5951630778b8e1d207aea23b5"
-    },
-    {
-      "file": "data/georiga/vecmilgravis/-10_43.glb",
-      "bytes": 2936,
-      "sha256": "852b95bf2a44b6e2c6c281b3c92eb13044bbb29a87daa034d5174c732a69adca"
-    },
-    {
-      "file": "data/georiga/vecmilgravis/-11_42.glb",
-      "bytes": 37776,
-      "sha256": "031e7338be8541241a7a9d8ec587d5006cea05b853e45547923af47d46ea2a65"
-    },
-    {
-      "file": "data/georiga/vecmilgravis/-11_43.glb",
-      "bytes": 3412,
-      "sha256": "430b07e2ec5c84a8ff0168b88a8656880cc64eb3e34799a04872e5f3df3e5675"
     },
     {
       "file": "data/georiga/vecmilgravis/-2_33.glb",
@@ -16858,6 +16748,76 @@
       "file": "data/georiga/vecmilgravis/5_36.glb",
       "bytes": 3056,
       "sha256": "ff39df4c32d73a984f7b6c2f0ff2a55fd2333db9a86ec173dcb95adf8d42eb12"
+    },
+    {
+      "file": "data/georiga/vecpilseta/-1_-1.glb",
+      "bytes": 885892,
+      "sha256": "4ba7111762c078901f8ff09102b9f8a54e38f78897e50cec631772d8dcf27e32"
+    },
+    {
+      "file": "data/georiga/vecpilseta/-1_-2.glb",
+      "bytes": 799664,
+      "sha256": "16d6acc0c8db0c1279afee53d1d78275adce5b1bdc5db4208155ef389e940d8e"
+    },
+    {
+      "file": "data/georiga/vecpilseta/-1_-3.glb",
+      "bytes": 346836,
+      "sha256": "668c3e964e448e52fd5cdd8137d6d64a1d0304f6caa159c684254388d240a176"
+    },
+    {
+      "file": "data/georiga/vecpilseta/-1_0.glb",
+      "bytes": 342908,
+      "sha256": "d2178f29f8d355dd48875a8c55c01362880a675b6195ccb9c0fe4c14f72fb861"
+    },
+    {
+      "file": "data/georiga/vecpilseta/-2_-1.glb",
+      "bytes": 1146372,
+      "sha256": "71b137ee243c03032a04767653e54a07868548d27fedfd285f5e64225dc33634"
+    },
+    {
+      "file": "data/georiga/vecpilseta/-2_-2.glb",
+      "bytes": 210852,
+      "sha256": "190511ccded65b1df32d900b774336337063056e70599611c77593ce9ecb6083"
+    },
+    {
+      "file": "data/georiga/vecpilseta/-2_0.glb",
+      "bytes": 91412,
+      "sha256": "5bb2f9851d564031507d186799e01f1bcef030bb44fd627d1ee1342a61841b33"
+    },
+    {
+      "file": "data/georiga/vecpilseta/-3_-1.glb",
+      "bytes": 3648,
+      "sha256": "9f0b341ef3fde7d0de88689348464ce939f20a809d652c74da24d23a150f5a69"
+    },
+    {
+      "file": "data/georiga/vecpilseta/0_-1.glb",
+      "bytes": 657144,
+      "sha256": "d8fdbf12eac246d0f5110571cb97e0480635f919f1f353ad61710b644edc0f7b"
+    },
+    {
+      "file": "data/georiga/vecpilseta/0_-2.glb",
+      "bytes": 1446300,
+      "sha256": "7e2dfdf2c6bbf93143e971309105a77234329d18cdffcd6e99da87152076d8cc"
+    },
+    {
+      "file": "data/georiga/vecpilseta/0_-3.glb",
+      "bytes": 633296,
+      "sha256": "e0fb45cd1a0f3a2b7b80f990e337f6d5e10ccc0cca480e0baf3b9039dfe43465"
+    },
+    {
+      "file": "data/georiga/vecpilseta/0_0.glb",
+      "bytes": 7872,
+      "sha256": "f2728f2faedba368bea6f8e991c75b646c4842dbfa7529af59d7c8b75ffb8fb2"
+    },
+    {
+      "file": "data/georiga/vecpilseta/1_-2.glb",
+      "bytes": 199076,
+      "sha256": "81c5129684fd43fa025e54ae40f27899083fdf5eb03a69e545d5e0dbea9f113e"
+    },
+    {
+      "file": "data/georiga/vecpilseta/1_-3.glb",
+      "bytes": 58080,
+      "sha256": "c8d4f50e8addcde071c0a9284ab4acdfcf8f10b21c8818fe6f33bcd26841199b"
     },
     {
       "file": "data/georiga/voleri/-10_27.glb",
@@ -18305,44 +18265,109 @@
       "sha256": "32ab4c4a3a382f6e2f6674ccbd15f8e6ba4359bc0b86992f1dec3067afbd2d67"
     },
     {
-      "file": "vendor/three/three.core.js",
-      "bytes": 1500994,
-      "sha256": "d1b39908842386771ba74ea324af1e0e9778f9c3667a95fb2e4bef07038519a7"
+      "file": "data/outlines.geojson",
+      "bytes": 68815,
+      "sha256": "41ad5ecc03e906b7032e561cb9ac64170d227b0187c423c794b2138baa4f697d"
     },
     {
-      "file": "vendor/three/three.module.js",
-      "bytes": 675006,
-      "sha256": "39285d39d35cc2200d6f702a4ecdd72289ee905fdc47efee823b3b254221e25d"
+      "file": "data/plan-1864.webp",
+      "bytes": 117986,
+      "sha256": "ea7870fc41ccc0f440aac9c6133b58af3204eb601ac89de30113a8dfce086d95"
     },
     {
-      "file": "vendor/three/LICENSE",
-      "bytes": 1081,
-      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+      "file": "data/object-photos/powder-1900.jpg",
+      "bytes": 232809,
+      "sha256": "2f8268683cf128783b9dce57daac0d454b6a9ef02ad4798944a62d7501b0156c"
     },
     {
-      "file": "vendor/three/OrbitControls.js",
-      "bytes": 41020,
-      "sha256": "6a07fcb47f668ed8de06761abb566aaf7ddb02010b839daf0901cb3e8415d465"
+      "file": "data/object-photos/powder-1916.jpg",
+      "bytes": 458561,
+      "sha256": "0da25091ac7be5551a826b266bc7c26978a8005fb2cf803d6dc441e4acc47227"
     },
     {
-      "file": "vendor/three/GLTFLoader.js",
-      "bytes": 119950,
-      "sha256": "714c4ed18bc435e543ac9108a5c7fdfaed59a3a90fb9875cf6b19ffb238d0994"
+      "file": "data/object-photos/swedish-gate.jpg",
+      "bytes": 73381,
+      "sha256": "156f40ec029aea0815c7120f7540724fcf49e64a69596bee9f6662cae7253e07"
     },
     {
-      "file": "vendor/three/BufferGeometryUtils.js",
-      "bytes": 41524,
-      "sha256": "76a47368f73f45424cc39cd35ac3adf33c024f4339fc4902426bd71bd1fe5836"
+      "file": "data/object-photos/dome-1900.jpg",
+      "bytes": 237197,
+      "sha256": "3f0d21b726912f66925c2a9d2fe34378c8eceaf6a34be97e1ade427edfc58267"
     },
     {
-      "file": "vendor/three/SkeletonUtils.js",
-      "bytes": 11547,
-      "sha256": "eedd768765d6553f8082953ab3882e2c86dacc2eb7d180a312d1d52e86bb35c5"
+      "file": "data/object-photos/dome-courtyard-1910.jpg",
+      "bytes": 94605,
+      "sha256": "0dd31e757936e0c325a1d5818ccc0b6f728110cf28fa4528df45897b17830a5a"
     },
     {
-      "file": "vendor/three/version.json",
-      "bytes": 1130,
-      "sha256": "682c972b9971515c0d4b7ff3b48f7e5359106ff2ef387993a5fe56b31c24b648"
+      "file": "data/object-photos/dome-courtyard-ai.jpg",
+      "bytes": 1135721,
+      "sha256": "672353947979cf5fa47a647786d4e85edae5ed0b222f9ab3205ec771bbb4da30"
+    },
+    {
+      "file": "data/object-photos/blackheads-1900-1918.jpg",
+      "bytes": 113645,
+      "sha256": "6e695668ac67640919ed0c332501eeb8a7ce0f5c9665f901cf071549e6eed0f1"
+    },
+    {
+      "file": "data/object-photos/town-hall-1917-1920.jpg",
+      "bytes": 139511,
+      "sha256": "ca088f98079bed13cc13237ff9c5b32dfe3e24578d6521b89455bea3cd8b6e35"
+    },
+    {
+      "file": "data/object-photos/st-peter-1910-1918.jpg",
+      "bytes": 125353,
+      "sha256": "56f27834012d936a2000eeb90d1caeff1d4bbd3b74a6bace97cb61d593b065ff"
+    },
+    {
+      "file": "data/object-photos/castle-1943.jpg",
+      "bytes": 37407,
+      "sha256": "853e2c4c90fc5a6ccb7f989e43b9a81f2b0ac8c6c1b74537ba557aebc1d22a12"
+    },
+    {
+      "file": "data/object-photos/realschule-1900.jpg",
+      "bytes": 267489,
+      "sha256": "69a82661fb80812282a50833a7cd9b607a41b6337daaca799e974e5c55c3380b"
+    },
+    {
+      "file": "data/objects.json",
+      "bytes": 47059,
+      "sha256": "a2c87a5ded6a35ef273499a3b59d6d86da55784388de6779f2980e11bf482995"
+    },
+    {
+      "file": "data/object-ui.json",
+      "bytes": 5765,
+      "sha256": "51b800a199bcdab98d92907db22d9b6cfd157ad3c156c1301a594a3642e89270"
+    },
+    {
+      "file": "georiga/i18n/en.json",
+      "bytes": 1228,
+      "sha256": "adfee665d0c1c5e7fc2b4bf11ebfea3a3cae7c531f058be953fa8b4f01236e9c"
+    },
+    {
+      "file": "georiga/i18n/ru.json",
+      "bytes": 1936,
+      "sha256": "9d0300204e8a637f9701aa9e2d4239893872c29154d204ebbb169a0e5e1e4e59"
+    },
+    {
+      "file": "georiga/index.html",
+      "bytes": 3869,
+      "sha256": "38923bce87434b42eb1d7fc2fefbdc1f93909b959b650559066f9b60558093e8"
+    },
+    {
+      "file": "georiga/style.css",
+      "bytes": 6612,
+      "sha256": "7900a9e0f34ce4afb6edabde8666264f3fc0e545216fdf63ec9afa791fa61dc3"
+    },
+    {
+      "file": "georiga/viewer.js",
+      "bytes": 15717,
+      "sha256": "1219c8db242b29420918a4fa8dbb3073fa132e005786d40bc7f060f4457f16c7"
+    },
+    {
+      "file": "i18n.js",
+      "bytes": 1879,
+      "sha256": "6445bfcebd856450c6ddc9cb0e3b493dd461fc664a57ff1c74be3fd57da64f85"
     },
     {
       "file": "i18n/en.json",
@@ -18355,29 +18380,24 @@
       "sha256": "a586d7018f87dd930ef8337ea2536ba3b0c3c9813179620b94bfcb0568684226"
     },
     {
-      "file": "georiga/index.html",
-      "bytes": 2883,
-      "sha256": "319357c51de38c0ff87fe6f4e2ea1b4958c844dda115082819aebd2f73244903"
+      "file": "icon.svg",
+      "bytes": 244,
+      "sha256": "4fd0180a31f7bab5f672be01a62228f8294e8ff0426b46d559e7b4802cb072c0"
     },
     {
-      "file": "georiga/style.css",
-      "bytes": 4200,
-      "sha256": "8320efe604309b5febf3c56b2618a11fbfd5bc6af75cb4989742cfcd747c1bcc"
+      "file": "index.html",
+      "bytes": 3447,
+      "sha256": "b9fbc50e0106c6b28e83d274f2fb925e3affff0330856895eda105e5a9ffbb04"
     },
     {
-      "file": "georiga/viewer.js",
-      "bytes": 9865,
-      "sha256": "f451ffea8da87445ad84bf962cdfbfb0e2b4d04363b612cce6e787cd0f008e47"
+      "file": "model.js",
+      "bytes": 9715,
+      "sha256": "ceeb2df778872de51f8013492c5b985a88afed630918b32528945c55a5f8b483"
     },
     {
-      "file": "georiga/i18n/ru.json",
-      "bytes": 1936,
-      "sha256": "9d0300204e8a637f9701aa9e2d4239893872c29154d204ebbb169a0e5e1e4e59"
-    },
-    {
-      "file": "georiga/i18n/en.json",
-      "bytes": 1228,
-      "sha256": "adfee665d0c1c5e7fc2b4bf11ebfea3a3cae7c531f058be953fa8b4f01236e9c"
+      "file": "plan.js",
+      "bytes": 10777,
+      "sha256": "18e2fbe5951fe0c1b6e0f6532d9aaf42418d909fb17fa54b017c2f82be0b2d70"
     },
     {
       "file": "preview.png",
@@ -18385,9 +18405,69 @@
       "sha256": "05a673cabd35582983b761efc3d4d3528a71161307025d7e4bb1fff1e7e11262"
     },
     {
-      "file": "LICENSES.txt",
-      "bytes": 1832,
-      "sha256": "1e12027b57b02d90c1563eeb8fe8da44c3f3434f14b73f3362418758ca7895fb"
+      "file": "status.js",
+      "bytes": 3368,
+      "sha256": "4e134dc82d847525648b89bfb2fee36e84e73f9c17c45535de71bedb9a4cea22"
+    },
+    {
+      "file": "style.css",
+      "bytes": 14573,
+      "sha256": "8d0ab9c841cca83214589032bb993af2af9179f864d53b9be2500396233f5e82"
+    },
+    {
+      "file": "vendor/three/BufferGeometryUtils.js",
+      "bytes": 41524,
+      "sha256": "76a47368f73f45424cc39cd35ac3adf33c024f4339fc4902426bd71bd1fe5836"
+    },
+    {
+      "file": "vendor/three/GLTFLoader.js",
+      "bytes": 119950,
+      "sha256": "714c4ed18bc435e543ac9108a5c7fdfaed59a3a90fb9875cf6b19ffb238d0994"
+    },
+    {
+      "file": "vendor/three/LICENSE",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "file": "vendor/three/OrbitControls.js",
+      "bytes": 41020,
+      "sha256": "6a07fcb47f668ed8de06761abb566aaf7ddb02010b839daf0901cb3e8415d465"
+    },
+    {
+      "file": "vendor/three/SkeletonUtils.js",
+      "bytes": 11547,
+      "sha256": "eedd768765d6553f8082953ab3882e2c86dacc2eb7d180a312d1d52e86bb35c5"
+    },
+    {
+      "file": "vendor/three/three.core.js",
+      "bytes": 1500994,
+      "sha256": "d1b39908842386771ba74ea324af1e0e9778f9c3667a95fb2e4bef07038519a7"
+    },
+    {
+      "file": "vendor/three/three.module.js",
+      "bytes": 675006,
+      "sha256": "39285d39d35cc2200d6f702a4ecdd72289ee905fdc47efee823b3b254221e25d"
+    },
+    {
+      "file": "vendor/three/version.json",
+      "bytes": 1130,
+      "sha256": "682c972b9971515c0d4b7ff3b48f7e5359106ff2ef387993a5fe56b31c24b648"
+    },
+    {
+      "file": "object-photos.js",
+      "bytes": 4458,
+      "sha256": "1e7e3a23185d911b30f99fa812bc96eb5d9228d1591330d58ddeec438ac662be"
+    },
+    {
+      "file": "object-photos.css",
+      "bytes": 2224,
+      "sha256": "efc48f76f1cc086df76e1dcd9098b2669dd9d922654bbd7b28a0b8eb217a8eb9"
+    },
+    {
+      "file": "hub.js",
+      "bytes": 778,
+      "sha256": "68cd8f3d1751e4f8147fb2d1f76b6fda972ef4de5a2b63d7b7d0fdf0928a0a0e"
     }
   ],
   "bytes": 192955428,

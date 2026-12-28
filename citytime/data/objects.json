@@ -1,0 +1,1248 @@
+{
+  "schema": 2,
+  "crs": "EPSG:3059",
+  "origin": [
+    506611,
+    311961
+  ],
+  "coverage": "9 photo sites plus 2 temporal landmarks and 2 future district-level scenario entries; 2030 is a scenario, not as-built geometry.",
+  "sites": [
+    {
+      "id": "riga-site-powder-tower",
+      "name": {
+        "ru": "Пороховая башня",
+        "en": "Powder Tower"
+      },
+      "point": [
+        -0.49,
+        0.23
+      ],
+      "lonlat": [
+        24.10867665894306,
+        56.9512199552596
+      ],
+      "district": "vecpilseta",
+      "address": "Smilšu iela 20",
+      "source": "https://www.lsm.lv/raksts/dzive--stils/vesture/pulvertornis-jeb-smilsu-tornis-stav-rigas-sardze-kops-14-gadsimta.a481843/",
+      "structureId": "riga-01000080115001",
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 2026,
+          "state": "standing",
+          "note": {
+            "ru": "Существующая башня XVII века; облик изменялся.",
+            "en": "Existing 17th-century tower, appearance altered."
+          },
+          "source": "https://www.lsm.lv/raksts/dzive--stils/vesture/pulvertornis-jeb-smilsu-tornis-stav-rigas-sardze-kops-14-gadsimta.a481843/",
+          "incarnation": null
+        }
+      ],
+      "locationBasis": "Verified site position; not historical camera location; no survey mesh ID inferred",
+      "photos": [
+        {
+          "id": "powder-1900",
+          "title": {
+            "ru": "Пороховая башня",
+            "en": "Powder Tower"
+          },
+          "from": 1900,
+          "to": 1900,
+          "approximate": true,
+          "kind": "archival",
+          "file": "data/object-photos/powder-1900.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Riga1900Pulverthurm.jpg",
+          "sha256": "2f8268683cf128783b9dce57daac0d454b6a9ef02ad4798944a62d7501b0156c",
+          "bytes": 232809,
+          "width": 680,
+          "height": 1159,
+          "license": "Public domain (anonymous c.1900 publication; pre-1931 publication)",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "Anonymous; Ansichten von Riga, Verlag von Ottomar Grünwald, Riga, c.1900, Wikimedia Commons",
+          "confidence": "Named subject in source, visually checked",
+          "visibility": "public"
+        },
+        {
+          "id": "powder-1916",
+          "title": {
+            "ru": "Цветная историческая открытка",
+            "en": "Coloured period postcard"
+          },
+          "from": 1916,
+          "to": 1916,
+          "approximate": true,
+          "kind": "historic-print",
+          "file": "data/object-photos/powder-1916.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Powder_Tower,_Riga,_1916,_postcard.jpg",
+          "sha256": "0da25091ac7be5551a826b266bc7c26978a8005fb2cf803d6dc441e4acc47227",
+          "bytes": 458561,
+          "width": 461,
+          "height": 719,
+          "license": "Public Domain Mark; historical anonymous postcard published circa 1916",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "Unknown author, historical postcard, Wikimedia Commons / Artembassy",
+          "confidence": "Named subject in source, visually checked",
+          "visibility": "public"
+        },
+        {
+          "title": {
+            "ru": "Улица Вальню и башня",
+            "en": "Valnu Street and tower"
+          },
+          "from": 1901,
+          "to": 1910,
+          "kind": "reference",
+          "source": "https://www.redzidzirdilatviju.lv/lv/search/photo/268242",
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Оригинальный источник по ссылке; файл не опубликован здесь.",
+            "en": "Source link only; no file published here."
+          }
+        }
+      ]
+    },
+    {
+      "id": "riga-site-swedish-gate",
+      "name": {
+        "ru": "Шведские ворота",
+        "en": "Swedish Gate"
+      },
+      "point": [
+        -138.58,
+        29.07
+      ],
+      "lonlat": [
+        24.1064071655,
+        56.9514810167
+      ],
+      "district": "vecpilseta",
+      "address": "Torņa iela 11",
+      "source": "https://www.liveriga.com/en/visit/what-to-see/sightseeing/architecture/swedish-gate",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 2026,
+          "state": "standing",
+          "note": {
+            "ru": "Ворота 1698 года, исторический объект.",
+            "en": "Historic gate built 1698."
+          },
+          "source": "https://www.liveriga.com/en/visit/what-to-see/sightseeing/architecture/swedish-gate",
+          "incarnation": null
+        }
+      ],
+      "locationBasis": "Verified site position; not historical camera location; no survey mesh ID inferred",
+      "photos": [
+        {
+          "id": "swedish-gate",
+          "title": {
+            "ru": "Шведские ворота",
+            "en": "Swedish Gate"
+          },
+          "from": 1900,
+          "to": 1918,
+          "approximate": false,
+          "kind": "archival",
+          "file": "data/object-photos/swedish-gate.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Riga_swedish_gate.jpg",
+          "sha256": "156f40ec029aea0815c7120f7540724fcf49e64a69596bee9f6662cae7253e07",
+          "bytes": 73381,
+          "width": 383,
+          "height": 592,
+          "license": "Public domain (EU anonymous + US publication before 1931)",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "Unknown author, vintage postcard scanned by Philaweb, Wikimedia Commons",
+          "confidence": "Named subject in source, visually checked",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "riga-site-dome",
+      "name": {
+        "ru": "Домский собор",
+        "en": "Riga Dome Cathedral"
+      },
+      "point": [
+        -230.75,
+        -229.28
+      ],
+      "lonlat": [
+        24.1048853345,
+        56.9491613848
+      ],
+      "district": "vecpilseta",
+      "address": "Herdera laukums 6",
+      "source": "https://www.liveriga.com/en/visit/what-to-see/sightseeing/churches/riga-dome-cathedral-1",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 2026,
+          "state": "standing",
+          "note": {
+            "ru": "Собор существовал, фасады и башня менялись.",
+            "en": "Cathedral existed; facades and tower changed."
+          },
+          "source": "https://www.liveriga.com/en/visit/what-to-see/sightseeing/churches/riga-dome-cathedral-1",
+          "incarnation": null
+        }
+      ],
+      "locationBasis": "Verified site position; not historical camera location; no survey mesh ID inferred",
+      "photos": [
+        {
+          "id": "dome-1900",
+          "title": {
+            "ru": "Внешний вид",
+            "en": "Exterior"
+          },
+          "from": 1900,
+          "to": 1900,
+          "approximate": true,
+          "kind": "archival",
+          "file": "data/object-photos/dome-1900.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Riga1900Domkirche.jpg",
+          "sha256": "3f0d21b726912f66925c2a9d2fe34378c8eceaf6a34be97e1ade427edfc58267",
+          "bytes": 237197,
+          "width": 658,
+          "height": 1132,
+          "license": "Public domain (anonymous c.1900 publication; pre-1931 publication)",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "Anonymous; Ansichten von Riga, Verlag von Ottomar Grünwald, Riga, c.1900, Wikimedia Commons",
+          "confidence": "Named subject in source, visually checked",
+          "visibility": "public"
+        },
+        {
+          "id": "dome-courtyard-1910",
+          "title": {
+            "ru": "Двор собора",
+            "en": "Cathedral courtyard"
+          },
+          "from": 1910,
+          "to": 1910,
+          "approximate": true,
+          "kind": "archival",
+          "file": "data/object-photos/dome-courtyard-1910.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Riga-26_Dom-church-courtyard.jpg",
+          "sha256": "0dd31e757936e0c325a1d5818ccc0b6f728110cf28fa4528df45897b17830a5a",
+          "bytes": 94605,
+          "width": 540,
+          "height": 760,
+          "license": "Public domain (PD-RusEmpire; US publication before 1931)",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "C. Schulz or unknown, album Riga c.1910; Wikimedia Commons",
+          "confidence": "Named subject in source, visually checked",
+          "visibility": "public"
+        },
+        {
+          "id": "dome-courtyard-ai",
+          "title": {
+            "ru": "Двор — AI-интерпретация",
+            "en": "Courtyard — AI interpretation"
+          },
+          "from": 1910,
+          "to": 1910,
+          "approximate": true,
+          "kind": "restored",
+          "file": "data/object-photos/dome-courtyard-ai.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Riga-26_Dom-church-courtyard.jpg",
+          "sha256": "672353947979cf5fa47a647786d4e85edae5ed0b222f9ab3205ec771bbb4da30",
+          "bytes": 1135721,
+          "width": 1664,
+          "height": 2496,
+          "license": "Public domain (PD-RusEmpire; US publication before 1931)",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "AI by Google Flow / Nano Banana 3, source C. Schulz or anonymous",
+          "confidence": "Named subject in source, visually checked",
+          "visibility": "public",
+          "parent": "dome-courtyard-1910",
+          "publishedSource": "https://maestro21.github.io/ai-showcase/riga-restored/images/cathedral-courtyard-flow-nb3-2k.jpg",
+          "warning": {
+            "ru": "AI-версия ранее опубликована как художественная интерпретация: цвета, растения и детали предположительны, не доказательство облика.",
+            "en": "Previously published AI artistic study. Colours, plants and details inferred; not documentary evidence."
+          }
+        }
+      ]
+    },
+    {
+      "id": "riga-site-blackheads-house",
+      "name": {
+        "ru": "Дом Черноголовых",
+        "en": "House of the Blackheads"
+      },
+      "point": [
+        -107.1,
+        -452.2
+      ],
+      "lonlat": [
+        24.106912362873068,
+        56.94715703981234
+      ],
+      "district": "vecpilseta",
+      "address": "Rātslaukums 7",
+      "source": "https://www.liveriga.com/en/14032-medieval-riga-what-to-see-what-survived-and-what-didn-t",
+      "structureId": null,
+      "registerCode": "01000010082001",
+      "periods": [
+        {
+          "from": 1700,
+          "to": 1940,
+          "state": "standing",
+          "note": {
+            "ru": "Старое здание, не нынешняя реконструкция.",
+            "en": "Original building, not present reconstruction."
+          },
+          "source": "https://www.liveriga.com/en/14032-medieval-riga-what-to-see-what-survived-and-what-didn-t",
+          "incarnation": "riga-site-blackheads-house-i01"
+        },
+        {
+          "from": 1941,
+          "to": 1948,
+          "state": "ruin",
+          "note": {
+            "ru": "Разрушен в 1941, руины разобраны в 1948.",
+            "en": "Destroyed 1941, ruins cleared 1948."
+          },
+          "source": "https://www.liveriga.com/en/14032-medieval-riga-what-to-see-what-survived-and-what-didn-t",
+          "incarnation": "riga-site-blackheads-house-i01"
+        },
+        {
+          "from": 1949,
+          "to": 1995,
+          "state": "absent",
+          "note": {
+            "ru": "Старого здания нет.",
+            "en": "Original building absent."
+          },
+          "source": "https://www.liveriga.com/en/14032-medieval-riga-what-to-see-what-survived-and-what-didn-t",
+          "incarnation": null
+        },
+        {
+          "from": 1996,
+          "to": 2000,
+          "state": "construction",
+          "note": {
+            "ru": "Восстановление по архивам.",
+            "en": "Reconstruction from archival evidence."
+          },
+          "source": "https://www.liveriga.com/en/14032-medieval-riga-what-to-see-what-survived-and-what-didn-t",
+          "incarnation": "riga-site-blackheads-house-i02"
+        },
+        {
+          "from": 2001,
+          "to": 2026,
+          "state": "reconstructed",
+          "note": {
+            "ru": "Восстановленное здание.",
+            "en": "Reconstructed building."
+          },
+          "source": "https://www.liveriga.com/en/14032-medieval-riga-what-to-see-what-survived-and-what-didn-t",
+          "incarnation": "riga-site-blackheads-house-i02"
+        }
+      ],
+      "locationBasis": "Verified site position; not historical camera location; no survey mesh ID inferred",
+      "photos": [
+        {
+          "id": "blackheads-1900-1918",
+          "title": {
+            "ru": "Дом Черноголовых до разрушения",
+            "en": "Original House of Blackheads"
+          },
+          "from": 1900,
+          "to": 1918,
+          "approximate": false,
+          "kind": "archival",
+          "file": "data/object-photos/blackheads-1900-1918.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Riga_house_of_the_blackheads.jpg",
+          "sha256": "6e695668ac67640919ed0c332501eeb8a7ce0f5c9665f901cf071549e6eed0f1",
+          "bytes": 113645,
+          "width": 827,
+          "height": 530,
+          "license": "Public domain (EU anonymous + US publication before 1931)",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "Unknown author, vintage postcard scanned by Philaweb, Wikimedia Commons",
+          "confidence": "Named subject in source, visually checked",
+          "visibility": "public",
+          "incarnation": "riga-site-blackheads-house-i01"
+        },
+        {
+          "title": {
+            "ru": "Архивная открытка LNB",
+            "en": "LNB archival postcard"
+          },
+          "from": 1910,
+          "to": 1919,
+          "kind": "reference",
+          "source": "https://dom.lndb.lv/data/obj/4.html",
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Оригинальный источник по ссылке; файл не опубликован здесь.",
+            "en": "Source link only; no file published here."
+          }
+        }
+      ]
+    },
+    {
+      "id": "riga-site-town-hall",
+      "name": {
+        "ru": "Рижская ратуша",
+        "en": "Riga Town Hall"
+      },
+      "point": [
+        -152,
+        -368.1
+      ],
+      "lonlat": [
+        24.106176436732515,
+        56.94791318495601
+      ],
+      "district": "vecpilseta",
+      "address": "Rātslaukums 1",
+      "source": "https://dom.lndb.lv/data/obj/6379.html",
+      "structureId": null,
+      "registerCode": "01000070128001",
+      "periods": [
+        {
+          "from": 1700,
+          "to": 1748,
+          "state": "unknown",
+          "note": {
+            "ru": "Старое здание не доказано.",
+            "en": "Earlier hall not proven."
+          },
+          "source": "https://dom.lndb.lv/data/obj/6379.html",
+          "incarnation": null
+        },
+        {
+          "from": 1749,
+          "to": 1749,
+          "state": "absent",
+          "note": {
+            "ru": "Переход между зданиями.",
+            "en": "Transition between halls."
+          },
+          "source": "https://dom.lndb.lv/data/obj/6379.html",
+          "incarnation": null
+        },
+        {
+          "from": 1750,
+          "to": 1764,
+          "state": "construction",
+          "note": {
+            "ru": "Строительство ратуши XVIII века.",
+            "en": "Construction of 18th-century hall."
+          },
+          "source": "https://dom.lndb.lv/data/obj/6379.html",
+          "incarnation": "riga-site-town-hall-i01"
+        },
+        {
+          "from": 1765,
+          "to": 1940,
+          "state": "standing",
+          "note": {
+            "ru": "Старая ратуша, не восстановленная современная.",
+            "en": "Original town hall, not modern restoration."
+          },
+          "source": "https://dom.lndb.lv/data/obj/6379.html",
+          "incarnation": "riga-site-town-hall-i01"
+        },
+        {
+          "from": 1941,
+          "to": 1954,
+          "state": "ruin",
+          "note": {
+            "ru": "Руины после разрушения 1941 года.",
+            "en": "Ruins after destruction in 1941."
+          },
+          "source": "https://dom.lndb.lv/data/obj/6379.html",
+          "incarnation": "riga-site-town-hall-i01"
+        },
+        {
+          "from": 1955,
+          "to": 1963,
+          "state": "absent",
+          "note": {
+            "ru": "Старая ратуша отсутствует.",
+            "en": "Old hall absent."
+          },
+          "source": "https://dom.lndb.lv/data/obj/6379.html",
+          "incarnation": null
+        },
+        {
+          "from": 1964,
+          "to": 1999,
+          "state": "replacement",
+          "note": {
+            "ru": "Лабораторный корпус РПИ.",
+            "en": "RPI laboratory replacement."
+          },
+          "source": "https://dom.lndb.lv/data/obj/6379.html",
+          "incarnation": "riga-site-town-hall-i03"
+        },
+        {
+          "from": 2000,
+          "to": 2002,
+          "state": "construction",
+          "note": {
+            "ru": "Работы по восстановлению.",
+            "en": "Rebuilding."
+          },
+          "source": "https://dom.lndb.lv/data/obj/6379.html",
+          "incarnation": "riga-site-town-hall-i02"
+        },
+        {
+          "from": 2003,
+          "to": 2026,
+          "state": "reconstructed",
+          "note": {
+            "ru": "Восстановленная ратуша.",
+            "en": "Rebuilt town hall."
+          },
+          "source": "https://dom.lndb.lv/data/obj/6379.html",
+          "incarnation": "riga-site-town-hall-i02"
+        }
+      ],
+      "locationBasis": "Verified site position; not historical camera location; no survey mesh ID inferred",
+      "photos": [
+        {
+          "id": "town-hall-1917-1920",
+          "title": {
+            "ru": "Старая ратуша и площадь",
+            "en": "Old Town Hall and square"
+          },
+          "from": 1917,
+          "to": 1920,
+          "approximate": false,
+          "kind": "archival",
+          "file": "data/object-photos/town-hall-1917-1920.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Riga_town_hall.jpg",
+          "sha256": "ca088f98079bed13cc13237ff9c5b32dfe3e24578d6521b89455bea3cd8b6e35",
+          "bytes": 139511,
+          "width": 827,
+          "height": 533,
+          "license": "Public domain (EU anonymous + US publication before 1931)",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "Unknown author, vintage postcard scanned by Philaweb, Wikimedia Commons",
+          "confidence": "Named subject in source, visually checked",
+          "visibility": "public",
+          "incarnation": "riga-site-town-hall-i01"
+        },
+        {
+          "title": {
+            "ru": "Ратуша в Красном альбоме",
+            "en": "Town Hall, Red Album"
+          },
+          "from": 1895,
+          "to": 1904,
+          "kind": "reference",
+          "source": "https://www.rigamuz.lv/rvkm/en/izstade_virtuala_eng/the-red-album-of-rigas-snapshots/",
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Оригинальный источник по ссылке; файл не опубликован здесь.",
+            "en": "Source link only; no file published here."
+          }
+        }
+      ]
+    },
+    {
+      "id": "riga-site-st-peter",
+      "name": {
+        "ru": "Церковь Святого Петра",
+        "en": "St Peter's Church"
+      },
+      "point": [
+        39.95,
+        -406.44
+      ],
+      "lonlat": [
+        24.1093307285,
+        56.9475660547
+      ],
+      "district": "vecpilseta",
+      "address": "Skārņu iela 19 / Reformācijas laukums 1",
+      "source": "https://www.liveriga.com/lv/1628-sveta-petera-baznica",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 1940,
+          "state": "standing",
+          "note": {
+            "ru": "Историческая церковь до военных разрушений.",
+            "en": "Historic church before war damage."
+          },
+          "source": "https://www.liveriga.com/lv/1628-sveta-petera-baznica",
+          "incarnation": null
+        },
+        {
+          "from": 1941,
+          "to": 1969,
+          "state": "ruin",
+          "note": {
+            "ru": "Повреждения и последующее восстановление; точное состояние каждого года неизвестно.",
+            "en": "War damage and rebuilding; exact yearly state unknown."
+          },
+          "source": "https://www.liveriga.com/lv/1628-sveta-petera-baznica",
+          "incarnation": null
+        },
+        {
+          "from": 1970,
+          "to": 1979,
+          "state": "construction",
+          "note": {
+            "ru": "Башня восстановлена в 1970-х.",
+            "en": "Tower restored during the 1970s."
+          },
+          "source": "https://www.liveriga.com/lv/1628-sveta-petera-baznica",
+          "incarnation": null
+        },
+        {
+          "from": 1980,
+          "to": 2026,
+          "state": "reconstructed",
+          "note": {
+            "ru": "Восстановленный облик башни.",
+            "en": "Restored tower."
+          },
+          "source": "https://www.liveriga.com/lv/1628-sveta-petera-baznica",
+          "incarnation": null
+        }
+      ],
+      "locationBasis": "Verified site position; not historical camera location; no survey mesh ID inferred",
+      "photos": [
+        {
+          "id": "st-peter-1910-1918",
+          "title": {
+            "ru": "Западный фасад",
+            "en": "West facade"
+          },
+          "from": 1910,
+          "to": 1918,
+          "approximate": false,
+          "kind": "archival",
+          "file": "data/object-photos/st-peter-1910-1918.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Saint_Peters_Church_Riga_West_Facade.jpg",
+          "sha256": "56f27834012d936a2000eeb90d1caeff1d4bbd3b74a6bace97cb61d593b065ff",
+          "bytes": 125353,
+          "width": 590,
+          "height": 380,
+          "license": "Public domain (EU anonymous + US publication before 1931)",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "Unknown author, vintage postcard scanned by Philaweb, Wikimedia Commons",
+          "confidence": "Named subject in source, visually checked",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "riga-site-castle",
+      "name": {
+        "ru": "Рижский замок",
+        "en": "Riga Castle"
+      },
+      "point": [
+        -481.57,
+        -17.36
+      ],
+      "lonlat": [
+        24.100767374,
+        56.9510685217
+      ],
+      "district": "vecpilseta",
+      "address": "Pils laukums 3",
+      "source": "https://www.liveriga.com/en/3109-riga-castle",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 2026,
+          "state": "standing",
+          "note": {
+            "ru": "Комплекс существовал, облик и функции менялись.",
+            "en": "Complex existed and changed in appearance and use."
+          },
+          "source": "https://www.liveriga.com/en/3109-riga-castle",
+          "incarnation": null
+        }
+      ],
+      "locationBasis": "Verified site position; not historical camera location; no survey mesh ID inferred",
+      "photos": [
+        {
+          "id": "castle-1943",
+          "title": {
+            "ru": "Рижский замок, январь 1943",
+            "en": "Riga Castle, January 1943"
+          },
+          "from": 1943,
+          "to": 1943,
+          "approximate": false,
+          "kind": "archival",
+          "file": "data/object-photos/castle-1943.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2004-238,_Riga,_Schloss.jpg",
+          "sha256": "853e2c4c90fc5a6ccb7f989e43b9a81f2b0ac8c6c1b74537ba557aebc1d22a12",
+          "bytes": 37407,
+          "width": 800,
+          "height": 510,
+          "license": "CC BY-SA 3.0 Germany; unchanged archival scan",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+          "credit": "Bundesarchiv, Bild 146-2004-238 / Nerling, Dr. / CC-BY-SA 3.0",
+          "confidence": "Named subject in source, visually checked",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "riga-site-realschule",
+      "name": {
+        "ru": "Городское реальное училище",
+        "en": "City Realschule"
+      },
+      "point": [
+        -126.12,
+        336.21
+      ],
+      "lonlat": [
+        24.10662,
+        56.95424
+      ],
+      "district": "centrs",
+      "address": "Krišjāņa Valdemāra iela 1",
+      "source": "https://dom.lndb.lv/data/obj/4351.html",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 1875,
+          "state": "absent",
+          "note": {
+            "ru": "Именно этого здания ещё нет; прежний участок не реконструирован.",
+            "en": "This building not yet built; earlier site unknown."
+          },
+          "source": "https://dom.lndb.lv/data/obj/4351.html",
+          "incarnation": null
+        },
+        {
+          "from": 1876,
+          "to": 1879,
+          "state": "construction",
+          "note": {
+            "ru": "Строительство 1876–1879.",
+            "en": "Construction 1876–1879."
+          },
+          "source": "https://dom.lndb.lv/data/obj/4351.html",
+          "incarnation": null
+        },
+        {
+          "from": 1880,
+          "to": 2026,
+          "state": "standing",
+          "note": {
+            "ru": "Ныне Рижская государственная 2-я гимназия, тот же адрес.",
+            "en": "Now Riga State 2nd Gymnasium, same address."
+          },
+          "source": "https://dom.lndb.lv/data/obj/4351.html",
+          "incarnation": null
+        }
+      ],
+      "locationBasis": "Verified site position; not historical camera location; no survey mesh ID inferred",
+      "photos": [
+        {
+          "id": "realschule-1900",
+          "title": {
+            "ru": "Училище у канала",
+            "en": "School by the canal"
+          },
+          "from": 1900,
+          "to": 1900,
+          "approximate": true,
+          "kind": "archival",
+          "file": "data/object-photos/realschule-1900.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Riga1900Stadtrealschule.jpg",
+          "sha256": "69a82661fb80812282a50833a7cd9b607a41b6337daaca799e974e5c55c3380b",
+          "bytes": 267489,
+          "width": 1085,
+          "height": 711,
+          "license": "Public domain (anonymous c.1900 publication; pre-1931 publication)",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "Anonymous; Ansichten von Riga, Verlag von Ottomar Grünwald, Riga, c.1900, Wikimedia Commons",
+          "confidence": "Named subject in source, visually checked",
+          "visibility": "public"
+        },
+        {
+          "title": {
+            "ru": "То же здание — 2023",
+            "en": "Same building — 2023"
+          },
+          "from": 2023,
+          "to": 2023,
+          "kind": "reference",
+          "source": "https://commons.wikimedia.org/wiki/File:Kr_Valdemara_1.jpg",
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Оригинальный источник по ссылке; файл не опубликован здесь.",
+            "en": "Source link only; no file published here."
+          }
+        }
+      ]
+    },
+    {
+      "id": "riga-site-nativity",
+      "name": {
+        "ru": "Христорождественский собор",
+        "en": "Nativity Cathedral"
+      },
+      "point": [
+        398.48,
+        278.73
+      ],
+      "lonlat": [
+        24.1152434346,
+        56.9537160166
+      ],
+      "district": "centrs",
+      "address": "Brīvības bulvāris 23",
+      "source": "https://www.liveriga.com/en/visit/what-to-see/sightseeing/churches/riga-s-nativity-of-christ-cathedral",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 1875,
+          "state": "absent",
+          "note": {
+            "ru": "Этот собор ещё не построен.",
+            "en": "Cathedral not yet built."
+          },
+          "source": "https://www.liveriga.com/en/visit/what-to-see/sightseeing/churches/riga-s-nativity-of-christ-cathedral",
+          "incarnation": null
+        },
+        {
+          "from": 1876,
+          "to": 1883,
+          "state": "construction",
+          "note": {
+            "ru": "Строительство до освящения 1884.",
+            "en": "Construction prior to 1884 consecration."
+          },
+          "source": "https://www.liveriga.com/en/visit/what-to-see/sightseeing/churches/riga-s-nativity-of-christ-cathedral",
+          "incarnation": null
+        },
+        {
+          "from": 1884,
+          "to": 2026,
+          "state": "standing",
+          "note": {
+            "ru": "Собор сохранился; в советское время сменил функцию.",
+            "en": "Cathedral survived; function changed in Soviet era."
+          },
+          "source": "https://www.liveriga.com/en/visit/what-to-see/sightseeing/churches/riga-s-nativity-of-christ-cathedral",
+          "incarnation": null
+        }
+      ],
+      "locationBasis": "Verified site position; not historical camera location; no survey mesh ID inferred",
+      "photos": [
+        {
+          "title": {
+            "ru": "Архивная фотография, 1930-е",
+            "en": "Archival photo, 1930s"
+          },
+          "from": 1930,
+          "to": 1939,
+          "kind": "reference",
+          "source": "https://dom.lndb.lv/data/obj/56289.html",
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Оригинальный источник по ссылке; файл не опубликован здесь.",
+            "en": "Source link only; no file published here."
+          }
+        }
+      ]
+    },
+    {
+      "id": "riga-site-central-station",
+      "name": {
+        "ru": "Центральный вокзал",
+        "en": "Central Station"
+      },
+      "point": [
+        866.25,
+        -534.83
+      ],
+      "lonlat": [
+        24.12291,
+        56.9464
+      ],
+      "district": "latgale",
+      "address": "Stacijas laukums 2",
+      "source": "https://www.railbaltica.org/news/connecting-history-and-future-riga-central-railway-station/",
+      "structureId": null,
+      "registerCode": "01000042004001",
+      "periods": [
+        {
+          "from": 1700,
+          "to": 1860,
+          "state": "absent",
+          "note": {
+            "ru": "Железнодорожный вокзал ещё не открыт; точный прежний вид места не восстановлен.",
+            "en": "Railway station not opened; earlier site appearance unverified."
+          },
+          "source": "https://www.railbaltica.org/news/connecting-history-and-future-riga-central-railway-station/",
+          "incarnation": null
+        },
+        {
+          "from": 1861,
+          "to": 1956,
+          "state": "standing",
+          "note": {
+            "ru": "Вокзал открылся в октябре 1861; неоднократно расширялся и изменялся.",
+            "en": "Opened October 1861; subsequently expanded and altered."
+          },
+          "source": "https://www.railbaltica.org/news/connecting-history-and-future-riga-central-railway-station/",
+          "incarnation": "station-old"
+        },
+        {
+          "from": 1957,
+          "to": 1959,
+          "state": "construction",
+          "note": {
+            "ru": "Началось строительство нового вокзала; старый вокзал сохранялся.",
+            "en": "New station construction began; old facility remained."
+          },
+          "source": "https://www.infrastruktura.ldz.lv/lv/Rigas-Centralo-dzelzcela-staciju-turpmak-greznos-jauns-uzraksts-Centrala-stacija-Riga",
+          "incarnation": "station-old / station-new"
+        },
+        {
+          "from": 1960,
+          "to": 1965,
+          "state": "construction",
+          "note": {
+            "ru": "Новый вокзал открыт в 1960; этапы реконструкции до 1965. Старый терминал снесён в 1960-х; точный контур периода не восстановлен.",
+            "en": "New station opened 1960; work completed 1965. Old terminal demolished in the 1960s; exact footprints unverified."
+          },
+          "source": "https://www.railbaltica.org/news/connecting-history-and-future-riga-central-railway-station/",
+          "incarnation": "station-old / station-new"
+        },
+        {
+          "from": 1966,
+          "to": 1997,
+          "state": "replacement",
+          "note": {
+            "ru": "Послевоенный вокзал вместо старого.",
+            "en": "Postwar station replaces earlier terminus."
+          },
+          "source": "https://www.infrastruktura.ldz.lv/lv/Rigas-Centralo-dzelzcela-staciju-turpmak-greznos-jauns-uzraksts-Centrala-stacija-Riga",
+          "incarnation": "station-new"
+        },
+        {
+          "from": 1998,
+          "to": 2003,
+          "state": "construction",
+          "note": {
+            "ru": "Модернизация и интеграция с Origo.",
+            "en": "Renovation and integration with Origo."
+          },
+          "source": "https://www.railbaltica.org/news/connecting-history-and-future-riga-central-railway-station/",
+          "incarnation": "station-new"
+        },
+        {
+          "from": 2004,
+          "to": 2022,
+          "state": "standing",
+          "note": {
+            "ru": "Современный вокзал, изменённый в 1998–2003.",
+            "en": "Modern station, changed in 1998–2003."
+          },
+          "source": "https://www.railbaltica.org/news/connecting-history-and-future-riga-central-railway-station/",
+          "incarnation": "station-new"
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "state": "construction",
+          "note": {
+            "ru": "Новый этап Rail Baltica; точный текущий статус конструкций не известен из съёмки 2021–2022.",
+            "en": "Rail Baltica works; actual current status not established from the 2021–22 survey."
+          },
+          "source": "https://www.infrastruktura.ldz.lv/lv/Rigas-Centralo-dzelzcela-staciju-turpmak-greznos-jauns-uzraksts-Centrala-stacija-Riga",
+          "incarnation": "rail-baltica"
+        }
+      ],
+      "photos": [
+        {
+          "title": {
+            "ru": "Архив музея железной дороги: 1920-е",
+            "en": "Railway museum photo: 1920s"
+          },
+          "kind": "reference",
+          "source": "https://www.railbaltica.org/news/connecting-history-and-future-riga-central-railway-station/",
+          "from": 1920,
+          "to": 1929,
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Ссылка на источник; изображение не публикуется здесь.",
+            "en": "Source link only; no file republished."
+          }
+        },
+        {
+          "title": {
+            "ru": "Архив музея железной дороги: 1934",
+            "en": "Railway museum photo: 1934"
+          },
+          "kind": "reference",
+          "source": "https://www.railbaltica.org/news/connecting-history-and-future-riga-central-railway-station/",
+          "from": 1934,
+          "to": 1934,
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Ссылка на источник; изображение не публикуется здесь.",
+            "en": "Source link only; no file republished."
+          }
+        },
+        {
+          "title": {
+            "ru": "История вокзала",
+            "en": "Station historical source"
+          },
+          "kind": "reference",
+          "source": "https://www.rigacv.lv/articles/rigas_stacija/",
+          "from": 1861,
+          "to": 1965,
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Ссылка на источник; изображение не публикуется здесь.",
+            "en": "Source link only; no file republished."
+          }
+        }
+      ],
+      "locationBasis": "Verified approximate site position; no historical footprint or survey mesh ID inferred",
+      "locationSource": "https://www.openstreetmap.org/node/7799405223",
+      "future": [
+        {
+          "from": 2027,
+          "to": 2030,
+          "state": "scenario",
+          "note": {
+            "ru": "Проект Rail Baltica; завершение в 2030 не подтверждено.",
+            "en": "Rail Baltica project; completion by 2030 not confirmed."
+          },
+          "source": "https://www.railbaltica.org/news/connecting-history-and-future-riga-central-railway-station/",
+          "incarnation": "rail-baltica"
+        }
+      ]
+    },
+    {
+      "id": "riga-site-bastion-hill",
+      "name": {
+        "ru": "Бастионная горка",
+        "en": "Bastion Hill"
+      },
+      "point": [
+        126.27,
+        85.83
+      ],
+      "lonlat": [
+        24.1107628942,
+        56.9519871213
+      ],
+      "district": "centrs",
+      "address": "Bastejkalns",
+      "source": "https://www.liveriga.com/en/2989-bastion-hill/",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 1856,
+          "state": "standing",
+          "note": {
+            "ru": "Здесь находились укрепления, бастионы, рвы и валы. Точная историческая геометрия пока не восстановлена.",
+            "en": "Fortified bastions, moats and ramparts; exact historical geometry not reconstructed."
+          },
+          "source": "https://www.rigamuz.lv/rvkm/en/ekspoz_eng/riga-history-riga-within-the-russian-empire-mid-19th-cent-1918/",
+          "incarnation": "fortifications"
+        },
+        {
+          "from": 1857,
+          "to": 1887,
+          "state": "construction",
+          "note": {
+            "ru": "Снос укреплений и постепенное создание парка во второй половине XIX века. На карте 1864 только подлинный геопривязанный пилот.",
+            "en": "Mid-19th century demolitions and gradual park development; 1864 overlay is limited to the surveyed pilot."
+          },
+          "source": "https://www.rigamuz.lv/rvkm/en/ekspoz_eng/riga-history-riga-within-the-russian-empire-mid-19th-cent-1918/",
+          "incarnation": "transformation"
+        },
+        {
+          "from": 1888,
+          "to": 2026,
+          "state": "replacement",
+          "note": {
+            "ru": "Парк на территории прежних укреплений.",
+            "en": "Park occupying the former fortifications."
+          },
+          "source": "https://www.liveriga.com/en/2989-bastion-hill/",
+          "incarnation": "park"
+        }
+      ],
+      "photos": [
+        {
+          "title": {
+            "ru": "Музей Риги: снос валов 15 ноября 1857",
+            "en": "Museum of Riga: dismantling of the ramparts 15 November 1857"
+          },
+          "kind": "reference",
+          "source": "https://www.rigamuz.lv/rvkm/en/ekspoz_eng/riga-history-riga-within-the-russian-empire-mid-19th-cent-1918/",
+          "from": 1857,
+          "to": 1857,
+          "visibility": "link-only"
+        }
+      ],
+      "locationBasis": "Verified approximate site position; no historical footprint or survey mesh ID inferred"
+    },
+    {
+      "id": "riga-future-andrejsala",
+      "name": {
+        "ru": "Андрейсала — Riga Waterfront",
+        "en": "Andrejsala — Riga Waterfront"
+      },
+      "point": [
+        -667.38,
+        1981.21
+      ],
+      "lonlat": [
+        24.09775960630791,
+        56.96902520664275
+      ],
+      "district": "petersala-andrejsala",
+      "address": "Pētersala-Andrejsala",
+      "source": "https://citify.eu/en/projects/35148/riga-waterfront/",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [],
+      "photos": [
+        {
+          "title": {
+            "ru": "Городские проекты: официальный 3D-слой",
+            "en": "Municipal development projects: official 3D layer"
+          },
+          "kind": "reference",
+          "source": "https://georiga.eu/en/news/new-map-city-development-projects/",
+          "from": 2026,
+          "to": 2030,
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Ссылка на источник; изображение не публикуется здесь.",
+            "en": "Source link only; no file republished."
+          }
+        },
+        {
+          "title": {
+            "ru": "Club Residences — строительство, данные Citify",
+            "en": "Club Residences — undergoing, Citify"
+          },
+          "kind": "reference",
+          "source": "https://citify.eu/en/projects/203640/riga-waterfront-club-residences/",
+          "from": 2026,
+          "to": 2030,
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Ссылка на источник; изображение не публикуется здесь.",
+            "en": "Source link only; no file republished."
+          }
+        }
+      ],
+      "locationBasis": "Municipal neighbourhood boundary centroid, not the footprint or location of an individual project",
+      "futureOnly": true,
+      "areaMarker": true,
+      "future": [
+        {
+          "from": 2027,
+          "to": 2030,
+          "state": "scenario",
+          "note": {
+            "ru": "Планируемый проект на Андрейсале; маркер района, не контур строительства. Завершение к 2030 не подтверждено.",
+            "en": "Planned development; district marker, not a construction footprint. Completion by 2030 not confirmed."
+          },
+          "source": "https://citify.eu/en/projects/35148/riga-waterfront/",
+          "incarnation": null
+        }
+      ]
+    },
+    {
+      "id": "riga-future-skanste",
+      "name": {
+        "ru": "Скансте — стратегия 2030",
+        "en": "Skanste — 2030 strategy"
+      },
+      "point": [
+        675.11,
+        2205.91
+      ],
+      "lonlat": [
+        24.11984699401558,
+        56.971024617887416
+      ],
+      "district": "skanste",
+      "address": "Skanste",
+      "source": "https://www.skanste.lv/en/skanste-neighborhood/skanste-2030/",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [],
+      "photos": [
+        {
+          "title": {
+            "ru": "Городские проекты: официальный 3D-слой",
+            "en": "Municipal development projects: official 3D layer"
+          },
+          "kind": "reference",
+          "source": "https://georiga.eu/en/news/new-map-city-development-projects/",
+          "from": 2026,
+          "to": 2030,
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Ссылка на источник; изображение не публикуется здесь.",
+            "en": "Source link only; no file republished."
+          }
+        },
+        {
+          "title": {
+            "ru": "Локальная планировка Скансте",
+            "en": "Local plan"
+          },
+          "kind": "reference",
+          "source": "https://skanste.lv/lv/skanstes-lokalplanojums/",
+          "from": 2026,
+          "to": 2030,
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Ссылка на источник; изображение не публикуется здесь.",
+            "en": "Source link only; no file republished."
+          }
+        }
+      ],
+      "locationBasis": "Municipal neighbourhood boundary centroid, not the footprint or location of an individual project",
+      "futureOnly": true,
+      "areaMarker": true,
+      "future": [
+        {
+          "from": 2027,
+          "to": 2030,
+          "state": "scenario",
+          "note": {
+            "ru": "Долгосрочная стратегия развития района. Маркер района, не модель отдельных домов. Сроки и состав не гарантированы.",
+            "en": "Long-term neighbourhood development strategy. District marker, not individual buildings. Timing and scope not guaranteed."
+          },
+          "source": "https://www.skanste.lv/en/skanste-neighborhood/skanste-2030/",
+          "incarnation": null
+        }
+      ]
+    }
+  ]
+}
