@@ -1,0 +1,25 @@
+{
+  "origin": [
+    2682525,
+    1227900,
+    420
+  ],
+  "bounds": [
+    2681650,
+    1227100,
+    2683400,
+    1228700
+  ],
+  "source": "swissBUILDINGS3D 3.0 Beta | 2025 | tile 1131-21",
+  "totalTileMembers": 2862,
+  "croppedBuildings": 1919,
+  "triangles": 141156,
+  "nonTriangleSourcePolygons": 0,
+  "sourcePolygons": 141156,
+  "groups": {
+    "roof": 36409,
+    "wall": 81362,
+    "ground": 23385,
+    "other": 0
+  }
+}

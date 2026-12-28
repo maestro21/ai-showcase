@@ -1,0 +1,157 @@
+[
+  {
+    "id": "spinnerei",
+    "archiveId": "MH03-1164",
+    "title": {
+      "en": "Spinning mill on the Lorze",
+      "de": "Spinnerei an der Lorze"
+    },
+    "date": "1918–1937",
+    "place": "Spinnerei",
+    "artist": "Walter Mittelholzer",
+    "institution": "ETH-Bibliothek Zürich, Bildarchiv",
+    "source": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Baar,_Spinnerei_Baar-Inlandfl%C3%BCge-LBS_MH03-1164.tif",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "original": {
+      "path": "photos/spinnerei-archive.webp",
+      "size": [
+        1280,
+        897
+      ],
+      "sha256": "375168dd242664cd30fb9b80cd638cc37892f03e7c13b7b77a6d6e3123770df9",
+      "sourcePreviewSha256": "2624955caddfbb2c86a5b033ec97b97c8467957dceb2ea199b983cb348b193e4"
+    },
+    "restored": {
+      "path": "photos/spinnerei-restored.webp",
+      "size": [
+        2472,
+        1728
+      ],
+      "sha256": "28b34063d1a10e41485d45c392457a6c84aa9d6b70c22a88e97473614d782b05",
+      "type": "Owner provided AI colour reconstruction",
+      "sourceSha256": "65a5471aa942a89d04a3adaa5c97f46ae2bc4f104d09dbf736a5f4e58810d15b",
+      "lineage": "Visually matched aerial scene; original ETH record verified; colours and some details inferred."
+    }
+  },
+  {
+    "id": "aerial-1919",
+    "archiveId": "MH01-002267",
+    "title": {
+      "en": "Baar from 100 metres",
+      "de": "Baar aus 100 Metern"
+    },
+    "date": "1919",
+    "place": "Baar",
+    "artist": "Walter Mittelholzer",
+    "institution": "ETH-Bibliothek Zürich, Bildarchiv",
+    "source": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Baar_aus_100_m-Inlandfl%C3%BCge-LBS_MH01-002267.tif",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "original": {
+      "path": "photos/aerial-1919-archive.webp",
+      "size": [
+        1280,
+        892
+      ],
+      "sha256": "913a110a344f1319092b7c4ade3472075f8ce5398eb3479f1fa6d138a069b921",
+      "sourcePreviewSha256": "7fe40ce180e69eb4cabf2a680cd04b684bda35ed832a350d16a77039b18ca6e9"
+    },
+    "restored": {
+      "path": "photos/aerial-1919-restored.webp",
+      "size": [
+        1241,
+        864
+      ],
+      "sha256": "055a734c313802d926ede64ddc0f14eaaa578eda39ec15e3c7e40d095d0ffda2",
+      "type": "Owner provided AI colour reconstruction",
+      "sourceSha256": "a6017b945b17db7f14536567d8098f6ca7203625f3817b59f45fcbcc2d3701ad",
+      "lineage": "Visually matched aerial scene; original ETH record verified; colours and some details inferred."
+    }
+  },
+  {
+    "id": "station-1931",
+    "archiveId": "MH01-006572",
+    "title": {
+      "en": "Neumühle and railway station",
+      "de": "Neumühle und Bahnhof"
+    },
+    "date": "19 August 1931",
+    "place": "Bahnhof",
+    "artist": "Walter Mittelholzer",
+    "institution": "ETH-Bibliothek Zürich, Bildarchiv",
+    "source": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Baar,_Neum%C3%BChle,_Bahnhof_aus_50_m-Inlandfl%C3%BCge-LBS_MH01-006572.tif",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "original": {
+      "path": "photos/station-1931-archive.webp",
+      "size": [
+        1280,
+        878
+      ],
+      "sha256": "6d2c557095ddd8e0ce07768b3789fe4fc8227b4e7bb948c005f35c99f0d46cfb",
+      "sourcePreviewSha256": "d2d1af6255be79b4eb8a819ce31beb96bb682fccd84b65737303672741210f6b"
+    },
+    "restored": {
+      "path": "photos/station-1931-restored.webp",
+      "size": [
+        1237,
+        848
+      ],
+      "sha256": "a6a2a4146cd546f92b74b82df41687c066eb4b85741914006f8dcfcefdb6855f",
+      "type": "Owner provided AI colour reconstruction",
+      "sourceSha256": "1ddd047c95799f8cd4e8fc0b8e2ac0c68c2561960b9892cf120c7ef7b6373e40",
+      "lineage": "Visually matched aerial scene; original ETH record verified; colours and some details inferred."
+    }
+  },
+  {
+    "id": "church-1931",
+    "archiveId": "MH01-006106",
+    "title": {
+      "en": "Baar with St. Martin church",
+      "de": "Baar mit Kirche St. Martin"
+    },
+    "date": "1931",
+    "place": "St. Martin",
+    "artist": "Walter Mittelholzer",
+    "institution": "ETH-Bibliothek Zürich, Bildarchiv",
+    "source": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Baar_mit_Kirche_aus_100_m-Inlandfl%C3%BCge-LBS_MH01-006106.tif",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "original": {
+      "path": "photos/church-1931-archive.webp",
+      "size": [
+        1280,
+        915
+      ],
+      "sha256": "109adfd94f1f037f4878b39a52cb9a91f23e1b650cccc79c1cea56ec9431938c",
+      "sourcePreviewSha256": "f6aacb3d260dcae08c6e0275796aa123fb829428a99b10931ef0e314f41d72dd"
+    },
+    "restored": null
+  },
+  {
+    "id": "brewery-1960",
+    "archiveId": "H1-022324",
+    "title": {
+      "en": "Baar brewery",
+      "de": "Brauerei Baar"
+    },
+    "date": "1960",
+    "place": "Brauerei",
+    "artist": "Werner Friedli",
+    "institution": "ETH-Bibliothek Zürich, Bildarchiv",
+    "source": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Baar,_Brauerei-LBS_H1-022324.tif",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original": {
+      "path": "photos/brewery-1960-archive.webp",
+      "size": [
+        1280,
+        900
+      ],
+      "sha256": "295b2ac4d5b0e6ed4d75d1774df711be9969762f9fd577dc40b31334bf144474",
+      "sourcePreviewSha256": "45c267efb37793653b33fbe4d777ab4db4438ed4d862fbef08568475c5e23b83"
+    },
+    "restored": null
+  }
+]

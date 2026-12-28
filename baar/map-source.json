@@ -1,0 +1,65 @@
+[
+  {
+    "year": 1860,
+    "layer": "ch.swisstopo.hiks-dufour",
+    "url": "https://wms.geo.admin.ch/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ch.swisstopo.hiks-dufour&STYLES=&CRS=EPSG%3A2056&BBOX=2681650%2C1227100%2C2683400%2C1228700&WIDTH=1050&HEIGHT=960&FORMAT=image%2Fpng",
+    "bytes": 156601,
+    "sha256": "20f4f8af280fcb13ae155d05a813bcd2a3e3b4b6b7f49cdc89b0acfa91efe498"
+  },
+  {
+    "year": 1890,
+    "layer": "ch.swisstopo.hiks-siegfried",
+    "url": "https://wms.geo.admin.ch/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ch.swisstopo.hiks-siegfried&STYLES=&CRS=EPSG%3A2056&BBOX=2681650%2C1227100%2C2683400%2C1228700&WIDTH=1050&HEIGHT=960&FORMAT=image%2Fpng&TIME=1890",
+    "bytes": 2288799,
+    "sha256": "600f6e1e0f5a5dc84713547f6c4b28fe8e427c151c3cd5051281e4bb8d8b2523"
+  },
+  {
+    "year": 1900,
+    "layer": "ch.swisstopo.hiks-siegfried",
+    "url": "https://wms.geo.admin.ch/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ch.swisstopo.hiks-siegfried&STYLES=&CRS=EPSG%3A2056&BBOX=2681650%2C1227100%2C2683400%2C1228700&WIDTH=1050&HEIGHT=960&FORMAT=image%2Fpng&TIME=1900",
+    "bytes": 2162033,
+    "sha256": "a878b330168f43810ef941235aa5d5f42b6a38765bf24e12569ff564af87899e"
+  },
+  {
+    "year": 1980,
+    "layer": "ch.swisstopo.pixelkarte-farbe-pk25.noscale",
+    "url": "https://wms.geo.admin.ch/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ch.swisstopo.pixelkarte-farbe-pk25.noscale&STYLES=&CRS=EPSG%3A2056&BBOX=2681650%2C1227100%2C2683400%2C1228700&WIDTH=1050&HEIGHT=960&FORMAT=image%2Fpng&TIME=1980",
+    "bytes": 2536733,
+    "sha256": "9e97e4afb1871b5ba4db7068cae1e4ddf55f49d3cfff46a2b7eb1288b3ef8190"
+  },
+  {
+    "year": 2025,
+    "layer": "ch.swisstopo.pixelkarte-farbe-pk25.noscale",
+    "url": "https://wms.geo.admin.ch/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ch.swisstopo.pixelkarte-farbe-pk25.noscale&STYLES=&CRS=EPSG%3A2056&BBOX=2681650%2C1227100%2C2683400%2C1228700&WIDTH=1050&HEIGHT=960&FORMAT=image%2Fpng&TIME=2025",
+    "bytes": 1306576,
+    "sha256": "85fa63318b2e76302a48e31e03d4a2fe65dcd8b4ef6cf49eeb08e0b7b74b738f"
+  },
+  {
+    "year": 1920,
+    "layer": "ch.swisstopo.hiks-siegfried",
+    "url": "https://wms.geo.admin.ch/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ch.swisstopo.hiks-siegfried&STYLES=&CRS=EPSG%3A2056&BBOX=2681650%2C1227100%2C2683400%2C1228700&WIDTH=1050&HEIGHT=960&FORMAT=image%2Fpng&TIME=1920",
+    "bytes": 2369733,
+    "sha256": "876cade0055e2f3fc058a6b48fe3d2e882ca2fe8eb67645714a816b69ee0dd97"
+  },
+  {
+    "year": 1960,
+    "layer": "ch.swisstopo.pixelkarte-farbe-pk25.noscale",
+    "url": "https://wms.geo.admin.ch/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ch.swisstopo.pixelkarte-farbe-pk25.noscale&STYLES=&CRS=EPSG%3A2056&BBOX=2681650%2C1227100%2C2683400%2C1228700&WIDTH=1050&HEIGHT=960&FORMAT=image%2Fpng&TIME=1960",
+    "bytes": 2737158,
+    "sha256": "480c7b75f34218d8cdbadab67e490c94503ed5a390a7998a97102c77d2cddc62"
+  },
+  {
+    "year": 1970,
+    "layer": "ch.swisstopo.pixelkarte-farbe-pk25.noscale",
+    "url": "https://wms.geo.admin.ch/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ch.swisstopo.pixelkarte-farbe-pk25.noscale&STYLES=&CRS=EPSG%3A2056&BBOX=2681650%2C1227100%2C2683400%2C1228700&WIDTH=1050&HEIGHT=960&FORMAT=image%2Fpng&TIME=1970",
+    "bytes": 2594631,
+    "sha256": "acfc80cd8fbf2dcc1eef28a65f0eb25d56b1f0c7ded5b23ee27a31a5703e661e"
+  },
+  {
+    "year": "ortho",
+    "layer": "ch.swisstopo.swissimage",
+    "url": "https://wms.geo.admin.ch/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ch.swisstopo.swissimage&STYLES=&CRS=EPSG%3A2056&BBOX=2681650%2C1227100%2C2683400%2C1228700&WIDTH=1050&HEIGHT=960&FORMAT=image%2Fpng",
+    "bytes": 2953175,
+    "sha256": "01953f0ec70aaba87ef793f54a33398871425dec20ba62936b6e95946231470f"
+  }
+]

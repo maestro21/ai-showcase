@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Bahnhof",
+    "e": 2682240.0,
+    "n": 1227740.0,
+    "label": "<i>Bus</i> <b>Baar, Bahnhof</b>",
+    "source": "https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Baar+Bahnhof&type=locations&limit=2&sr=2056",
+    "accuracy": "current address or stop anchor, not historical camera"
+  },
+  {
+    "name": "Rathaus",
+    "e": 2682437.25,
+    "n": 1227647.375,
+    "label": "Rathausstrasse 2 <b>6340 Baar</b>",
+    "source": "https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Rathausstrasse+2+Baar&type=locations&limit=2&sr=2056",
+    "accuracy": "current address or stop anchor, not historical camera"
+  },
+  {
+    "name": "St. Martin",
+    "e": 2682114.5,
+    "n": 1227443.125,
+    "label": "Kirchgasse 1 <b>6340 Baar</b>",
+    "source": "https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Kirchgasse+1+Baar&type=locations&limit=2&sr=2056",
+    "accuracy": "current address or stop anchor, not historical camera"
+  },
+  {
+    "name": "Spinnerei",
+    "e": 2683223.5,
+    "n": 1227841.5,
+    "label": "Langgasse 40 <b>6340 Baar</b>",
+    "source": "https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Langgasse+40+Baar&type=locations&limit=2&sr=2056",
+    "accuracy": "current address or stop anchor, not historical camera"
+  },
+  {
+    "name": "Brauerei",
+    "e": 2683060.0,
+    "n": 1227840.0,
+    "label": "<i>Bus</i> <b>Baar, Brauerei</b>",
+    "source": "https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Baar+Brauerei&type=locations&limit=2&sr=2056",
+    "accuracy": "current address or stop anchor, not historical camera"
+  },
+  {
+    "name": "Marktgasse",
+    "e": 2682521.5,
+    "n": 1227713.875,
+    "label": "<i>Schul- und Hochschulareal</i> <b>Schulhaus Marktgasse</b> (ZG) - Baar",
+    "source": "https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Marktgasse+Baar&type=locations&limit=2&sr=2056",
+    "accuracy": "current address or stop anchor, not historical camera"
+  }
+]
