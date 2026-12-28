@@ -8,7 +8,7 @@ const query=new URLSearchParams(location.search);
 let objects,chosen=null,year=Math.max(1700,Math.min(2030,Number(query.get("year"))||2022)),viewMode=query.get("view")==="map"?"map":"3d",paper=null,paperTexture=null;
 const text={ru:await (await fetch(moduleUrl("i18n/ru.json"))).json(),en:await (await fetch(moduleUrl("i18n/en.json"))).json()};
 let lang=new URLSearchParams(location.search).get("lang")??localStorage.getItem("citytime.lang")??(navigator.language?.toLowerCase().startsWith("ru")?"ru":"en");if(!["ru","en"].includes(lang))lang="en";
-let manifest,active,nonce=0,pending=false,readyTiles=0,boundaries,mapIndex,mapPlane=null,mapTexture=null,mapLoadVersion=0,baseEnabled=query.get("base")!=="off",overviewBox=null,overviewOriginal=null,schoolCfg=null,schoolNode=null,schoolOverlay=null,schoolTexture=null,facadeEnabled=query.get("facade")!=="off";
+let manifest,active,nonce=0,pending=false,readyTiles=0,boundaries,mapIndex,mapPlane=null,mapTexture=null,mapLoadVersion=0,baseEnabled=query.get("base")!=="off",overviewBox=null,overviewOriginal=null,schoolCfg=null,schoolNode=null,schoolOverlay=null,schoolTexture=null,facadeEnabled=query.get("facade")!=="off",historicBorders=null,historicBorderEnabled=query.get("extent")!=="off";
 const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:"low-power"});
 renderer.setClearColor(0xe4ebed);
 renderer.setPixelRatio(Math.min(window.devicePixelRatio,1.5));
@@ -97,7 +97,7 @@ function focusFacade(){
 }
 function syncUrl(){
  if(!active)return;
- const url=new URL(location.href);url.searchParams.set("view",q("#overview-pane").hidden?viewMode:"overview");url.searchParams.set("base",baseEnabled?"on":"off");url.searchParams.set("facade",facadeEnabled?"on":"off");url.searchParams.set("district",active.id);url.searchParams.set("year",String(year));if(chosen)url.searchParams.set("site",chosen.id);else url.searchParams.delete("site");history.replaceState(null,"",url);q("#modehistory").href=makeUrl("history",chosen,year,active.id);document.body.dataset.year=String(year);document.body.dataset.view=q("#overview-pane").hidden?viewMode:"overview";document.body.dataset.site=chosen?.id??"";
+ const url=new URL(location.href);url.searchParams.set("view",q("#overview-pane").hidden?viewMode:"overview");url.searchParams.set("base",baseEnabled?"on":"off");url.searchParams.set("facade",facadeEnabled?"on":"off");url.searchParams.set("extent",historicBorderEnabled?"on":"off");url.searchParams.set("district",active.id);url.searchParams.set("year",String(year));if(chosen)url.searchParams.set("site",chosen.id);else url.searchParams.delete("site");history.replaceState(null,"",url);q("#modehistory").href=makeUrl("history",chosen,year,active.id);document.body.dataset.year=String(year);document.body.dataset.view=q("#overview-pane").hidden?viewMode:"overview";document.body.dataset.site=chosen?.id??"";
 }
 function focusSite(site){
  const e=manifest.origin[0]+site.point[0],n=manifest.origin[1]+site.point[1],reach=115;fit([e-reach,n-reach,0,e+reach,n+reach,80]);
@@ -112,7 +112,7 @@ function updateObjectUI(){
  q("#year-label").textContent=objectText("viewYear",lang);q("#year-output").textContent=year;q("#city-year").value=String(year);
  q("#mode3d").textContent=objectText("view3d",lang);q("#modemap").textContent=objectText("viewMap",lang);q("#modehistory").textContent=objectText("viewHistory",lang);
  q("#mode3d").classList.toggle("active",viewMode==="3d");q("#modemap").classList.toggle("active",viewMode==="map");
- q("#site-label").textContent=objectText("objectLabel",lang);q("#base-label").textContent=objectText("baseMap",lang);q("#base-toggle").checked=baseEnabled;q("#map-source-label").textContent=objectText("baseSources",lang);q("#map-manifest-link").href=moduleUrl("../data/basemap/manifest.json");q("#map-osm-link").href=moduleUrl("../data/basemap/osm-city.json.gz");q("#map-riga-link").href=moduleUrl("../data/basemap/municipal-streets.kml.gz");q("#metrics-label").textContent=lang==="ru"?"GEO Riga LOD2":"GEO Riga LOD2";
+ q("#site-label").textContent=objectText("objectLabel",lang);q("#base-label").textContent=objectText("baseMap",lang);q("#base-toggle").checked=baseEnabled;q("#historic-border-toggle").checked=historicBorderEnabled;q("#historic-border-label").textContent=objectText("extentLabel",lang);q("#map-source-label").textContent=objectText("baseSources",lang);q("#map-manifest-link").href=moduleUrl("../data/basemap/manifest.json");q("#map-osm-link").href=moduleUrl("../data/basemap/osm-city.json.gz");q("#map-riga-link").href=moduleUrl("../data/basemap/municipal-streets.kml.gz");q("#metrics-label").textContent=lang==="ru"?"GEO Riga LOD2":"GEO Riga LOD2";
  const sel=q("#site-select"),opts=[new Option(objectText("allSites",lang),"")];
  for(const item of objects.sites)opts.push(new Option(objectName(item,lang),item.id));
  sel.replaceChildren(...opts);sel.value=chosen?.id??"";
@@ -155,7 +155,7 @@ function changeView(mode){viewMode=mode;q("#overview-pane").hidden=true;if(activ
 q("#city-year").oninput=()=>changeYear(q("#city-year").value);
 for(const btn of document.querySelectorAll("[data-year]"))btn.onclick=()=>changeYear(btn.dataset.year);
 q("#mode3d").onclick=()=>changeView("3d");q("#modemap").onclick=()=>changeView("map");
-q("#site-select").onchange=()=>{q("#overview-pane").hidden=true;selectSite(q("#site-select").value,true);};q("#base-toggle").onchange=()=>{baseEnabled=q("#base-toggle").checked;applyTime();syncUrl();};q("#facade-toggle").onchange=()=>{facadeEnabled=q("#facade-toggle").checked;updateSchool();syncUrl();ask();};q("#facade-focus").onclick=()=>focusFacade();
+q("#site-select").onchange=()=>{q("#overview-pane").hidden=true;selectSite(q("#site-select").value,true);};q("#base-toggle").onchange=()=>{baseEnabled=q("#base-toggle").checked;applyTime();syncUrl();};q("#facade-toggle").onchange=()=>{facadeEnabled=q("#facade-toggle").checked;updateSchool();syncUrl();ask();};q("#facade-focus").onclick=()=>focusFacade();q("#historic-border-toggle").onchange=()=>{historicBorderEnabled=q("#historic-border-toggle").checked;renderOverviewClusters();syncUrl();};
 
 const svgNS="http://www.w3.org/2000/svg";
 async function mapOverview(){
@@ -173,10 +173,19 @@ async function mapOverview(){
   }
   renderOverviewClusters();ui();
 }
+function renderHistoricBoundary(){
+ if(!historicBorders||!boundaries)return;const map=q("#district-map");map.querySelector("#historical-boundary-layer")?.remove();const g=document.createElementNS(svgNS,"g");g.id="historical-boundary-layer";g.style.pointerEvents="none";const status=q("#historic-boundary-status");status.hidden=!historicBorderEnabled;if(!historicBorderEnabled){document.body.dataset.boundaryYear="";return;}
+ const pathOf=rings=>rings.map(r=>"M"+r.map(p=>p.join(",")).join("L")+"Z").join(" ");
+ const modern=document.createElementNS(svgNS,"path");modern.setAttribute("d",pathOf(historicBorders.modern.rings));modern.classList.add("modern-admin-border");if(year<2026)modern.classList.add("reference");g.append(modern);
+ const src=q("#historic-boundary-source"),note=q("#historic-boundary-text");
+ if(year>=2026){note.textContent=objectText("boundaryModern",lang);src.href=historicBorders.modernSource;src.textContent=objectText("sourceLink",lang);document.body.dataset.boundaryYear="2026";}
+ else{const state=[...historicBorders.states].reverse().find(s=>s.year<=year);if(state){const historic=document.createElementNS(svgNS,"path");historic.classList.add("historic-annexed-land");historic.setAttribute("fill-rule","evenodd");historic.setAttribute("d",state.polygons.map(pathOf).join(" "));g.insertBefore(historic,modern);note.textContent=(state.year===1600?objectText("seventeenth",lang):String(state.year))+" · "+objectText("boundarySchematic",lang);src.href=historicBorders.historicalSource;src.textContent=objectText("sourceLink",lang);document.body.dataset.boundaryYear=String(state.year);}}
+ map.append(g);
+}
 function renderOverviewClusters(){
  if(!boundaries||!objects||!overviewBox)return;
- const map=q("#district-map");map.querySelector("#site-clusters")?.remove();const g=document.createElementNS(svgNS,"g");g.id="site-clusters";
- const sites=objects.sites.filter(o=>!o.futureOnly||year>2026),groups=new Map();
+ const map=q("#district-map");map.querySelector("#site-clusters")?.remove();renderHistoricBoundary();const g=document.createElementNS(svgNS,"g");g.id="site-clusters";
+ const sites=objects.sites.filter(o=>(!o.futureOnly||year>2026)&&objectState(o,year).state!=="absent"),groups=new Map();
  for(const site of sites){if(!groups.has(site.district))groups.set(site.district,[]);groups.get(site.district).push(site);}
  const size=Math.max(110,overviewBox[2]*.013);
  for(const [id,list] of groups){const d=manifest.districts.find(x=>x.id===id),b=d.bounds;const x=(b[0]+b[3])/2-manifest.origin[0],y=manifest.origin[1]-(b[1]+b[4])/2;
@@ -196,14 +205,14 @@ q("#overview-close").onclick=()=>{q("#overview-pane").hidden=true;if(active&&rea
 controls.addEventListener("change",ask);new ResizeObserver(resize).observe(q("#scene"));
 q("#fit").onclick=()=>active&&fit();
 q("#quarter").onclick=()=>{if(active?.id==="vecpilseta")fit([manifest.origin[0]-125,manifest.origin[1]-125,0,manifest.origin[0]+125,manifest.origin[1]+125,50]);};
-q("#lang").onclick=()=>{lang=lang==="ru"?"en":"ru";localStorage.setItem("citytime.lang",lang);ui();refreshMarkers();syncUrl();ask();if(active&&readyTiles===active.tiles.length)status(text[lang].ready+" · "+readyTiles+" / "+active.tiles.length)};
+q("#lang").onclick=()=>{lang=lang==="ru"?"en":"ru";localStorage.setItem("citytime.lang",lang);ui();refreshMarkers();renderOverviewClusters();syncUrl();ask();if(active&&readyTiles===active.tiles.length)status(text[lang].ready+" · "+readyTiles+" / "+active.tiles.length)};
 const ray=new THREE.Raycaster(),flat=new THREE.Plane(new THREE.Vector3(0,1,0),0),pointOnMap=new THREE.Vector3();
 renderer.domElement.addEventListener("pointermove",e=>{const r=renderer.domElement.getBoundingClientRect();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-((e.clientY-r.top)/r.height)*2+1),camera);if(manifest&&ray.ray.intersectPlane(flat,pointOnMap))q("#pointer").textContent="E "+Math.round(pointOnMap.x+manifest.origin[0])+" / N "+Math.round(manifest.origin[1]-pointOnMap.z);});
 let pointerStart=null;
 renderer.domElement.addEventListener("pointerdown",e=>{pointerStart=[e.clientX,e.clientY];});
 renderer.domElement.addEventListener("pointerup",e=>{if(!pointerStart||Math.hypot(e.clientX-pointerStart[0],e.clientY-pointerStart[1])>5||!active||!objects)return;const r=renderer.domElement.getBoundingClientRect();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-((e.clientY-r.top)/r.height)*2+1),camera);const hit=ray.intersectObjects(group.children,true)[0];if(!hit)return;const candidates=objects.sites.filter(s=>s.district===active.id&&!s.areaMarker&&!s.futureOnly).map(s=>[s,Math.hypot(s.point[0]-hit.point.x,s.point[1]+hit.point.z)]).sort((a,b)=>a[1]-b[1]);if(candidates[0]?.[1]<18)selectSite(candidates[0][0].id,false);});
 try{
-  const response=await fetch(moduleUrl("../data/georiga/manifest.json"));if(!response.ok)throw Error("HTTP "+response.status);manifest=await response.json();mapIndex=await (await fetch(moduleUrl("../data/basemap/manifest.json"))).json();
+  const response=await fetch(moduleUrl("../data/georiga/manifest.json"));if(!response.ok)throw Error("HTTP "+response.status);manifest=await response.json();mapIndex=await (await fetch(moduleUrl("../data/basemap/manifest.json"))).json();historicBorders=await (await fetch(moduleUrl("../data/historic-boundaries.json"))).json();
   for(const d of manifest.districts.filter(d=>d.available)){const el=document.createElement("option");el.value=d.id;el.textContent=d.name;q("#district").append(el);}
   objects=await loadObjects();chosen=objects.sites.find(o=>o.id===query.get("site"))??null;if(chosen?.futureOnly&&year<2027)year=2030;const candidate=chosen?.district??query.get("district")??"vecpilseta";const district=manifest.districts.some(d=>d.id===candidate&&d.available)?candidate:"vecpilseta";q("#district").value=district;q("#district").onchange=()=>{q("#overview-pane").hidden=true;viewMode="3d";load(q("#district").value);};resize();ui();const startOverview=query.get("view")==="overview"||(!query.has("view")&&!query.has("site")&&!query.has("district")&&!location.pathname.includes("/georiga/"));if(startOverview){active=manifest.districts.find(d=>d.id===district);ui();await mapOverview();document.body.dataset.ready="true";document.body.dataset.district=active.id;status(text[lang].ready);}else await load(district);
 }catch(error){status(error.message);document.body.dataset.error=error.message;console.error(error);}

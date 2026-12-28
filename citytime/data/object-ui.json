@@ -49,7 +49,12 @@
     "facadeFocus": "Focus facade",
     "facadeNote": "Actual 8 Apr 2023 photo, survey geometry 2021–22. Visible front wall only; tree occlusions remain. Other façades not textured.",
     "facadeHistorical": "Modern photo hidden: appearance in this era is not established.",
-    "schoolAbsent": "Modern school geometry hidden before opening. Earlier site appearance not reconstructed."
+    "schoolAbsent": "Modern school geometry hidden before opening. Earlier site appearance not reconstructed.",
+    "extentLabel": "Historic city extent on overview",
+    "boundarySchematic": "Schematic annexed land, approximate. Water unclassified; dashed line is modern administrative boundary.",
+    "boundaryModern": "Current administrative boundary (GEO RIGA, 2026). Not a projected future boundary.",
+    "seventeenth": "17th century",
+    "sourceLink": "Source"
   },
   "ru": {
     "selectObject": "Выберите подписанный объект на карте или в списке.",
@@ -101,6 +106,11 @@
     "facadeFocus": "Приблизить фасад",
     "facadeNote": "Реальная съёмка 08.04.2023, геометрия 2021–2022. Только видимая передняя стена; деревья и тени остались. Прочие фасады не текстурированы.",
     "facadeHistorical": "Современная фототекстура скрыта: облик этой эпохи не подтверждён.",
-    "schoolAbsent": "До открытия здания геометрия современной школы скрыта. Вид более ранней территории не реконструирован."
+    "schoolAbsent": "До открытия здания геометрия современной школы скрыта. Вид более ранней территории не реконструирован.",
+    "extentLabel": "Историческая площадь города на обзорной карте",
+    "boundarySchematic": "Схема присоединённых земель. Вода не классифицирована; граница приблизительная. Пунктир — современная административная граница.",
+    "boundaryModern": "Современная административная граница (данные GEO RIGA на 2026). Это не граница будущего проекта.",
+    "seventeenth": "XVII век",
+    "sourceLink": "Источник"
   }
 }

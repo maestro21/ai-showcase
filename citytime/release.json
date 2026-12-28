@@ -18646,8 +18646,8 @@
     },
     {
       "file": "data/object-ui.json",
-      "bytes": 7430,
-      "sha256": "b867c5b35a879570694c296ecd458c5cb4a5370c03ce1c9bacd9c93325ef50bd"
+      "bytes": 8427,
+      "sha256": "180e1094c6ffd13b301f49235bdcc92906c40de499098a5247aba4bcc3f92e89"
     },
     {
       "file": "data/facades/centrs-context--1_1.glb",
@@ -18670,6 +18670,11 @@
       "sha256": "4c659bad88fe488f50fe6c964886954cb1b5e8d3181722165e050d5bbdf2138e"
     },
     {
+      "file": "data/historic-boundaries.json",
+      "bytes": 291950,
+      "sha256": "aa93cd2ab0e9ce5e848216d8f552750a955792194d5e284745c63336819e9832"
+    },
+    {
       "file": "georiga/i18n/en.json",
       "bytes": 1252,
       "sha256": "5cd3ec4fdea22fc872f5bed3ece0ed0eee773feb236bfdd163297b8afe0ee724"
@@ -18681,18 +18686,18 @@
     },
     {
       "file": "georiga/index.html",
-      "bytes": 5525,
-      "sha256": "1e6ba3874b8419faedc5734fcb340344089a8ead998ef3c164cbf7b51fc9e44e"
+      "bytes": 6089,
+      "sha256": "604c6101d7c0e2b7956182f63901c7a2de6f3a602aee73034ec414068bbdfdee"
     },
     {
       "file": "georiga/style.css",
-      "bytes": 8233,
-      "sha256": "ae29f0afd4d59184f303cf5789e58245439a011401ce9ea2a6e6e764653cec0a"
+      "bytes": 9022,
+      "sha256": "cd3de997a31e42e07432dd882fd82b35772b0e8c03ff6e063bb8f677b2aa4893"
     },
     {
       "file": "georiga/viewer.js",
-      "bytes": 24653,
-      "sha256": "26e208cdb8db772de71a20c7c09d281aa36ded8585ece3cb33d877f398b444b6"
+      "bytes": 26868,
+      "sha256": "991dd9bb861279e4134cc7e49d2bd512e16a6d2d08ee087db218ed0e93fd4105"
     },
     {
       "file": "i18n.js",
@@ -18806,8 +18811,8 @@
     },
     {
       "file": "LICENSES.txt",
-      "bytes": 3541,
-      "sha256": "9b6e8b3c5304cc95bc1bd7afa1d8468e63a83244a7e6b27e8401baeaaa06f61d"
+      "bytes": 4122,
+      "sha256": "6d0ae7bc1983fc0839350e0aed66bc0d044da43a8a44a6f6cbad11a172bf0b6c"
     }
   ],
   "bytes": 192955428,
