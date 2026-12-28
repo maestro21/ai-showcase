@@ -1,0 +1,18 @@
+CityTime / GEO Riga -- attribution and scope
+Modern LOD2 geometry: Riga City Municipality, GEO RIGA (2021-2022 surveys), CC BY 4.0
+https://georiga.eu/en/atvertie-dati/lod2/
+https://data.gov.lv/dati/dataset/rigas-apkaimju-lod2-modeli
+https://creativecommons.org/licenses/by/4.0/
+Changes: original 3DS translated to CityTime origin in EPSG:3059, divided into spatial tiles, schematic wall/roof colors, downward base triangles omitted. No measured terrain or photogrammetry is claimed. Full per-district source URLs and source + derivative SHA256 in data/georiga/manifest.json and catalog.json.
+
+Neighborhood selection: Riga City Municipality GEO RIGA public neighborhood boundaries, CC BY 4.0.
+https://georiga.eu/en/atvertie-dati/rigas-apkaimes/
+KML WGS84 coordinates projected to local grid for overview; rounded to metre for selection, not administrative or parcel boundaries. Source hash/link in data/georiga/boundaries.json.
+
+Historical pilot: modern LOD2 / land cadastre, State Land Service of Latvia, CC BY 4.0.
+Plan of Riga before the removal of the fortifications, 1864, National Library of Latvia KtL1-2/17, Public Domain Mark 1.0.
+https://dom.lndb.lv/data/obj/34356.html
+Georeferenced and cropped for this pilot. All detailed source links and attributions in the timeline Sources dialog and data/area.json. The "past" views show present-day buildings filtered by dates, not complete reconstructions. The archival postcard is linked to its source only; no protected source photo or private PhotoLibrary/Photo-links content is included. Only selected publicly documented construction cases published; unit-specific details omitted.
+
+Three.js 0.188.0 MIT license in vendor/three/LICENSE.
+CityTime public exhibit is an independent demonstration. No official endorsement, no private property listing or individual resident data.

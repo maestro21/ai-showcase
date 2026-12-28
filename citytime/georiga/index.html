@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CityTime | GEO Riga</title><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="style.css"><script type="module" src="viewer.js"></script></head>
+<body>
+<header><div class="brand">CityTime <span>GEO RĪGA</span></div><div class="links"><a id="back" href="../" data-label="back">← Back to timeline</a><button type="button" class="lang" id="lang">EN</button></div></header>
+<main><aside>
+<p class="eyebrow" data-label="label">OFFICIAL OPEN DATA</p>
+<h1 data-label="title">Riga today</h1>
+<p class="intro" data-label="intro">Real building and roof geometry from 2021–2022 laser surveys. Measured buildings, not a historical reconstruction or phototextures.</p>
+<button id="overview" data-label="overview">Map of all districts</button><label for="district" data-label="choose">Choose a district</label><select id="district"></select>
+<div id="metrics" class="metrics"></div>
+<div class="progress"><div id="bar"></div></div><p id="status" role="status">Loading catalogue...</p>
+<button id="fit" data-label="fit">Fit district</button><button id="quarter" data-label="quarter">Powder Tower • historical pilot</button>
+<p class="note" data-label="controls">Left drag rotates, right drag pans, scroll zooms. Touch on mobile.</p>
+<hr><h2 data-label="roadmap">City data</h2><p id="catalog"></p>
+<details><summary data-label="pending">Other districts</summary><ul id="districts"></ul></details>
+<p class="note" data-label="terrain">The base is illustrative: measured terrain, roads and vegetation are not in this layer. Survey elevations are preserved.</p>
+<p class="credit">Riga City Municipality · <a href="https://georiga.eu/en/atvertie-dati/lod2/" target="_blank" rel="noopener noreferrer">GEO RĪGA LOD2</a><br><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a><br><span data-label="changes">Derived: translated coordinates, tiles, colours, base faces.</span></p>
+</aside><section id="map"><div class="caption"><div id="district-title">Vecpilsēta</div><small data-label="scale">Measured modern layer • EPSG:3059</small></div><div id="scene"></div><div class="north" title="Grid north">N <span id="north-arrow">↑</span></div><div id="overview-pane" hidden><div class="overview-head"><div><strong data-label="overview">Map of all districts</strong><small data-label="map-source">Official neighbourhood boundaries, GEO RIGA (CC BY 4.0)</small></div><button id="overview-close" data-label="close">Close</button></div><svg id="district-map" role="group" aria-label="Districts"></svg></div><div class="pill" data-label="mapnote">Roof geometry • not photogrammetry</div><div id="pointer"></div></section></main>
+<noscript>CityTime needs JavaScript.</noscript>
+</body></html>

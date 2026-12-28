@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CityTime</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <h1><span class="brand" data-i18n="app.name">CityTime</span> <span class="place" data-i18n="app.place">Riga, the quarter around the Powder Tower</span><span class="place short" data-i18n="app.place.short">Riga, Old Town</span></h1>
+    <a class="quiet georiga-link" href="georiga/">GEO RĪGA · 3D</a><button id="sources-open" class="quiet" type="button" data-i18n="sources.open">Sources</button>
+    <div class="switch" role="group" data-i18n-label="lang.switch" aria-label="Language">
+      <button type="button" data-lang="en" lang="en">EN</button>
+      <button type="button" data-lang="ru" lang="ru">RU</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="stage" class="stage">
+      <svg id="plan" class="plan" aria-hidden="true"></svg>
+      <div id="model" class="model" hidden></div>
+      <div class="now">
+        <p id="now-year" class="now-year"></p>
+        <p id="now-era" class="now-era"></p>
+      </div>
+      <div class="tools">
+        <div class="switch" role="group" data-i18n-label="view.label" aria-label="View">
+          <button type="button" data-view="plan" data-i18n="view.plan">Plan</button>
+          <button type="button" data-view="model" data-i18n="view.model">3D</button>
+        </div>
+        <label class="paper"><input id="paper" type="checkbox"> <span data-i18n="paper.toggle">Old plan</span></label>
+      </div>
+      <div class="zoom">
+        <button type="button" data-zoom="in" data-i18n-label="zoom.in" aria-label="Zoom in">+</button>
+        <button type="button" data-zoom="out" data-i18n-label="zoom.out" aria-label="Zoom out">−</button>
+        <button type="button" data-zoom="reset" data-i18n-label="zoom.reset" aria-label="Show the whole quarter">⌂</button>
+        <button type="button" data-zoom="left" data-i18n-label="turn.left" aria-label="Turn left">↺</button>
+        <button type="button" data-zoom="right" data-i18n-label="turn.right" aria-label="Turn right">↻</button>
+      </div>
+      <ul id="legend" class="legend"></ul>
+      <p id="stage-status" class="status" role="status"></p>
+    </section>
+
+    <section class="time">
+      <div id="stops" class="stops" role="group" data-i18n-label="time.stops" aria-label="Dates"></div>
+      <p id="note" class="note" aria-live="polite"></p>
+      <div class="axis">
+        <svg id="ticks" class="ticks" aria-hidden="true" preserveAspectRatio="none"></svg>
+        <input id="year" type="range" step="1" data-i18n-label="time.label" aria-label="Year">
+        <div id="axis-labels" class="axis-labels" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <aside id="side" class="side"></aside>
+  </main>
+
+  <dialog id="sources" class="sources" aria-labelledby="sources-title">
+    <div class="sources-head">
+      <h2 id="sources-title" data-i18n="sources.title">Sources and licences</h2>
+      <button id="sources-close" type="button" class="quiet" data-i18n="sources.close">Close</button>
+    </div>
+    <div id="sources-body"></div>
+  </dialog>
+  <noscript>CityTime needs JavaScript.</noscript>
+</body>
+</html>
+
