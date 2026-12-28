@@ -1,0 +1,984 @@
+{
+  "crs": "EPSG:3059",
+  "projection": "LKS-92 / TM; north-up 2D rasters; approximate styled road widths, exact projected centre-lines",
+  "year": "2026 open vector snapshot, not historical map or aerial imagery",
+  "source": "https://www.openstreetmap.org/copyright",
+  "municipal": "https://georiga.eu/en/atvertie-dati/rigas-ielas-un-adreses/",
+  "licenses": "OpenStreetMap contributors ODbL 1.0; Riga Municipality CC BY 4.0; derived rendered map",
+  "sourceDownloads": [
+    {
+      "file": "data/basemap/osm-oldtown.json.gz",
+      "original": "osm-oldtown.json",
+      "license": "ODbL",
+      "sha256": "de83be046a340b02e32c334f157faac3c403ff0295f1308b2065337d9c52e07e",
+      "bytes": 272931
+    },
+    {
+      "file": "data/basemap/osm-city.json.gz",
+      "original": "osm-city.json",
+      "license": "ODbL",
+      "sha256": "5cffdb446cec9d7e50404fbcf951adcd2279e00f456545c71bdd87d80b847855",
+      "bytes": 3923317
+    },
+    {
+      "file": "data/basemap/osm-water-relations.json.gz",
+      "original": "osm-water-relations.json",
+      "license": "ODbL",
+      "sha256": "1f872425c89e3fb38a7c0699912d9be22b2cafda82f326bf135574982b220d2c",
+      "bytes": 371657
+    },
+    {
+      "file": "data/basemap/municipal-streets.kml.gz",
+      "original": "municipal-streets.kml",
+      "license": "CC BY 4.0",
+      "sha256": "4782daf57a0b649ff10b5967a8fb515c3a613d68fb99b1b9b468091fae4a58bb",
+      "bytes": 1024588
+    }
+  ],
+  "tiles": [
+    {
+      "id": "city",
+      "file": "data/basemap/city.jpg",
+      "extent": [
+        495720,
+        301295,
+        519980.59411764704,
+        327234.0
+      ],
+      "width": 1590,
+      "height": 1700,
+      "resolution": 15.258235294117647,
+      "bytes": 470451,
+      "sha256": "22e3c6f9a17cb78925f213fd9598ba8da43ee753c9d60be585e22fbe476cd53c",
+      "features": 28081
+    },
+    {
+      "id": "agenskalns",
+      "file": "data/basemap/agenskalns.jpg",
+      "extent": [
+        503080.75,
+        308975.5625,
+        506089.85790441174,
+        312308.125
+      ],
+      "width": 1535,
+      "height": 1700,
+      "resolution": 1.9603308823529413,
+      "bytes": 372968,
+      "sha256": "3b61ed06a914264cfff742522b61082e8c4aa98b427d2025fecfb65a0b0910e3",
+      "features": 2767
+    },
+    {
+      "id": "atgazene",
+      "file": "data/basemap/atgazene.jpg",
+      "extent": [
+        504431.09375,
+        306633.4375,
+        505568.84904411767,
+        308717.6875
+      ],
+      "width": 928,
+      "height": 1700,
+      "resolution": 1.226029411764706,
+      "bytes": 189574,
+      "sha256": "52a193f99d5e6295b2859468a88911a7614599e460bab5a3ad1875b3b25b130f",
+      "features": 933
+    },
+    {
+      "id": "avoti",
+      "file": "data/basemap/avoti.jpg",
+      "extent": [
+        507359.5625,
+        311142.84375,
+        509967.9375,
+        312905.7983823529
+      ],
+      "width": 1700,
+      "height": 1149,
+      "resolution": 1.5343382352941177,
+      "bytes": 189894,
+      "sha256": "cef17367031aecb6e30ef0d04c8dc6eec782b1c1f9ed7adeefae381cc89d9a60",
+      "features": 877
+    },
+    {
+      "id": "beberbeki",
+      "file": "data/basemap/beberbeki.jpg",
+      "extent": [
+        496484.375,
+        310320.5625,
+        498980.0,
+        312393.3992647059
+      ],
+      "width": 1700,
+      "height": 1412,
+      "resolution": 1.468014705882353,
+      "bytes": 113972,
+      "sha256": "319c82a0e586224ec0393e8135902dba2fcb8f09f96e093fbbb6f45cb7e35e4f",
+      "features": 183
+    },
+    {
+      "id": "bergi",
+      "file": "data/basemap/bergi.jpg",
+      "extent": [
+        515672.875,
+        314227.125,
+        519444.34375,
+        317592.6062316176
+      ],
+      "width": 1700,
+      "height": 1517,
+      "resolution": 2.218511029411765,
+      "bytes": 182013,
+      "sha256": "f39aa0561d60bbc67cadb74af489920d8f11c3072be72027c85b0638da97593c",
+      "features": 469
+    },
+    {
+      "id": "bierini",
+      "file": "data/basemap/bierini.jpg",
+      "extent": [
+        502213.4375,
+        307071.125,
+        505372.15625,
+        309676.1389338235
+      ],
+      "width": 1700,
+      "height": 1402,
+      "resolution": 1.8580698529411765,
+      "bytes": 273894,
+      "sha256": "38e84c6962c89ee300cf44b83d4ea636c1fac37002ad9837fd16b80a23c2208d",
+      "features": 1646
+    },
+    {
+      "id": "bisumuiza",
+      "file": "data/basemap/bisumuiza.jpg",
+      "extent": [
+        507273.09375,
+        305548.75,
+        509130.9583088235,
+        308358.6875
+      ],
+      "width": 1124,
+      "height": 1700,
+      "resolution": 1.6529044117647058,
+      "bytes": 189892,
+      "sha256": "051593f118c393eeb6ff34a8af3d73f1e7384fda8d1a3a52710bdfb5e59775f5",
+      "features": 677
+    },
+    {
+      "id": "bolderaja",
+      "file": "data/basemap/bolderaja.jpg",
+      "extent": [
+        500544.5,
+        318752.15625,
+        504187.0625,
+        321934.0417279412
+      ],
+      "width": 1700,
+      "height": 1485,
+      "resolution": 2.1426838235294117,
+      "bytes": 196239,
+      "sha256": "8bfb4378a27f0e83414e0c3d6a9c8be27ac08907bfd403cff9baf1d10e3a68ad",
+      "features": 753
+    },
+    {
+      "id": "brasa",
+      "file": "data/basemap/brasa.jpg",
+      "extent": [
+        507631.09375,
+        313082.5625,
+        509577.8275,
+        315439.71875
+      ],
+      "width": 1404,
+      "height": 1700,
+      "resolution": 1.3865625,
+      "bytes": 212169,
+      "sha256": "9bc2b2615353977d2c9d0fad67a1d1d47e34e440e2c7d63212580922f5348046",
+      "features": 1092
+    },
+    {
+      "id": "breksi",
+      "file": "data/basemap/breksi.jpg",
+      "extent": [
+        516991.34375,
+        312211.1875,
+        519795.59375,
+        314624.4920588235
+      ],
+      "width": 1700,
+      "height": 1463,
+      "resolution": 1.6495588235294119,
+      "bytes": 159327,
+      "sha256": "d52b19f64404b4b87d218af02ca849f418c98a8069d7ad53833cb9685fb2ad12",
+      "features": 185
+    },
+    {
+      "id": "bukulti",
+      "file": "data/basemap/bukulti.jpg",
+      "extent": [
+        513802.71875,
+        316739.8125,
+        516964.875,
+        318899.3792095588
+      ],
+      "width": 1700,
+      "height": 1161,
+      "resolution": 1.860091911764706,
+      "bytes": 144617,
+      "sha256": "c6fa0f95173b6dc90dbfe0c23fcee285123b5c54b903e84d50e9c0bc5891186e",
+      "features": 337
+    },
+    {
+      "id": "bulli",
+      "file": "data/basemap/bulli.jpg",
+      "extent": [
+        496136.71875,
+        316999.5,
+        500093.5,
+        320155.61492647056
+      ],
+      "width": 1700,
+      "height": 1356,
+      "resolution": 2.3275183823529413,
+      "bytes": 90359,
+      "sha256": "3ac93e3a76f103f3678b33241b5982a3e6fbab6832eee7087a51de02757a3808",
+      "features": 134
+    },
+    {
+      "id": "centrs",
+      "file": "data/basemap/centrs.jpg",
+      "extent": [
+        505769.09375,
+        311211.96875,
+        508872.28125,
+        314289.6005882353
+      ],
+      "width": 1700,
+      "height": 1686,
+      "resolution": 1.825404411764706,
+      "bytes": 443606,
+      "sha256": "3816278e4cf20a6560da5f6ea996bedbd73eb6f0a81aae77357cfa6e7672f5b0",
+      "features": 5125
+    },
+    {
+      "id": "ciekurkalns",
+      "file": "data/basemap/ciekurkalns.jpg",
+      "extent": [
+        508660.5,
+        314112.75,
+        512667.125,
+        317296.83845588233
+      ],
+      "width": 1700,
+      "height": 1351,
+      "resolution": 2.3568382352941177,
+      "bytes": 244976,
+      "sha256": "e39f2e7f4f644bb91f6b5539c43f4f7565164499a25410115d7e58f3ab7a454f",
+      "features": 2326
+    },
+    {
+      "id": "darzciems",
+      "file": "data/basemap/darzciems.jpg",
+      "extent": [
+        508802.09375,
+        309145.84375,
+        512123.15625,
+        312300.853125
+      ],
+      "width": 1700,
+      "height": 1615,
+      "resolution": 1.9535661764705883,
+      "bytes": 334300,
+      "sha256": "19c5efa8d65a7b911a8ec5ac5092d048e6bbe2757b16e3c187a69818be3192c7",
+      "features": 2689
+    },
+    {
+      "id": "darzini",
+      "file": "data/basemap/darzini.jpg",
+      "extent": [
+        514595.5,
+        301338.125,
+        519011.4375,
+        304231.8628676471
+      ],
+      "width": 1700,
+      "height": 1114,
+      "resolution": 2.597610294117647,
+      "bytes": 199026,
+      "sha256": "018566870fbcb3fdb3b9ecbceb38a5da9713a98110d5b3c88557dc9658d97b3b",
+      "features": 829
+    },
+    {
+      "id": "daugavgriva",
+      "file": "data/basemap/daugavgriva.jpg",
+      "extent": [
+        499046.1875,
+        319622.1875,
+        503427.4958088235,
+        324265.71875
+      ],
+      "width": 1604,
+      "height": 1700,
+      "resolution": 2.7314889705882353,
+      "bytes": 201483,
+      "sha256": "674df78bb8edc973ee61224850214456e5f948ff98541c1499e7e6d971184187",
+      "features": 868
+    },
+    {
+      "id": "dreilini",
+      "file": "data/basemap/dreilini.jpg",
+      "extent": [
+        512536.9375,
+        310822.75,
+        516593.75,
+        313156.6103676471
+      ],
+      "width": 1700,
+      "height": 978,
+      "resolution": 2.386360294117647,
+      "bytes": 149069,
+      "sha256": "5474c27fce6d54218bd286ebebeca48852b450b496759901e1fdbe06e12c7776",
+      "features": 1503
+    },
+    {
+      "id": "dzirciems",
+      "file": "data/basemap/dzirciems.jpg",
+      "extent": [
+        502561.1875,
+        311608.25,
+        504863.53125,
+        313722.3432904412
+      ],
+      "width": 1700,
+      "height": 1561,
+      "resolution": 1.3543198529411764,
+      "bytes": 257404,
+      "sha256": "85f072b194e286d3df431e3dbae28fd1a2ef64ae96b7400ab06ecd5be1a23cbf",
+      "features": 1147
+    },
+    {
+      "id": "grizinkalns",
+      "file": "data/basemap/grizinkalns.jpg",
+      "extent": [
+        508146.5625,
+        311943.3125,
+        509961.80625,
+        314166.59375
+      ],
+      "width": 1388,
+      "height": 1700,
+      "resolution": 1.3078125,
+      "bytes": 221780,
+      "sha256": "7b257a4ecdc980376bba58863a3b4dc7920bd4831b2a887d0e1b7e5ab86134fb",
+      "features": 943
+    },
+    {
+      "id": "ilguciems",
+      "file": "data/basemap/ilguciems.jpg",
+      "extent": [
+        502590.625,
+        312688.3125,
+        504874.98731617647,
+        315106.29650735296
+      ],
+      "width": 1607,
+      "height": 1701,
+      "resolution": 1.4215073529411764,
+      "bytes": 215450,
+      "sha256": "ba0d292ae45a4060944f413f2af88a38b0bc5c2b646ed00ddad02856a2ce46d4",
+      "features": 908
+    },
+    {
+      "id": "imanta",
+      "file": "data/basemap/imanta.jpg",
+      "extent": [
+        497771.5,
+        311292.15625,
+        503035.375,
+        315023.31470588234
+      ],
+      "width": 1700,
+      "height": 1205,
+      "resolution": 3.0963970588235292,
+      "bytes": 224732,
+      "sha256": "5cc53eda771206b670b68ee8dfcfbfa76296bcfce106e1a6300f13fa1cef8979",
+      "features": 3408
+    },
+    {
+      "id": "jaunciems",
+      "file": "data/basemap/jaunciems.jpg",
+      "extent": [
+        509588.1875,
+        320843.21875,
+        511943.1701838235,
+        323676.53125
+      ],
+      "width": 1413,
+      "height": 1700,
+      "resolution": 1.666654411764706,
+      "bytes": 93817,
+      "sha256": "1a1b50e64f7eb59d0eefe356f67be772c71ad53c80a42539adcc8707f5dcc699",
+      "features": 188
+    },
+    {
+      "id": "jugla",
+      "file": "data/basemap/jugla.jpg",
+      "extent": [
+        512259.5625,
+        312804.3125,
+        517844.5,
+        317554.79463235295
+      ],
+      "width": 1700,
+      "height": 1446,
+      "resolution": 3.2852573529411764,
+      "bytes": 238101,
+      "sha256": "b3290907b1bb736f07db2958d4a666066e34d86344375c955023e2848ed8d431",
+      "features": 1934
+    },
+    {
+      "id": "katlakalns",
+      "file": "data/basemap/katlakalns.jpg",
+      "extent": [
+        508256.09375,
+        306594.1875,
+        509811.7636029412,
+        308495.4375
+      ],
+      "width": 1391,
+      "height": 1700,
+      "resolution": 1.1183823529411765,
+      "bytes": 153102,
+      "sha256": "f9ec9a2710df5928362dec8837d341dc7ef7ed2ba8f991daa9b1260a86acd827",
+      "features": 244
+    },
+    {
+      "id": "kengarags",
+      "file": "data/basemap/kengarags.jpg",
+      "extent": [
+        509665.25,
+        305761.0625,
+        513436.03125,
+        309432.0289522059
+      ],
+      "width": 1700,
+      "height": 1655,
+      "resolution": 2.218106617647059,
+      "bytes": 232752,
+      "sha256": "e4d91ff9ffe0204508d63f3a50aace447acc52bfa38663c74cf785a33bb75b11",
+      "features": 1428
+    },
+    {
+      "id": "kipsala",
+      "file": "data/basemap/kipsala.jpg",
+      "extent": [
+        504498.125,
+        311142.6875,
+        505677.19724264706,
+        314202.875
+      ],
+      "width": 655,
+      "height": 1700,
+      "resolution": 1.800110294117647,
+      "bytes": 108573,
+      "sha256": "67e8ddf27459aa8142dbab61ac1ca31eda9e8b3392aec00d864120d3cdab4341",
+      "features": 597
+    },
+    {
+      "id": "kleisti",
+      "file": "data/basemap/kleisti.jpg",
+      "extent": [
+        496855.34375,
+        313406.09375,
+        503183.40625,
+        319674.5980147059
+      ],
+      "width": 1700,
+      "height": 1684,
+      "resolution": 3.7223897058823527,
+      "bytes": 189296,
+      "sha256": "14f7aabb824a3155e8f2512611520c71a2b76acf31d3f4ddb4952d7f2521f29e",
+      "features": 940
+    },
+    {
+      "id": "kundzinsala",
+      "file": "data/basemap/kundzinsala.jpg",
+      "extent": [
+        505540.75,
+        316197.96875,
+        506949.91132352944,
+        319661.8176102941
+      ],
+      "width": 692,
+      "height": 1701,
+      "resolution": 2.036360294117647,
+      "bytes": 55223,
+      "sha256": "460e243b27dbd3fb994cc78a3eabf04b30b22bd26149dadb2604b7fc65ed6cc3",
+      "features": 116
+    },
+    {
+      "id": "latgale",
+      "file": "data/basemap/latgale.jpg",
+      "extent": [
+        506526.5625,
+        308265.40625,
+        510811.34375,
+        311673.06757352944
+      ],
+      "width": 1700,
+      "height": 1352,
+      "resolution": 2.5204595588235295,
+      "bytes": 320080,
+      "sha256": "4ea3c9d56deed1b7ff14e02bc26421d9f6d827ac54852ddefaa88d731853c403",
+      "features": 3799
+    },
+    {
+      "id": "mangalsala",
+      "file": "data/basemap/mangalsala.jpg",
+      "extent": [
+        501719.34375,
+        322629.21875,
+        505731.15625,
+        325930.7044485294
+      ],
+      "width": 1700,
+      "height": 1399,
+      "resolution": 2.359889705882353,
+      "bytes": 130427,
+      "sha256": "a8e4b6ece77a8ee161e6b8680a2324019ad7518f4396329a80ad2f79ff5f8ff5",
+      "features": 273
+    },
+    {
+      "id": "mezaparks",
+      "file": "data/basemap/mezaparks.jpg",
+      "extent": [
+        507636.5625,
+        314822.09375,
+        511167.6454779412,
+        319832.8125
+      ],
+      "width": 1198,
+      "height": 1700,
+      "resolution": 2.9474816176470586,
+      "bytes": 197238,
+      "sha256": "09501af28da5c215662d41892440ec26e7edda0686f675d05bcfde11e3cc9876",
+      "features": 1593
+    },
+    {
+      "id": "mezciems",
+      "file": "data/basemap/mezciems.jpg",
+      "extent": [
+        511681.15625,
+        312177.25,
+        515860.59375,
+        315520.8
+      ],
+      "width": 1700,
+      "height": 1360,
+      "resolution": 2.4584926470588235,
+      "bytes": 211835,
+      "sha256": "64d182ec0eed2ac9e9a702d8fc03cb29a8db42c2f1b1fbd99d4e609fc7896194",
+      "features": 2383
+    },
+    {
+      "id": "milgravis",
+      "file": "data/basemap/milgravis.jpg",
+      "extent": [
+        507266.78125,
+        318998.15625,
+        509387.2738970588,
+        321182.90625
+      ],
+      "width": 1650,
+      "height": 1700,
+      "resolution": 1.2851470588235294,
+      "bytes": 167856,
+      "sha256": "1d97c537ddbdd12b83bff767543fe60e9352cf3f53277625256bdab9ffc89edf",
+      "features": 310
+    },
+    {
+      "id": "mukupurvs",
+      "file": "data/basemap/mukupurvs.jpg",
+      "extent": [
+        498287.8125,
+        309146.15625,
+        501061.7905147059,
+        312014.625
+      ],
+      "width": 1644,
+      "height": 1700,
+      "resolution": 1.6873345588235293,
+      "bytes": 318042,
+      "sha256": "963779f3fa36008106cfcaaf834ad749414268d44b3e6177e5267672c208a3d3",
+      "features": 1541
+    },
+    {
+      "id": "petersala-andrejsala",
+      "file": "data/basemap/petersala-andrejsala.jpg",
+      "extent": [
+        505302.5625,
+        312203.3125,
+        507094.7207536765,
+        315253.03125
+      ],
+      "width": 999,
+      "height": 1700,
+      "resolution": 1.793952205882353,
+      "bytes": 161632,
+      "sha256": "4e224ff9ad63bbda06669d6f4a78b9334a29c4e1d75d8bd44106a34f9a803d4a",
+      "features": 1055
+    },
+    {
+      "id": "plavnieki",
+      "file": "data/basemap/plavnieki.jpg",
+      "extent": [
+        511670.84375,
+        309587.875,
+        514642.65625,
+        311771.283125
+      ],
+      "width": 1700,
+      "height": 1249,
+      "resolution": 1.748125,
+      "bytes": 217451,
+      "sha256": "a79567b85dec7e8bea34d1ef9893f5e5d9c6c35410227bb2951f7e86bba585fb",
+      "features": 1684
+    },
+    {
+      "id": "pleskodale",
+      "file": "data/basemap/pleskodale.jpg",
+      "extent": [
+        500569.46875,
+        309076.875,
+        504034.46875,
+        311225.175
+      ],
+      "width": 1700,
+      "height": 1054,
+      "resolution": 2.038235294117647,
+      "bytes": 245607,
+      "sha256": "0460ddf2981d1183be2e3aaf161bee1be3bb828adc3c661147a8b01f874575b6",
+      "features": 1640
+    },
+    {
+      "id": "purvciems",
+      "file": "data/basemap/purvciems.jpg",
+      "extent": [
+        509394.84375,
+        311249.40625,
+        512921.0,
+        313808.98084558826
+      ],
+      "width": 1700,
+      "height": 1234,
+      "resolution": 2.0742095588235294,
+      "bytes": 276996,
+      "sha256": "011791792d6c21db944290f9484d4a06923055ae706d27b2b2d83a0ad4af6901",
+      "features": 3205
+    },
+    {
+      "id": "rumbula",
+      "file": "data/basemap/rumbula.jpg",
+      "extent": [
+        511575.6875,
+        303065.09375,
+        515360.53125,
+        306602.80946691177
+      ],
+      "width": 1700,
+      "height": 1589,
+      "resolution": 2.2263786764705884,
+      "bytes": 224859,
+      "sha256": "f33e1a6be4e7b387c4a540d584d8dc5d8d98b7e6d3ead0f12070e383d0eac3ed",
+      "features": 702
+    },
+    {
+      "id": "salas",
+      "file": "data/basemap/salas.jpg",
+      "extent": [
+        505993.34375,
+        307973.90625,
+        508596.6885477941,
+        311062.3125
+      ],
+      "width": 1433,
+      "height": 1700,
+      "resolution": 1.8167095588235294,
+      "bytes": 263542,
+      "sha256": "ec1d6638db1e641a31f56da47ca0836ac5bfac0d8acada3bf828dec2470497ec",
+      "features": 1512
+    },
+    {
+      "id": "sampeteris",
+      "file": "data/basemap/sampeteris.jpg",
+      "extent": [
+        501351.71875,
+        309945.625,
+        503369.25,
+        311799.3801838235
+      ],
+      "width": 1700,
+      "height": 1562,
+      "resolution": 1.186783088235294,
+      "bytes": 256592,
+      "sha256": "3e0161615baba51d13108ede0d316482ec93c6f7d63c92a3b3e62f67c7b2ac0f",
+      "features": 786
+    },
+    {
+      "id": "sarkandaugava",
+      "file": "data/basemap/sarkandaugava.jpg",
+      "extent": [
+        505531.28125,
+        314608,
+        508815.9034375,
+        320175.15625
+      ],
+      "width": 1003,
+      "height": 1700,
+      "resolution": 3.274797794117647,
+      "bytes": 157186,
+      "sha256": "025ad5d8e0fd1cadcc110326f9efe168c11f9ef9fafd441d7d0c722f613cf117",
+      "features": 1227
+    },
+    {
+      "id": "skanste",
+      "file": "data/basemap/skanste.jpg",
+      "extent": [
+        506277.5,
+        312899.53125,
+        508509.1274264706,
+        315398.71875
+      ],
+      "width": 1518,
+      "height": 1700,
+      "resolution": 1.4701102941176472,
+      "bytes": 240799,
+      "sha256": "16a24d7c131ad821b4ef99fc11398ef53516bcf8c16eb6eb62d54df4da617a3f",
+      "features": 1116
+    },
+    {
+      "id": "skirotava",
+      "file": "data/basemap/skirotava.jpg",
+      "extent": [
+        510504.3125,
+        305700.59375,
+        514879.25393382355,
+        311145.25
+      ],
+      "width": 1366,
+      "height": 1700,
+      "resolution": 3.202738970588235,
+      "bytes": 261307,
+      "sha256": "c78e421a4cfe5837554590d70488e2487b2dacf2f5cd2a7573808ca274674b82",
+      "features": 3049
+    },
+    {
+      "id": "spilve",
+      "file": "data/basemap/spilve.jpg",
+      "extent": [
+        502690.125,
+        313709.78125,
+        505462.5295588235,
+        319775.53125
+      ],
+      "width": 777,
+      "height": 1700,
+      "resolution": 3.5680882352941174,
+      "bytes": 105951,
+      "sha256": "75e48e99d6be4e2ad91394e5954ad09b2b4d355f4184bd9995f5b164792a45cd",
+      "features": 624
+    },
+    {
+      "id": "suzi",
+      "file": "data/basemap/suzi.jpg",
+      "extent": [
+        512109.4375,
+        318137.53125,
+        514519.5625,
+        319892.6693382353
+      ],
+      "width": 1700,
+      "height": 1238,
+      "resolution": 1.4177205882352941,
+      "bytes": 86941,
+      "sha256": "62361c8d59141615731e1ee502c414f6e456f86f5e2fa401797dd8621aff847d",
+      "features": 146
+    },
+    {
+      "id": "teika",
+      "file": "data/basemap/teika.jpg",
+      "extent": [
+        509097.53125,
+        313297.40625,
+        512956.25,
+        316062.06474264705
+      ],
+      "width": 1700,
+      "height": 1218,
+      "resolution": 2.2698345588235296,
+      "bytes": 241682,
+      "sha256": "d9bf4420423911643a42aee94d061e471bbddffe72b4a2a6e298fc4c7ab52eda",
+      "features": 2986
+    },
+    {
+      "id": "tornakalns",
+      "file": "data/basemap/tornakalns.jpg",
+      "extent": [
+        504566.34375,
+        308113.375,
+        506722.59966911766,
+        311132.84375
+      ],
+      "width": 1214,
+      "height": 1700,
+      "resolution": 1.776158088235294,
+      "bytes": 270115,
+      "sha256": "1739f1ecd9e1d2255c4f09072e11705ddbc76fcc59855388c16b2dbac7a01889",
+      "features": 2052
+    },
+    {
+      "id": "trisciems",
+      "file": "data/basemap/trisciems.jpg",
+      "extent": [
+        506298.59375,
+        321068.84375,
+        510041.6178676471,
+        326087.09375
+      ],
+      "width": 1268,
+      "height": 1700,
+      "resolution": 2.9519117647058826,
+      "bytes": 134670,
+      "sha256": "453b57dc35f31f0f7335ea0a93b66c8d2682c338fd1e7a7e22066c32f01a4fd2",
+      "features": 674
+    },
+    {
+      "id": "vecaki",
+      "file": "data/basemap/vecaki.jpg",
+      "extent": [
+        505379.5,
+        324129.46875,
+        507485.52018382354,
+        326707.03125
+      ],
+      "width": 1389,
+      "height": 1700,
+      "resolution": 1.5162132352941176,
+      "bytes": 121793,
+      "sha256": "5b393ea4b525491d4d0a083a063e4892402bd4223e794f16a78255a651fcf985",
+      "features": 335
+    },
+    {
+      "id": "vecdaugava",
+      "file": "data/basemap/vecdaugava.jpg",
+      "extent": [
+        505157.53125,
+        322058.3125,
+        506707.7030882353,
+        324507.46875
+      ],
+      "width": 1076,
+      "height": 1700,
+      "resolution": 1.4406801470588235,
+      "bytes": 131027,
+      "sha256": "12964438637691e000ad812f2eb53df9ed5c7b70154d3d94f561230831194960",
+      "features": 272
+    },
+    {
+      "id": "vecmilgravis",
+      "file": "data/basemap/vecmilgravis.jpg",
+      "extent": [
+        503785.46875,
+        319914.34375,
+        508109.3125,
+        323068.20625
+      ],
+      "width": 1700,
+      "height": 1240,
+      "resolution": 2.5434375,
+      "bytes": 180531,
+      "sha256": "5a96a08e1fa6c05a48e1dcf0537b33c43a2ef148b05c340ece98ad033c1fa91d",
+      "features": 769
+    },
+    {
+      "id": "vecpilseta",
+      "file": "data/basemap/vecpilseta.jpg",
+      "extent": [
+        505845.375,
+        310989.53125,
+        507209.95136029413,
+        312398.875
+      ],
+      "width": 1646,
+      "height": 1700,
+      "resolution": 0.8290257352941176,
+      "bytes": 547689,
+      "sha256": "554478b8626ad78e422d447d65bdac27498bca42feaf4d4d3cf73ef8c930611f",
+      "features": 3440
+    },
+    {
+      "id": "voleri",
+      "file": "data/basemap/voleri.jpg",
+      "extent": [
+        503726.15625,
+        315928.4375,
+        505572.57584558823,
+        321709.125
+      ],
+      "width": 543,
+      "height": 1700,
+      "resolution": 3.400404411764706,
+      "bytes": 75139,
+      "sha256": "46f2ae89bfce829721f1a5050430b0316658ad1d894620b16b384d6950423169",
+      "features": 248
+    },
+    {
+      "id": "zasulauks",
+      "file": "data/basemap/zasulauks.jpg",
+      "extent": [
+        501891.21875,
+        310471.6875,
+        504093.125,
+        312222.8505882353
+      ],
+      "width": 1700,
+      "height": 1352,
+      "resolution": 1.2952389705882352,
+      "bytes": 246246,
+      "sha256": "488d60f46e2c8201b5040d9826fa12ef336ee734ab64bbd4fe7820b4e8fa2f56",
+      "features": 999
+    },
+    {
+      "id": "ziepniekkalns",
+      "file": "data/basemap/ziepniekkalns.jpg",
+      "extent": [
+        504224.03125,
+        303796.25,
+        508214.8774816177,
+        309075.96875
+      ],
+      "width": 1285,
+      "height": 1700,
+      "resolution": 3.105716911764706,
+      "bytes": 283050,
+      "sha256": "d8a03e9a91e5b9032db5a119162bee3bd49c226d87ea525eedd161fd274eab31",
+      "features": 3860
+    },
+    {
+      "id": "zolitude",
+      "file": "data/basemap/zolitude.jpg",
+      "extent": [
+        499012.71875,
+        309844.65625,
+        501791.75,
+        312079.3243198529
+      ],
+      "width": 1700,
+      "height": 1367,
+      "resolution": 1.6347242647058824,
+      "bytes": 314579,
+      "sha256": "e49dfdd597d107908e350ec3a852f6b9efa81a07b9808c83eff436d5d3343364",
+      "features": 1759
+    }
+  ]
+}

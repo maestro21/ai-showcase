@@ -5,16 +5,6 @@
   "sourceLicense": "GEO RIGA CC BY 4.0, historical plan/public-domain files, rights and attribution per object photo record (PD / CC BY-SA 3.0 DE); see LICENSES.txt.",
   "files": [
     {
-      "file": "LICENSES.txt",
-      "bytes": 2443,
-      "sha256": "38929e779a6d3ae5edd5723df3a6c644c48307a793736bb79cbb16f747dae0ee"
-    },
-    {
-      "file": "app.js",
-      "bytes": 16235,
-      "sha256": "9a20416095de673719a0f789b40bd2cd0371a8660ff3bd027175ff6ec63a347a"
-    },
-    {
       "file": "data/area.glb",
       "bytes": 743180,
       "sha256": "b4f493376c7009d3fceca8b2f073a0afcc8c6efa1628459e9424652edd80880b"
@@ -18275,19 +18265,14 @@
       "sha256": "ea7870fc41ccc0f440aac9c6133b58af3204eb601ac89de30113a8dfce086d95"
     },
     {
-      "file": "data/object-photos/powder-1900.jpg",
-      "bytes": 232809,
-      "sha256": "2f8268683cf128783b9dce57daac0d454b6a9ef02ad4798944a62d7501b0156c"
+      "file": "data/object-photos/blackheads-1900-1918.jpg",
+      "bytes": 113645,
+      "sha256": "6e695668ac67640919ed0c332501eeb8a7ce0f5c9665f901cf071549e6eed0f1"
     },
     {
-      "file": "data/object-photos/powder-1916.jpg",
-      "bytes": 458561,
-      "sha256": "0da25091ac7be5551a826b266bc7c26978a8005fb2cf803d6dc441e4acc47227"
-    },
-    {
-      "file": "data/object-photos/swedish-gate.jpg",
-      "bytes": 73381,
-      "sha256": "156f40ec029aea0815c7120f7540724fcf49e64a69596bee9f6662cae7253e07"
+      "file": "data/object-photos/castle-1943.jpg",
+      "bytes": 37407,
+      "sha256": "853e2c4c90fc5a6ccb7f989e43b9a81f2b0ac8c6c1b74537ba557aebc1d22a12"
     },
     {
       "file": "data/object-photos/dome-1900.jpg",
@@ -18305,24 +18290,14 @@
       "sha256": "672353947979cf5fa47a647786d4e85edae5ed0b222f9ab3205ec771bbb4da30"
     },
     {
-      "file": "data/object-photos/blackheads-1900-1918.jpg",
-      "bytes": 113645,
-      "sha256": "6e695668ac67640919ed0c332501eeb8a7ce0f5c9665f901cf071549e6eed0f1"
+      "file": "data/object-photos/powder-1900.jpg",
+      "bytes": 232809,
+      "sha256": "2f8268683cf128783b9dce57daac0d454b6a9ef02ad4798944a62d7501b0156c"
     },
     {
-      "file": "data/object-photos/town-hall-1917-1920.jpg",
-      "bytes": 139511,
-      "sha256": "ca088f98079bed13cc13237ff9c5b32dfe3e24578d6521b89455bea3cd8b6e35"
-    },
-    {
-      "file": "data/object-photos/st-peter-1910-1918.jpg",
-      "bytes": 125353,
-      "sha256": "56f27834012d936a2000eeb90d1caeff1d4bbd3b74a6bace97cb61d593b065ff"
-    },
-    {
-      "file": "data/object-photos/castle-1943.jpg",
-      "bytes": 37407,
-      "sha256": "853e2c4c90fc5a6ccb7f989e43b9a81f2b0ac8c6c1b74537ba557aebc1d22a12"
+      "file": "data/object-photos/powder-1916.jpg",
+      "bytes": 458561,
+      "sha256": "0da25091ac7be5551a826b266bc7c26978a8005fb2cf803d6dc441e4acc47227"
     },
     {
       "file": "data/object-photos/realschule-1900.jpg",
@@ -18330,39 +18305,374 @@
       "sha256": "69a82661fb80812282a50833a7cd9b607a41b6337daaca799e974e5c55c3380b"
     },
     {
+      "file": "data/object-photos/st-peter-1910-1918.jpg",
+      "bytes": 125353,
+      "sha256": "56f27834012d936a2000eeb90d1caeff1d4bbd3b74a6bace97cb61d593b065ff"
+    },
+    {
+      "file": "data/object-photos/swedish-gate.jpg",
+      "bytes": 73381,
+      "sha256": "156f40ec029aea0815c7120f7540724fcf49e64a69596bee9f6662cae7253e07"
+    },
+    {
+      "file": "data/object-photos/town-hall-1917-1920.jpg",
+      "bytes": 139511,
+      "sha256": "ca088f98079bed13cc13237ff9c5b32dfe3e24578d6521b89455bea3cd8b6e35"
+    },
+    {
+      "file": "data/object-ui.json",
+      "bytes": 6231,
+      "sha256": "5c356588c3e3476465c789b9f2b17a60d2527b64163ad9573afc1c855cbfe1a3"
+    },
+    {
       "file": "data/objects.json",
       "bytes": 47059,
       "sha256": "a2c87a5ded6a35ef273499a3b59d6d86da55784388de6779f2980e11bf482995"
     },
     {
-      "file": "data/object-ui.json",
-      "bytes": 5765,
-      "sha256": "51b800a199bcdab98d92907db22d9b6cfd157ad3c156c1301a594a3642e89270"
+      "file": "data/basemap/city.jpg",
+      "bytes": 470451,
+      "sha256": "22e3c6f9a17cb78925f213fd9598ba8da43ee753c9d60be585e22fbe476cd53c"
+    },
+    {
+      "file": "data/basemap/agenskalns.jpg",
+      "bytes": 372968,
+      "sha256": "3b61ed06a914264cfff742522b61082e8c4aa98b427d2025fecfb65a0b0910e3"
+    },
+    {
+      "file": "data/basemap/atgazene.jpg",
+      "bytes": 189574,
+      "sha256": "52a193f99d5e6295b2859468a88911a7614599e460bab5a3ad1875b3b25b130f"
+    },
+    {
+      "file": "data/basemap/avoti.jpg",
+      "bytes": 189894,
+      "sha256": "cef17367031aecb6e30ef0d04c8dc6eec782b1c1f9ed7adeefae381cc89d9a60"
+    },
+    {
+      "file": "data/basemap/beberbeki.jpg",
+      "bytes": 113972,
+      "sha256": "319c82a0e586224ec0393e8135902dba2fcb8f09f96e093fbbb6f45cb7e35e4f"
+    },
+    {
+      "file": "data/basemap/bergi.jpg",
+      "bytes": 182013,
+      "sha256": "f39aa0561d60bbc67cadb74af489920d8f11c3072be72027c85b0638da97593c"
+    },
+    {
+      "file": "data/basemap/bierini.jpg",
+      "bytes": 273894,
+      "sha256": "38e84c6962c89ee300cf44b83d4ea636c1fac37002ad9837fd16b80a23c2208d"
+    },
+    {
+      "file": "data/basemap/bisumuiza.jpg",
+      "bytes": 189892,
+      "sha256": "051593f118c393eeb6ff34a8af3d73f1e7384fda8d1a3a52710bdfb5e59775f5"
+    },
+    {
+      "file": "data/basemap/bolderaja.jpg",
+      "bytes": 196239,
+      "sha256": "8bfb4378a27f0e83414e0c3d6a9c8be27ac08907bfd403cff9baf1d10e3a68ad"
+    },
+    {
+      "file": "data/basemap/brasa.jpg",
+      "bytes": 212169,
+      "sha256": "9bc2b2615353977d2c9d0fad67a1d1d47e34e440e2c7d63212580922f5348046"
+    },
+    {
+      "file": "data/basemap/breksi.jpg",
+      "bytes": 159327,
+      "sha256": "d52b19f64404b4b87d218af02ca849f418c98a8069d7ad53833cb9685fb2ad12"
+    },
+    {
+      "file": "data/basemap/bukulti.jpg",
+      "bytes": 144617,
+      "sha256": "c6fa0f95173b6dc90dbfe0c23fcee285123b5c54b903e84d50e9c0bc5891186e"
+    },
+    {
+      "file": "data/basemap/bulli.jpg",
+      "bytes": 90359,
+      "sha256": "3ac93e3a76f103f3678b33241b5982a3e6fbab6832eee7087a51de02757a3808"
+    },
+    {
+      "file": "data/basemap/centrs.jpg",
+      "bytes": 443606,
+      "sha256": "3816278e4cf20a6560da5f6ea996bedbd73eb6f0a81aae77357cfa6e7672f5b0"
+    },
+    {
+      "file": "data/basemap/ciekurkalns.jpg",
+      "bytes": 244976,
+      "sha256": "e39f2e7f4f644bb91f6b5539c43f4f7565164499a25410115d7e58f3ab7a454f"
+    },
+    {
+      "file": "data/basemap/darzciems.jpg",
+      "bytes": 334300,
+      "sha256": "19c5efa8d65a7b911a8ec5ac5092d048e6bbe2757b16e3c187a69818be3192c7"
+    },
+    {
+      "file": "data/basemap/darzini.jpg",
+      "bytes": 199026,
+      "sha256": "018566870fbcb3fdb3b9ecbceb38a5da9713a98110d5b3c88557dc9658d97b3b"
+    },
+    {
+      "file": "data/basemap/daugavgriva.jpg",
+      "bytes": 201483,
+      "sha256": "674df78bb8edc973ee61224850214456e5f948ff98541c1499e7e6d971184187"
+    },
+    {
+      "file": "data/basemap/dreilini.jpg",
+      "bytes": 149069,
+      "sha256": "5474c27fce6d54218bd286ebebeca48852b450b496759901e1fdbe06e12c7776"
+    },
+    {
+      "file": "data/basemap/dzirciems.jpg",
+      "bytes": 257404,
+      "sha256": "85f072b194e286d3df431e3dbae28fd1a2ef64ae96b7400ab06ecd5be1a23cbf"
+    },
+    {
+      "file": "data/basemap/grizinkalns.jpg",
+      "bytes": 221780,
+      "sha256": "7b257a4ecdc980376bba58863a3b4dc7920bd4831b2a887d0e1b7e5ab86134fb"
+    },
+    {
+      "file": "data/basemap/ilguciems.jpg",
+      "bytes": 215450,
+      "sha256": "ba0d292ae45a4060944f413f2af88a38b0bc5c2b646ed00ddad02856a2ce46d4"
+    },
+    {
+      "file": "data/basemap/imanta.jpg",
+      "bytes": 224732,
+      "sha256": "5cc53eda771206b670b68ee8dfcfbfa76296bcfce106e1a6300f13fa1cef8979"
+    },
+    {
+      "file": "data/basemap/jaunciems.jpg",
+      "bytes": 93817,
+      "sha256": "1a1b50e64f7eb59d0eefe356f67be772c71ad53c80a42539adcc8707f5dcc699"
+    },
+    {
+      "file": "data/basemap/jugla.jpg",
+      "bytes": 238101,
+      "sha256": "b3290907b1bb736f07db2958d4a666066e34d86344375c955023e2848ed8d431"
+    },
+    {
+      "file": "data/basemap/katlakalns.jpg",
+      "bytes": 153102,
+      "sha256": "f9ec9a2710df5928362dec8837d341dc7ef7ed2ba8f991daa9b1260a86acd827"
+    },
+    {
+      "file": "data/basemap/kengarags.jpg",
+      "bytes": 232752,
+      "sha256": "e4d91ff9ffe0204508d63f3a50aace447acc52bfa38663c74cf785a33bb75b11"
+    },
+    {
+      "file": "data/basemap/kipsala.jpg",
+      "bytes": 108573,
+      "sha256": "67e8ddf27459aa8142dbab61ac1ca31eda9e8b3392aec00d864120d3cdab4341"
+    },
+    {
+      "file": "data/basemap/kleisti.jpg",
+      "bytes": 189296,
+      "sha256": "14f7aabb824a3155e8f2512611520c71a2b76acf31d3f4ddb4952d7f2521f29e"
+    },
+    {
+      "file": "data/basemap/kundzinsala.jpg",
+      "bytes": 55223,
+      "sha256": "460e243b27dbd3fb994cc78a3eabf04b30b22bd26149dadb2604b7fc65ed6cc3"
+    },
+    {
+      "file": "data/basemap/latgale.jpg",
+      "bytes": 320080,
+      "sha256": "4ea3c9d56deed1b7ff14e02bc26421d9f6d827ac54852ddefaa88d731853c403"
+    },
+    {
+      "file": "data/basemap/mangalsala.jpg",
+      "bytes": 130427,
+      "sha256": "a8e4b6ece77a8ee161e6b8680a2324019ad7518f4396329a80ad2f79ff5f8ff5"
+    },
+    {
+      "file": "data/basemap/mezaparks.jpg",
+      "bytes": 197238,
+      "sha256": "09501af28da5c215662d41892440ec26e7edda0686f675d05bcfde11e3cc9876"
+    },
+    {
+      "file": "data/basemap/mezciems.jpg",
+      "bytes": 211835,
+      "sha256": "64d182ec0eed2ac9e9a702d8fc03cb29a8db42c2f1b1fbd99d4e609fc7896194"
+    },
+    {
+      "file": "data/basemap/milgravis.jpg",
+      "bytes": 167856,
+      "sha256": "1d97c537ddbdd12b83bff767543fe60e9352cf3f53277625256bdab9ffc89edf"
+    },
+    {
+      "file": "data/basemap/mukupurvs.jpg",
+      "bytes": 318042,
+      "sha256": "963779f3fa36008106cfcaaf834ad749414268d44b3e6177e5267672c208a3d3"
+    },
+    {
+      "file": "data/basemap/petersala-andrejsala.jpg",
+      "bytes": 161632,
+      "sha256": "4e224ff9ad63bbda06669d6f4a78b9334a29c4e1d75d8bd44106a34f9a803d4a"
+    },
+    {
+      "file": "data/basemap/plavnieki.jpg",
+      "bytes": 217451,
+      "sha256": "a79567b85dec7e8bea34d1ef9893f5e5d9c6c35410227bb2951f7e86bba585fb"
+    },
+    {
+      "file": "data/basemap/pleskodale.jpg",
+      "bytes": 245607,
+      "sha256": "0460ddf2981d1183be2e3aaf161bee1be3bb828adc3c661147a8b01f874575b6"
+    },
+    {
+      "file": "data/basemap/purvciems.jpg",
+      "bytes": 276996,
+      "sha256": "011791792d6c21db944290f9484d4a06923055ae706d27b2b2d83a0ad4af6901"
+    },
+    {
+      "file": "data/basemap/rumbula.jpg",
+      "bytes": 224859,
+      "sha256": "f33e1a6be4e7b387c4a540d584d8dc5d8d98b7e6d3ead0f12070e383d0eac3ed"
+    },
+    {
+      "file": "data/basemap/salas.jpg",
+      "bytes": 263542,
+      "sha256": "ec1d6638db1e641a31f56da47ca0836ac5bfac0d8acada3bf828dec2470497ec"
+    },
+    {
+      "file": "data/basemap/sampeteris.jpg",
+      "bytes": 256592,
+      "sha256": "3e0161615baba51d13108ede0d316482ec93c6f7d63c92a3b3e62f67c7b2ac0f"
+    },
+    {
+      "file": "data/basemap/sarkandaugava.jpg",
+      "bytes": 157186,
+      "sha256": "025ad5d8e0fd1cadcc110326f9efe168c11f9ef9fafd441d7d0c722f613cf117"
+    },
+    {
+      "file": "data/basemap/skanste.jpg",
+      "bytes": 240799,
+      "sha256": "16a24d7c131ad821b4ef99fc11398ef53516bcf8c16eb6eb62d54df4da617a3f"
+    },
+    {
+      "file": "data/basemap/skirotava.jpg",
+      "bytes": 261307,
+      "sha256": "c78e421a4cfe5837554590d70488e2487b2dacf2f5cd2a7573808ca274674b82"
+    },
+    {
+      "file": "data/basemap/spilve.jpg",
+      "bytes": 105951,
+      "sha256": "75e48e99d6be4e2ad91394e5954ad09b2b4d355f4184bd9995f5b164792a45cd"
+    },
+    {
+      "file": "data/basemap/suzi.jpg",
+      "bytes": 86941,
+      "sha256": "62361c8d59141615731e1ee502c414f6e456f86f5e2fa401797dd8621aff847d"
+    },
+    {
+      "file": "data/basemap/teika.jpg",
+      "bytes": 241682,
+      "sha256": "d9bf4420423911643a42aee94d061e471bbddffe72b4a2a6e298fc4c7ab52eda"
+    },
+    {
+      "file": "data/basemap/tornakalns.jpg",
+      "bytes": 270115,
+      "sha256": "1739f1ecd9e1d2255c4f09072e11705ddbc76fcc59855388c16b2dbac7a01889"
+    },
+    {
+      "file": "data/basemap/trisciems.jpg",
+      "bytes": 134670,
+      "sha256": "453b57dc35f31f0f7335ea0a93b66c8d2682c338fd1e7a7e22066c32f01a4fd2"
+    },
+    {
+      "file": "data/basemap/vecaki.jpg",
+      "bytes": 121793,
+      "sha256": "5b393ea4b525491d4d0a083a063e4892402bd4223e794f16a78255a651fcf985"
+    },
+    {
+      "file": "data/basemap/vecdaugava.jpg",
+      "bytes": 131027,
+      "sha256": "12964438637691e000ad812f2eb53df9ed5c7b70154d3d94f561230831194960"
+    },
+    {
+      "file": "data/basemap/vecmilgravis.jpg",
+      "bytes": 180531,
+      "sha256": "5a96a08e1fa6c05a48e1dcf0537b33c43a2ef148b05c340ece98ad033c1fa91d"
+    },
+    {
+      "file": "data/basemap/vecpilseta.jpg",
+      "bytes": 547689,
+      "sha256": "554478b8626ad78e422d447d65bdac27498bca42feaf4d4d3cf73ef8c930611f"
+    },
+    {
+      "file": "data/basemap/voleri.jpg",
+      "bytes": 75139,
+      "sha256": "46f2ae89bfce829721f1a5050430b0316658ad1d894620b16b384d6950423169"
+    },
+    {
+      "file": "data/basemap/zasulauks.jpg",
+      "bytes": 246246,
+      "sha256": "488d60f46e2c8201b5040d9826fa12ef336ee734ab64bbd4fe7820b4e8fa2f56"
+    },
+    {
+      "file": "data/basemap/ziepniekkalns.jpg",
+      "bytes": 283050,
+      "sha256": "d8a03e9a91e5b9032db5a119162bee3bd49c226d87ea525eedd161fd274eab31"
+    },
+    {
+      "file": "data/basemap/zolitude.jpg",
+      "bytes": 314579,
+      "sha256": "e49dfdd597d107908e350ec3a852f6b9efa81a07b9808c83eff436d5d3343364"
+    },
+    {
+      "file": "data/basemap/osm-oldtown.json.gz",
+      "bytes": 272931,
+      "sha256": "0f7811420a7fa6872da343fbd23d5acf95a3ab923adb6641aafb40d3e52b19ea"
+    },
+    {
+      "file": "data/basemap/osm-city.json.gz",
+      "bytes": 3923317,
+      "sha256": "b4543bf368c2bc0a0de0eb5eb1012422a74db6834686d48a94365885727a594d"
+    },
+    {
+      "file": "data/basemap/municipal-streets.kml.gz",
+      "bytes": 1024588,
+      "sha256": "3dcdfbb15645c5ea2ca459bb8f69f57eccd57877055c5292847d046d41ded80c"
+    },
+    {
+      "file": "data/basemap/manifest.json",
+      "bytes": 25497,
+      "sha256": "a047b2f943cb2b8a3f32ff8ee4f469e5ce9b902cb5ee4286833af6e74a7bb317"
+    },
+    {
+      "file": "data/basemap/osm-water-relations.json.gz",
+      "bytes": 371657,
+      "sha256": "033c1a3605deb65e997d1e9b84c88a0b63f5e2da71b6d94850dcffc38b4d15cb"
     },
     {
       "file": "georiga/i18n/en.json",
-      "bytes": 1228,
-      "sha256": "adfee665d0c1c5e7fc2b4bf11ebfea3a3cae7c531f058be953fa8b4f01236e9c"
+      "bytes": 1252,
+      "sha256": "5cd3ec4fdea22fc872f5bed3ece0ed0eee773feb236bfdd163297b8afe0ee724"
     },
     {
       "file": "georiga/i18n/ru.json",
-      "bytes": 1936,
-      "sha256": "9d0300204e8a637f9701aa9e2d4239893872c29154d204ebbb169a0e5e1e4e59"
+      "bytes": 1977,
+      "sha256": "3273e7e3c7ed892eaabdb866a5a73deaa9ec785c0b767b82cf548ecc1ade7d1f"
     },
     {
       "file": "georiga/index.html",
-      "bytes": 3869,
-      "sha256": "38923bce87434b42eb1d7fc2fefbdc1f93909b959b650559066f9b60558093e8"
+      "bytes": 5115,
+      "sha256": "f1bd3c56ca9f4ece28ccc5e8e3424c00f11ff6cb5398b4039417891880f913f0"
     },
     {
       "file": "georiga/style.css",
-      "bytes": 6612,
-      "sha256": "7900a9e0f34ce4afb6edabde8666264f3fc0e545216fdf63ec9afa791fa61dc3"
+      "bytes": 7880,
+      "sha256": "d1d8578704dcdd8e3b1a5783502b89d96969ff84b1a3713456c3329fd6c3d69a"
     },
     {
       "file": "georiga/viewer.js",
-      "bytes": 15717,
-      "sha256": "1219c8db242b29420918a4fa8dbb3073fa132e005786d40bc7f060f4457f16c7"
+      "bytes": 21647,
+      "sha256": "d4e4c74bfa016f87557537c47185ad3fdd1dda9d7b1a568535b6828b2a461e22"
     },
     {
       "file": "i18n.js",
@@ -18383,11 +18693,6 @@
       "file": "icon.svg",
       "bytes": 244,
       "sha256": "4fd0180a31f7bab5f672be01a62228f8294e8ff0426b46d559e7b4802cb072c0"
-    },
-    {
-      "file": "index.html",
-      "bytes": 3447,
-      "sha256": "b9fbc50e0106c6b28e83d274f2fb925e3affff0330856895eda105e5a9ffbb04"
     },
     {
       "file": "model.js",
@@ -18455,9 +18760,24 @@
       "sha256": "682c972b9971515c0d4b7ff3b48f7e5359106ff2ef387993a5fe56b31c24b648"
     },
     {
-      "file": "object-photos.js",
-      "bytes": 4458,
-      "sha256": "1e7e3a23185d911b30f99fa812bc96eb5d9228d1591330d58ddeec438ac662be"
+      "file": "LICENSES.txt",
+      "bytes": 2962,
+      "sha256": "349c692b0e9bedfbec0cb10f03f7c7fa698a6090e2ea56744cdd414b64771972"
+    },
+    {
+      "file": "app.js",
+      "bytes": 16235,
+      "sha256": "9a20416095de673719a0f789b40bd2cd0371a8660ff3bd027175ff6ec63a347a"
+    },
+    {
+      "file": "hub.js",
+      "bytes": 778,
+      "sha256": "68cd8f3d1751e4f8147fb2d1f76b6fda972ef4de5a2b63d7b7d0fdf0928a0a0e"
+    },
+    {
+      "file": "index.html",
+      "bytes": 3447,
+      "sha256": "b9fbc50e0106c6b28e83d274f2fb925e3affff0330856895eda105e5a9ffbb04"
     },
     {
       "file": "object-photos.css",
@@ -18465,9 +18785,9 @@
       "sha256": "efc48f76f1cc086df76e1dcd9098b2669dd9d922654bbd7b28a0b8eb217a8eb9"
     },
     {
-      "file": "hub.js",
-      "bytes": 778,
-      "sha256": "68cd8f3d1751e4f8147fb2d1f76b6fda972ef4de5a2b63d7b7d0fdf0928a0a0e"
+      "file": "object-photos.js",
+      "bytes": 4458,
+      "sha256": "1e7e3a23185d911b30f99fa812bc96eb5d9228d1591330d58ddeec438ac662be"
     }
   ],
   "bytes": 192955428,

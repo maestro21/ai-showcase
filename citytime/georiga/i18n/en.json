@@ -9,7 +9,7 @@
   "controls": "Left drag rotates, right drag pans, scroll zooms. Touch on mobile.",
   "roadmap": "City data",
   "pending": "Other districts",
-  "terrain": "The base is illustrative: measured terrain, roads and vegetation are not in this layer. Survey elevations are preserved.",
+  "terrain": "Cartographic context: mapped streets, water and green areas from GEO RIGA and OpenStreetMap. Flat terrain; survey building elevations preserved.",
   "changes": "Derived: translated coordinates, tiles, colours, base faces.",
   "scale": "Measured modern layer • EPSG:3059",
   "mapnote": "Roof geometry • not photogrammetry",

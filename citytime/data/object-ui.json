@@ -41,7 +41,10 @@
     "scope": "9 photo sites, 2 historical landmarks, 2 future districts.",
     "yearFilter": "The selected year controls evidence state and photo ordering.",
     "approxPrefix": "c. ",
-    "locationBasis": "District marker, not a project footprint."
+    "locationBasis": "District marker, not a project footprint.",
+    "baseMap": "Street, park and water map",
+    "baseNote": "Modern 2026 cartographic context (not a historical survey).",
+    "baseSources": "Open map data & attribution"
   },
   "ru": {
     "selectObject": "Выберите подписанный объект на карте или в списке.",
@@ -85,6 +88,9 @@
     "scope": "9 фотосайтов, 2 исторических ориентира, 2 района будущего.",
     "yearFilter": "Выбор года меняет состояние объектов и порядок снимков.",
     "approxPrefix": "ок. ",
-    "locationBasis": "Маркер района, не контур проекта."
+    "locationBasis": "Маркер района, не контур проекта.",
+    "baseMap": "Карта улиц, парков и воды",
+    "baseNote": "Современная картографическая подложка 2026 (не историческая съёмка).",
+    "baseSources": "Исходные данные карты и атрибуция"
   }
 }

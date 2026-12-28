@@ -8,7 +8,7 @@ const query=new URLSearchParams(location.search);
 let objects,chosen=null,year=Math.max(1700,Math.min(2030,Number(query.get("year"))||2022)),viewMode=query.get("view")==="map"?"map":"3d",paper=null,paperTexture=null;
 const text={ru:await (await fetch(moduleUrl("i18n/ru.json"))).json(),en:await (await fetch(moduleUrl("i18n/en.json"))).json()};
 let lang=new URLSearchParams(location.search).get("lang")??localStorage.getItem("citytime.lang")??(navigator.language?.toLowerCase().startsWith("ru")?"ru":"en");if(!["ru","en"].includes(lang))lang="en";
-let manifest,active,nonce=0,pending=false,readyTiles=0,boundaries;
+let manifest,active,nonce=0,pending=false,readyTiles=0,boundaries,mapIndex,mapPlane=null,mapTexture=null,mapLoadVersion=0,baseEnabled=query.get("base")!=="off",overviewBox=null,overviewOriginal=null;
 const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:"low-power"});
 renderer.setClearColor(0xe4ebed);
 renderer.setPixelRatio(Math.min(window.devicePixelRatio,1.5));
@@ -31,9 +31,10 @@ function resize(){const s=q("#scene");if(!s.clientWidth||!s.clientHeight)return;
 function point(e,n,z){return new THREE.Vector3(e-manifest.origin[0],z,manifest.origin[1]-n)}
 function fit(b=active.bounds){const center=point((b[0]+b[3])/2,(b[1]+b[4])/2,(Math.max(0,b[5]))*.12), reach=Math.max(b[3]-b[0],b[4]-b[1],240),v=THREE.MathUtils.degToRad(camera.fov/2),h=Math.atan(Math.tan(v)*camera.aspect),d=reach*.72/Math.tan(Math.min(h,v));camera.position.copy(center).addScaledVector(viewMode==="map"?new THREE.Vector3(0,1,.0001):new THREE.Vector3(.58,.88,.62).normalize(),d);controls.enableRotate=viewMode!=="map";controls.target.copy(center);controls.update();ask();}
 function ground(b){
-  clear(base);paper=null;const dx=b[3]-b[0],dz=b[4]-b[1],origin=point((b[0]+b[3])/2,(b[1]+b[4])/2,Math.min(-1,b[2]-.1));
+  clear(base);paper=null;mapPlane=null;if(mapTexture){mapTexture.dispose();mapTexture=null;}const token=++mapLoadVersion;const dx=b[3]-b[0],dz=b[4]-b[1],origin=point((b[0]+b[3])/2,(b[1]+b[4])/2,Math.min(-1,b[2]-.1));
   const plane=new THREE.Mesh(new THREE.PlaneGeometry(dx+100,dz+100),new THREE.MeshLambertMaterial({color:"#c8ceca",side:THREE.DoubleSide}));
   plane.rotation.x=-Math.PI/2;plane.position.copy(origin);base.add(plane);
+  const tile=mapIndex?.tiles.find(t=>t.id===active.id);if(tile){const [w,s,e,n]=tile.extent;mapPlane=new THREE.Mesh(new THREE.PlaneGeometry(e-w,n-s),new THREE.MeshBasicMaterial({color:0xffffff,side:THREE.DoubleSide}));mapPlane.rotation.x=-Math.PI/2;mapPlane.position.copy(point((w+e)/2,(s+n)/2,origin.y+.04));mapPlane.visible=false;base.add(mapPlane);const local=mapPlane;new THREE.TextureLoader().load(moduleUrl("../"+tile.file),tex=>{if(token!==mapLoadVersion){tex.dispose();return;}mapTexture=tex;tex.colorSpace=THREE.SRGBColorSpace;local.material.map=tex;local.material.needsUpdate=true;local.visible=baseEnabled;document.body.dataset.baseReady="true";ask();},undefined,()=>{document.body.dataset.baseReady="false";});}
   if(active.id==="vecpilseta"){
     const pts=[[-125,125],[125,125],[125,-125],[-125,-125],[-125,125]].map(([x,z])=>new THREE.Vector3(x,16,z));
     const square=new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),new THREE.LineDashedMaterial({color:0x257d72,dashSize:7,gapSize:5,transparent:true,opacity:.9}));
@@ -54,7 +55,7 @@ function ui(){
 }
 async function load(id){
   const next=manifest.districts.find(d=>d.id===id&&d.available);if(!next)return;
-  const my=++nonce;active=next;readyTiles=0;if(chosen&&chosen.district!==id)chosen=null;document.body.dataset.ready="false";clear(group);ground(next.bounds);refreshMarkers();applyTime();ui();fit();syncUrl();q("#quarter").disabled=id!=="vecpilseta";q("#bar").style.width="0%";
+  const my=++nonce;active=next;readyTiles=0;if(chosen&&chosen.district!==id)chosen=null;document.body.dataset.ready="false";document.body.dataset.baseReady="false";clear(group);ground(next.bounds);refreshMarkers();applyTime();ui();fit();syncUrl();q("#quarter").disabled=id!=="vecpilseta";q("#bar").style.width="0%";
   const [e,n]=[(next.bounds[0]+next.bounds[3])/2,(next.bounds[1]+next.bounds[4])/2];
   const tiles=[...next.tiles].sort((a,b)=>Math.hypot((a.bounds[0]+a.bounds[3])/2-e,(a.bounds[1]+a.bounds[4])/2-n)-Math.hypot((b.bounds[0]+b.bounds[3])/2-e,(b.bounds[1]+b.bounds[4])/2-n));
   status(text[lang].loading+" 0 / "+tiles.length);
@@ -74,7 +75,7 @@ async function load(id){
 
 function syncUrl(){
  if(!active)return;
- const url=new URL(location.href);url.searchParams.set("view",viewMode);url.searchParams.set("district",active.id);url.searchParams.set("year",String(year));if(chosen)url.searchParams.set("site",chosen.id);else url.searchParams.delete("site");history.replaceState(null,"",url);q("#modehistory").href=makeUrl("history",chosen,year,active.id);document.body.dataset.year=String(year);document.body.dataset.view=viewMode;document.body.dataset.site=chosen?.id??"";
+ const url=new URL(location.href);url.searchParams.set("view",q("#overview-pane").hidden?viewMode:"overview");url.searchParams.set("base",baseEnabled?"on":"off");url.searchParams.set("district",active.id);url.searchParams.set("year",String(year));if(chosen)url.searchParams.set("site",chosen.id);else url.searchParams.delete("site");history.replaceState(null,"",url);q("#modehistory").href=makeUrl("history",chosen,year,active.id);document.body.dataset.year=String(year);document.body.dataset.view=q("#overview-pane").hidden?viewMode:"overview";document.body.dataset.site=chosen?.id??"";
 }
 function focusSite(site){
  const e=manifest.origin[0]+site.point[0],n=manifest.origin[1]+site.point[1],reach=115;fit([e-reach,n-reach,0,e+reach,n+reach,80]);
@@ -89,13 +90,13 @@ function updateObjectUI(){
  q("#year-label").textContent=objectText("viewYear",lang);q("#year-output").textContent=year;q("#city-year").value=String(year);
  q("#mode3d").textContent=objectText("view3d",lang);q("#modemap").textContent=objectText("viewMap",lang);q("#modehistory").textContent=objectText("viewHistory",lang);
  q("#mode3d").classList.toggle("active",viewMode==="3d");q("#modemap").classList.toggle("active",viewMode==="map");
- q("#site-label").textContent=objectText("objectLabel",lang);q("#metrics-label").textContent=lang==="ru"?"GEO Riga LOD2":"GEO Riga LOD2";
+ q("#site-label").textContent=objectText("objectLabel",lang);q("#base-label").textContent=objectText("baseMap",lang);q("#base-toggle").checked=baseEnabled;q("#map-source-label").textContent=objectText("baseSources",lang);q("#map-manifest-link").href=moduleUrl("../data/basemap/manifest.json");q("#map-osm-link").href=moduleUrl("../data/basemap/osm-city.json.gz");q("#map-riga-link").href=moduleUrl("../data/basemap/municipal-streets.kml.gz");q("#metrics-label").textContent=lang==="ru"?"GEO Riga LOD2":"GEO Riga LOD2";
  const sel=q("#site-select"),opts=[new Option(objectText("allSites",lang),"")];
  for(const item of objects.sites)opts.push(new Option(objectName(item,lang),item.id));
  sel.replaceChildren(...opts);sel.value=chosen?.id??"";
  q("#object-panel").replaceChildren(objectCard(chosen,year,lang));q("#temporal-note").textContent=objectText("yearFilter",lang);
  const mode=year>2026?"futureMode":year<2021?"referenceMode":"modernMode";
- q("#temporal-banner").textContent=objectText(mode,lang)+(year===1864&&active?.id==="vecpilseta"?" "+objectText("historicMap",lang):"");
+ q("#temporal-banner").textContent=objectText(mode,lang)+(baseEnabled?" "+objectText("baseNote",lang):"")+(year===1864&&active?.id==="vecpilseta"?" "+objectText("historicMap",lang):"");
  q("#temporal-banner").classList.toggle("dim",year<2021||year>2026);
 
 }
@@ -125,41 +126,62 @@ function applyTime(){
   paper=new THREE.Mesh(new THREE.PlaneGeometry(250,250),new THREE.MeshBasicMaterial({map:paperTexture,transparent:true,opacity:.93,depthWrite:false,side:THREE.DoubleSide}));
   paper.rotation.x=-Math.PI/2;paper.position.set(0,0.2,0);base.add(paper);
  }
- document.body.dataset.historicalReference=String(ghost);refreshMarkers();updateObjectUI();ask();
+ if(mapPlane&&mapTexture)mapPlane.visible=baseEnabled;document.body.dataset.historicalReference=String(ghost);refreshMarkers();updateObjectUI();renderOverviewClusters();ask();
 }
 function changeYear(value){year=Math.max(1700,Math.min(2030,Number(value)||2022));applyTime();syncUrl();}
-function changeView(mode){viewMode=mode;if(active){fit();applyTime();syncUrl();} }
+function changeView(mode){viewMode=mode;q("#overview-pane").hidden=true;if(active){if(readyTiles===0)load(active.id);else{fit();applyTime();syncUrl();}} }
 q("#city-year").oninput=()=>changeYear(q("#city-year").value);
 for(const btn of document.querySelectorAll("[data-year]"))btn.onclick=()=>changeYear(btn.dataset.year);
 q("#mode3d").onclick=()=>changeView("3d");q("#modemap").onclick=()=>changeView("map");
-q("#site-select").onchange=()=>selectSite(q("#site-select").value,true);
+q("#site-select").onchange=()=>{q("#overview-pane").hidden=true;selectSite(q("#site-select").value,true);};q("#base-toggle").onchange=()=>{baseEnabled=q("#base-toggle").checked;applyTime();syncUrl();};
 
 const svgNS="http://www.w3.org/2000/svg";
 async function mapOverview(){
-  q("#overview-pane").hidden=false;
-  if(boundaries)return;
+  q("#overview-pane").hidden=false;syncUrl();
+  if(boundaries){renderOverviewClusters();return;}
   const response=await fetch(moduleUrl("../data/georiga/boundaries.json"));if(!response.ok)throw Error("Boundaries HTTP "+response.status);boundaries=await response.json();
   const map=q("#district-map"),[w,s,e,n]=boundaries.extent,pad=300;
-  map.setAttribute("viewBox",[w-pad,s-pad,e-w+2*pad,n-s+2*pad].join(" "));
+  const city=mapIndex.tiles.find(t=>t.id==="city"),[x0,y0,x1,y1]=city.extent;overviewOriginal=[x0-manifest.origin[0],manifest.origin[1]-y1,x1-x0,y1-y0];overviewBox=[...overviewOriginal];map.setAttribute("viewBox",overviewBox.join(" "));const image=document.createElementNS(svgNS,"image");for(const [k,val] of Object.entries({x:overviewBox[0],y:overviewBox[1],width:overviewBox[2],height:overviewBox[3],href:moduleUrl("../"+city.file),preserveAspectRatio:"none"}))image.setAttribute(k,val);map.append(image);
   for(const d of boundaries.districts){
     const path=document.createElementNS(svgNS,"path");path.dataset.id=d.id;path.setAttribute("d",d.rings.map(r=>"M"+r.map(p=>p.join(",")).join("L")+"Z").join(" "));path.setAttribute("fill-rule","evenodd");path.setAttribute("tabindex","0");path.setAttribute("role","button");path.setAttribute("aria-label",d.name);
     const title=document.createElementNS(svgNS,"title");title.textContent=d.name;path.append(title);
-    const choose=()=>{if(manifest.districts.some(x=>x.id===d.id&&x.available)){q("#district").value=d.id;q("#overview-pane").hidden=true;load(d.id);}};
+    const choose=()=>{if(manifest.districts.some(x=>x.id===d.id&&x.available)){q("#district").value=d.id;q("#overview-pane").hidden=true;viewMode="3d";load(d.id);}};
     path.addEventListener("click",choose);path.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();choose();}});
     map.append(path);
   }
-  ui();
+  renderOverviewClusters();ui();
 }
+function renderOverviewClusters(){
+ if(!boundaries||!objects||!overviewBox)return;
+ const map=q("#district-map");map.querySelector("#site-clusters")?.remove();const g=document.createElementNS(svgNS,"g");g.id="site-clusters";
+ const sites=objects.sites.filter(o=>!o.futureOnly||year>2026),groups=new Map();
+ for(const site of sites){if(!groups.has(site.district))groups.set(site.district,[]);groups.get(site.district).push(site);}
+ const size=Math.max(110,overviewBox[2]*.013);
+ for(const [id,list] of groups){const d=manifest.districts.find(x=>x.id===id),b=d.bounds;const x=(b[0]+b[3])/2-manifest.origin[0],y=manifest.origin[1]-(b[1]+b[4])/2;
+  const item=document.createElementNS(svgNS,"g");item.classList.add("cluster");item.dataset.id=id;item.setAttribute("role","button");item.setAttribute("tabindex","0");item.setAttribute("aria-label",d.name+" "+list.length);
+  const c=document.createElementNS(svgNS,"circle");for(const [k,val] of Object.entries({cx:x,cy:y,r:size,strokeWidth:size*.12}))c.setAttribute(k,val);
+  const t=document.createElementNS(svgNS,"text");for(const [k,val] of Object.entries({x,y:y+size*.28,"font-size":size*.95,"text-anchor":"middle"}))t.setAttribute(k,val);t.textContent=list.length;
+  const title=document.createElementNS(svgNS,"title");title.textContent=d.name+" · "+list.map(o=>objectName(o,lang)).join(", ");item.append(c,t,title);
+  const choose=()=>{q("#overview-pane").hidden=true;viewMode="3d";q("#district").value=id;chosen=null;load(id);};
+  item.onclick=choose;item.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();choose();}};g.append(item);
+ }map.append(g);
+}
+function zoomOverview(f){if(!overviewBox)return;const [x,y,w,h]=overviewBox,nw=Math.max(1800,Math.min(overviewOriginal[2],w*f)),nh=h*nw/w;overviewBox=[x+(w-nw)/2,y+(h-nh)/2,nw,nh];q("#district-map").setAttribute("viewBox",overviewBox.join(" "));renderOverviewClusters();}
+q("#overview-plus").onclick=()=>zoomOverview(.65);q("#overview-minus").onclick=()=>zoomOverview(1.54);q("#overview-reset").onclick=()=>{overviewBox=[...overviewOriginal];q("#district-map").setAttribute("viewBox",overviewBox.join(" "));renderOverviewClusters();};
+q("#district-map").addEventListener("wheel",e=>{e.preventDefault();zoomOverview(e.deltaY<0?.84:1.19);},{passive:false});
 q("#overview").onclick=()=>mapOverview().catch(err=>{status(err.message);console.error(err)});
-q("#overview-close").onclick=()=>q("#overview-pane").hidden=true;
+q("#overview-close").onclick=()=>{q("#overview-pane").hidden=true;if(active&&readyTiles===0)load(active.id);else syncUrl();};
 controls.addEventListener("change",ask);new ResizeObserver(resize).observe(q("#scene"));
 q("#fit").onclick=()=>active&&fit();
 q("#quarter").onclick=()=>{if(active?.id==="vecpilseta")fit([manifest.origin[0]-125,manifest.origin[1]-125,0,manifest.origin[0]+125,manifest.origin[1]+125,50]);};
 q("#lang").onclick=()=>{lang=lang==="ru"?"en":"ru";localStorage.setItem("citytime.lang",lang);ui();refreshMarkers();syncUrl();ask();if(active&&readyTiles===active.tiles.length)status(text[lang].ready+" · "+readyTiles+" / "+active.tiles.length)};
 const ray=new THREE.Raycaster(),flat=new THREE.Plane(new THREE.Vector3(0,1,0),0),pointOnMap=new THREE.Vector3();
 renderer.domElement.addEventListener("pointermove",e=>{const r=renderer.domElement.getBoundingClientRect();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-((e.clientY-r.top)/r.height)*2+1),camera);if(manifest&&ray.ray.intersectPlane(flat,pointOnMap))q("#pointer").textContent="E "+Math.round(pointOnMap.x+manifest.origin[0])+" / N "+Math.round(manifest.origin[1]-pointOnMap.z);});
+let pointerStart=null;
+renderer.domElement.addEventListener("pointerdown",e=>{pointerStart=[e.clientX,e.clientY];});
+renderer.domElement.addEventListener("pointerup",e=>{if(!pointerStart||Math.hypot(e.clientX-pointerStart[0],e.clientY-pointerStart[1])>5||!active||!objects)return;const r=renderer.domElement.getBoundingClientRect();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-((e.clientY-r.top)/r.height)*2+1),camera);const hit=ray.intersectObjects(group.children,true)[0];if(!hit)return;const candidates=objects.sites.filter(s=>s.district===active.id&&!s.areaMarker&&!s.futureOnly).map(s=>[s,Math.hypot(s.point[0]-hit.point.x,s.point[1]+hit.point.z)]).sort((a,b)=>a[1]-b[1]);if(candidates[0]?.[1]<18)selectSite(candidates[0][0].id,false);});
 try{
-  const response=await fetch(moduleUrl("../data/georiga/manifest.json"));if(!response.ok)throw Error("HTTP "+response.status);manifest=await response.json();
+  const response=await fetch(moduleUrl("../data/georiga/manifest.json"));if(!response.ok)throw Error("HTTP "+response.status);manifest=await response.json();mapIndex=await (await fetch(moduleUrl("../data/basemap/manifest.json"))).json();
   for(const d of manifest.districts.filter(d=>d.available)){const el=document.createElement("option");el.value=d.id;el.textContent=d.name;q("#district").append(el);}
-  objects=await loadObjects();chosen=objects.sites.find(o=>o.id===query.get("site"))??null;if(chosen?.futureOnly&&year<2027)year=2030;const candidate=chosen?.district??query.get("district")??"vecpilseta";const district=manifest.districts.some(d=>d.id===candidate&&d.available)?candidate:"vecpilseta";q("#district").value=district;q("#district").onchange=()=>load(q("#district").value);resize();ui();await load(district);
+  objects=await loadObjects();chosen=objects.sites.find(o=>o.id===query.get("site"))??null;if(chosen?.futureOnly&&year<2027)year=2030;const candidate=chosen?.district??query.get("district")??"vecpilseta";const district=manifest.districts.some(d=>d.id===candidate&&d.available)?candidate:"vecpilseta";q("#district").value=district;q("#district").onchange=()=>{q("#overview-pane").hidden=true;viewMode="3d";load(q("#district").value);};resize();ui();const startOverview=query.get("view")==="overview"||(!query.has("view")&&!query.has("site")&&!query.has("district")&&!location.pathname.includes("/georiga/"));if(startOverview){active=manifest.districts.find(d=>d.id===district);ui();await mapOverview();document.body.dataset.ready="true";document.body.dataset.district=active.id;status(text[lang].ready);}else await load(district);
 }catch(error){status(error.message);document.body.dataset.error=error.message;console.error(error);}
