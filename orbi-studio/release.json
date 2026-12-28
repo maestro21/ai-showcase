@@ -1,18 +1,61 @@
 {
-  "baseCommit": "f1752a2d26710930e5c94a1125cae84933fdce27",
+  "baseCommit": "83c1649e53982d35ca5219b2955d9576e4273dfc",
+  "browserQA": [
+    {
+      "gpuTextureMemoryMiB": 176.33333333333326,
+      "httpErrors": 0,
+      "jsErrors": 0,
+      "mode": "full",
+      "triangles": 61159
+    },
+    {
+      "gpuTextureMemoryMiB": 63.083333333333336,
+      "httpErrors": 0,
+      "jsErrors": 0,
+      "mode": "light",
+      "triangles": 53241
+    }
+  ],
   "changedFiles": [
-    "look/full/curtain-blue-color.webp",
-    "look/full/curtain-blue-normal.webp",
-    "look/full/curtain-blue-rough.webp",
-    "look/full/paint-ceiling-normal.webp",
-    "look/light/curtain-blue-color.webp",
-    "look/look.json",
-    "look/model.bin"
+    "LICENSES.txt",
+    "look/full/fabric-blue-color.webp",
+    "look/full/fabric-blue-normal.webp",
+    "look/full/fabric-blue-rough.webp",
+    "look/full/fabric-sand-color.webp",
+    "look/full/fabric-sand-normal.webp",
+    "look/full/fabric-sand-rough.webp",
+    "look/full/light-things.webp",
+    "look/full/linen-white-color.webp",
+    "look/full/linen-white-normal.webp",
+    "look/full/linen-white-rough.webp",
+    "look/full/rug-blue-color.webp",
+    "look/full/rug-blue-normal.webp",
+    "look/full/rug-blue-rough.webp",
+    "look/full/throw-blue-color.webp",
+    "look/full/throw-blue-normal.webp",
+    "look/full/throw-blue-rough.webp",
+    "look/light/fabric-blue-color.webp",
+    "look/light/fabric-blue-normal.webp",
+    "look/light/fabric-blue-rough.webp",
+    "look/light/fabric-sand-color.webp",
+    "look/light/fabric-sand-normal.webp",
+    "look/light/fabric-sand-rough.webp",
+    "look/light/light-things.webp",
+    "look/light/linen-white-color.webp",
+    "look/light/linen-white-normal.webp",
+    "look/light/linen-white-rough.webp",
+    "look/light/rug-blue-color.webp",
+    "look/light/rug-blue-normal.webp",
+    "look/light/rug-blue-rough.webp",
+    "look/light/throw-blue-color.webp",
+    "look/light/throw-blue-normal.webp",
+    "look/light/throw-blue-rough.webp",
+    "look/look.json"
   ],
   "files": {
     "LICENSES.txt": {
-      "bytes": 1355,
-      "sha256": "b0d0b34a590b4a7ee6b1d3d3814479725f69daaad09e85d045fd6b08e876bc38"
+      "bytes": 1376,
+      "sha256": "49d293b44c87e896e7f67efe398de63248fdec9e08142cdc9f30f32335ea928e"
     },
     "MESHOPT-LICENSE.txt": {
       "bytes": 1079,
@@ -36,43 +79,63 @@
     },
     "look/full/curtain-blue-color.webp": {
       "bytes": 749964,
-      "dimensions": [
-        2048,
-        2048
-      ],
       "sha256": "5ea091668bb4449fcdcf8062bf7c576ac29d585c7f671e5408ba01ea04e5842a"
     },
     "look/full/curtain-blue-normal.webp": {
       "bytes": 409498,
-      "dimensions": [
-        1024,
-        1024
-      ],
       "sha256": "610045845f7ba7285089bbc4c9f17c5b4ed0ef7c8628c09f73c147d73bee0b95"
     },
     "look/full/curtain-blue-rough.webp": {
       "bytes": 39374,
+      "sha256": "575ca2f8ebb04106ab43a2018647622cbce85334393201f9a06b76d8dd598992"
+    },
+    "look/full/fabric-blue-color.webp": {
+      "bytes": 659990,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "a6d964c3096d19a699aebc7a0299eed14080bd13800e6deccfebf34eacd47ece"
+    },
+    "look/full/fabric-blue-normal.webp": {
+      "bytes": 704364,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "17a58ca9afdf4c69076ae926576239c03c0ab28a5d16e5923e822b2d3d63d0b8"
+    },
+    "look/full/fabric-blue-rough.webp": {
+      "bytes": 67392,
       "dimensions": [
         512,
         512
       ],
-      "sha256": "575ca2f8ebb04106ab43a2018647622cbce85334393201f9a06b76d8dd598992"
-    },
-    "look/full/fabric-blue-color.webp": {
-      "bytes": 405552,
-      "sha256": "9fb420cc8de87fc61e77fec332a891bae226c32eb2d7241b558d3b8d717e424e"
-    },
-    "look/full/fabric-blue-normal.webp": {
-      "bytes": 81252,
-      "sha256": "9f7601fac05c8fb724542dd5cb6e8c0663dde0bd9bb1640ee071326e91d59c10"
+      "sha256": "7df932f26153629ffc191e5d3a71b6026fd1bf710cc583413136350fd924067d"
     },
     "look/full/fabric-sand-color.webp": {
-      "bytes": 378306,
-      "sha256": "3b89290ad733a87b840b5129c5a128a8d9bde7ca7d9f62cee775618c4398ce49"
+      "bytes": 2350010,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "0199c4b9694452e34fe0aebacde6e4f5e134b43de002512244dec48b414721d0"
     },
     "look/full/fabric-sand-normal.webp": {
-      "bytes": 49160,
-      "sha256": "ae1ee60404fcff6add9f8281bf15a3988220921a2d977f34b1feb03ff0a42c25"
+      "bytes": 671828,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "67ff5db882e765d1857a7eb98668674a8e68b23cee5b3c22c73432229e54e63c"
+    },
+    "look/full/fabric-sand-rough.webp": {
+      "bytes": 91004,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "ce696ae3d9c09cf751ce320ef5e59d42d1b26c6a98959a2e307fd0f2691854bd"
     },
     "look/full/floor-oak-color.webp": {
       "bytes": 2046646,
@@ -91,16 +154,36 @@
       "sha256": "485646e41e73885a1ddeae6486a0f4da2bbf07186bec6d4c8e40d7bb465f035a"
     },
     "look/full/light-things.webp": {
-      "bytes": 100302,
-      "sha256": "48712fbf00e8009d7e547797b8837d18a482d2993e1201d78535ba8a2885116c"
+      "bytes": 1291388,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "48df20664f6c37e7665aed20cae9399c140fe064213f3287cb3d7f6464bd3b29"
     },
     "look/full/linen-white-color.webp": {
-      "bytes": 191086,
-      "sha256": "8686808ed492a024b6fa943c491488582559ad5af4e56a4949b6b80ae19a9973"
+      "bytes": 1785512,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "ada2bcef7c14517c54cc03edaf2f14b33fe088c17787188bd89bff7fe022f096"
     },
     "look/full/linen-white-normal.webp": {
-      "bytes": 12174,
-      "sha256": "2b1133d6ee223a659703b0416b7d6a95f400086a0bac6d87b26fc84a48191bfa"
+      "bytes": 617128,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "601d01708f4f644716dde6fba874edaeb8565c57552ccf4b0146ac6ca03c53d3"
+    },
+    "look/full/linen-white-rough.webp": {
+      "bytes": 81162,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "fed2a1264b0ea39d9876778515785b501e6001cc4108982c0bba23a168b27e7a"
     },
     "look/full/marble-color.webp": {
       "bytes": 7574,
@@ -108,10 +191,6 @@
     },
     "look/full/paint-ceiling-normal.webp": {
       "bytes": 103748,
-      "dimensions": [
-        1024,
-        1024
-      ],
       "sha256": "89e3f920ba22ae9ed05d89f630f466ea9cd1e306cfa8dfd69d24466dd9978328"
     },
     "look/full/paint-wall-normal.webp": {
@@ -119,12 +198,28 @@
       "sha256": "bb2449d73c27b77b5364ed5f8240100797f36f2e5ad387fde030c737b35cceed"
     },
     "look/full/rug-blue-color.webp": {
-      "bytes": 253600,
-      "sha256": "fd3a61d43b590b0e7e52b0cfd6a964f79e6caacacd25cae69738111f820cf5ac"
+      "bytes": 240570,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "5afe6dc1eaf753b503178f2f06f05fddd26936f3af00730745cfab9d8a510f3d"
     },
     "look/full/rug-blue-normal.webp": {
-      "bytes": 93204,
-      "sha256": "5c4bf62786f5fc4e03d2bf150571cdd1e30810de3ee4ee37c0b85a1bd8575ee9"
+      "bytes": 376650,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "a3138989beed480ecce6775206b438093cbfa0b55971c982cd61abe39f723536"
+    },
+    "look/full/rug-blue-rough.webp": {
+      "bytes": 101352,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "ae0c8128b5b82df55d35e22438f82dbba4b54a622942ae64ee380bf7f96fbe34"
     },
     "look/full/terry-white-color.webp": {
       "bytes": 92132,
@@ -135,12 +230,28 @@
       "sha256": "3b27f8b0730c76420f0f9ac268a48569d60728830385d636a0f776d726ff6073"
     },
     "look/full/throw-blue-color.webp": {
-      "bytes": 1593018,
-      "sha256": "665af97904a0d479f6a35a539b701da874284129f204d6da3ca977dbb637bec3"
+      "bytes": 327836,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "04629aa1f46ade21dae7e9a8685ae5527a0a1597bad27dbc8464d5ea7c68915f"
     },
     "look/full/throw-blue-normal.webp": {
-      "bytes": 538460,
-      "sha256": "6f245adb17dc44aa0fb8d69709285771ae367ba243ba63a20869c81237f84744"
+      "bytes": 554798,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "2c73ff6094eaf477b02f59ccf5fdd6df51699a07a2d7f33a0725f98274a380fa"
+    },
+    "look/full/throw-blue-rough.webp": {
+      "bytes": 84998,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "2d600f06a3bdb34b65dccbac8aef36afac5325317c3941e1c5a47dda45925ff0"
     },
     "look/full/tile-floor-color.webp": {
       "bytes": 7120,
@@ -188,19 +299,55 @@
     },
     "look/light/curtain-blue-color.webp": {
       "bytes": 141040,
-      "dimensions": [
-        1024,
-        1024
-      ],
       "sha256": "64dc561d1f1759512a6098c97879ad0d542e86024e207cb88376251cc9857580"
     },
     "look/light/fabric-blue-color.webp": {
-      "bytes": 7616,
-      "sha256": "14d37a541dfa5827a7777ab4d3140c8900c1d70b3fa401cae15626c79c86609f"
+      "bytes": 352714,
+      "dimensions": [
+        768,
+        768
+      ],
+      "sha256": "182f5638d624ccd94657f6f21aab2f2915f5dc2c3a3b1b7a28dc6e59e8f19237"
+    },
+    "look/light/fabric-blue-normal.webp": {
+      "bytes": 149892,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "a358eb140a82d6c7d48c298e67c233c525fdcd18fc2ea67035fa22af00ae54ad"
+    },
+    "look/light/fabric-blue-rough.webp": {
+      "bytes": 11602,
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "0c54ea7bb33f355a7661ea4d69b97c4f5104fd7498b447cc0ee5fbb07616410d"
     },
     "look/light/fabric-sand-color.webp": {
-      "bytes": 59650,
-      "sha256": "74bbc972f84df19ccf87301f06a382251b91c92c8ad26f53d68bab50ea0fff18"
+      "bytes": 281908,
+      "dimensions": [
+        768,
+        768
+      ],
+      "sha256": "966214e92436650c6378f96e30c0b89e4caa3ad028a5a0b140aa7cdf38830850"
+    },
+    "look/light/fabric-sand-normal.webp": {
+      "bytes": 116300,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "68cf0815b6ee5622208255a95b59e2c54a9104fe949dbed8694a64c494c5bf9c"
+    },
+    "look/light/fabric-sand-rough.webp": {
+      "bytes": 15442,
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "b81a4ee8fb101fc7ed66bd6311c05f00ca5e501d6acd133bdcb1cbfc31675bba"
     },
     "look/light/floor-oak-color.webp": {
       "bytes": 86974,
@@ -215,28 +362,92 @@
       "sha256": "e0084c455ebc129becea543c026f47d8bfe8f6de9fc90731968f164722fdbd9d"
     },
     "look/light/light-things.webp": {
-      "bytes": 43536,
-      "sha256": "b46d75800451ee38110012e41f75e753bbdeb3745c8b1ab0ab3ab25ef5ed8cb1"
+      "bytes": 586694,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "9283078560b2dd32077da850207bf8d17c84446856065df3e998999953cf3a23"
     },
     "look/light/linen-white-color.webp": {
-      "bytes": 1080,
-      "sha256": "8008d70f42a6602ebb8b27577d42bcf3b3532801877a24ca0edfa3a7d91dba3f"
+      "bytes": 224292,
+      "dimensions": [
+        768,
+        768
+      ],
+      "sha256": "ee570983c9881420914e88006102a4dd007231985da2abefc36ada01056d7ab4"
+    },
+    "look/light/linen-white-normal.webp": {
+      "bytes": 103996,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "17dc16c291c0bf18c93228ecf846ee2ba5f89ddb2a6fc49a504dd2b76104f72e"
+    },
+    "look/light/linen-white-rough.webp": {
+      "bytes": 12240,
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "89e61b3297fc9b8177a2c1fb45e0bb0019eea943abdc72f8f38773101dc58bae"
     },
     "look/light/marble-color.webp": {
       "bytes": 864,
       "sha256": "980cfa9bd65cf25c9d9cc2bfcbb7285a0b4f605bf24241dbf333e5b553e678fb"
     },
     "look/light/rug-blue-color.webp": {
-      "bytes": 73754,
-      "sha256": "9450226f02e5d9b32c33fcc25ddd30d26c2cdf6854942d61d4dab83376543168"
+      "bytes": 161648,
+      "dimensions": [
+        768,
+        768
+      ],
+      "sha256": "9a43d355ffc4c641c325123c58121fed001b37f4ac6a95a9d08785c66fef4934"
+    },
+    "look/light/rug-blue-normal.webp": {
+      "bytes": 125578,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "1a1dc09ea8bb160270171b50eaa522056f6fd3a7dc38a6e56390d06f5d1eca3b"
+    },
+    "look/light/rug-blue-rough.webp": {
+      "bytes": 29936,
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "1127cd2540d5a4bc5748b07828114399024e82f39d972c08967b651f13f2c815"
     },
     "look/light/terry-white-color.webp": {
       "bytes": 18308,
       "sha256": "84b16ab9d425be7331551eacba1894f446808576a1546fae9a59d2e2677e754a"
     },
     "look/light/throw-blue-color.webp": {
-      "bytes": 401454,
-      "sha256": "0e972c76c88c9579cd6ac313e55fb583dfab8ff47bbf0d0ac320d97d7675c190"
+      "bytes": 151580,
+      "dimensions": [
+        768,
+        768
+      ],
+      "sha256": "0ddc59feeb23b93bf99562623f46ad4bc167ff53264a174d46b668e34c8df5b5"
+    },
+    "look/light/throw-blue-normal.webp": {
+      "bytes": 158866,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "55486723eed4d2afd0bf9c2aaec82b028880ce67ed961e7e1376920a678dd0f9"
+    },
+    "look/light/throw-blue-rough.webp": {
+      "bytes": 20088,
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "b8e344210bbb43f7f2331b03830fb300753234ce9097ebc6613488e643e39aa4"
     },
     "look/light/tile-floor-color.webp": {
       "bytes": 2642,
@@ -255,8 +466,8 @@
       "sha256": "9e474ec9777a2091df757993ba2e47a636cd538686c9095db7fe6ddf002f7ce7"
     },
     "look/look.json": {
-      "bytes": 10641,
-      "sha256": "30eb0e397d866b5d97ffcb5290f6cb5df735bf3ba3111533d989644bf41915b3"
+      "bytes": 11219,
+      "sha256": "37616006c1d155811bdd4b686f8b3d9ed17f59bcf55e1812ede2d37770dc448d"
     },
     "look/model.bin": {
       "bytes": 541947,
@@ -267,15 +478,231 @@
       "sha256": "5f77c9e5c966b492ecd9ae1be0f8e2514f2245049f63a5eaf7645ba836809916"
     }
   },
-  "geometryVerification": {
-    "0": "e9416aa68163dd9d34f929f33ba7c871128143a385b895068c5cccabe39d0c72",
-    "1": "fb1d76fb2c16e06ba844440440fbd819ea376fc4c15e9750d7bf918a398b5ce9",
-    "3": "f364458ca927159cffb1a2f792246a8901883b114f88c62215bb28d9c9555bd1",
-    "4": "2b905d0bfd3564fd98f5cf8c947954631a321fb61253eb5dc64ab177e042f901"
+  "geometrySHA256": "6ad3e50c54b1b006c3b9abf4a196703109390571e6e4b9193bf9e8b163b353ed",
+  "geometryVerification": "All original packed model bytes unchanged. No model or geometry copied from private T01.",
+  "lighting": {
+    "coveredPixels": 781115,
+    "edgePadPixels": 86529,
+    "fullContinuous": [
+      2048,
+      2048
+    ],
+    "mobileContinuous": [
+      1024,
+      1024
+    ],
+    "noNewRaytrace": true,
+    "oldNativeLightmap": [
+      1024,
+      1024
+    ],
+    "protectedPixels": 1750626,
+    "seconds": 6.673583999974653
   },
-  "materialsSource": "https://polyhaven.com/a/rough_linen (CC0); original procedural ceiling paint texture.",
+  "materialProvenance": {
+    "fabric-blue": {
+      "license": "CC0",
+      "nativeScan": [
+        1024,
+        1045
+      ],
+      "physicalUVTileMetres": 0.271,
+      "runtime": {
+        "full": {
+          "color": [
+            1024,
+            1024
+          ],
+          "normal": [
+            1024,
+            1024
+          ],
+          "rough": [
+            512,
+            512
+          ]
+        },
+        "light": {
+          "color": [
+            768,
+            768
+          ],
+          "normal": [
+            512,
+            512
+          ],
+          "rough": [
+            256,
+            256
+          ]
+        }
+      },
+      "source": "poly_wool_herringbone",
+      "url": "https://polyhaven.com/a/poly_wool_herringbone"
+    },
+    "fabric-sand": {
+      "license": "CC0",
+      "nativeScan": [
+        4096,
+        4105
+      ],
+      "physicalUVTileMetres": 0.271,
+      "runtime": {
+        "full": {
+          "color": [
+            2048,
+            2048
+          ],
+          "normal": [
+            1024,
+            1024
+          ],
+          "rough": [
+            512,
+            512
+          ]
+        },
+        "light": {
+          "color": [
+            768,
+            768
+          ],
+          "normal": [
+            512,
+            512
+          ],
+          "rough": [
+            256,
+            256
+          ]
+        }
+      },
+      "source": "rough_linen",
+      "url": "https://polyhaven.com/a/rough_linen"
+    },
+    "linen-white": {
+      "license": "CC0",
+      "nativeScan": [
+        4096,
+        4105
+      ],
+      "physicalUVTileMetres": 0.271,
+      "runtime": {
+        "full": {
+          "color": [
+            2048,
+            2048
+          ],
+          "normal": [
+            1024,
+            1024
+          ],
+          "rough": [
+            512,
+            512
+          ]
+        },
+        "light": {
+          "color": [
+            768,
+            768
+          ],
+          "normal": [
+            512,
+            512
+          ],
+          "rough": [
+            256,
+            256
+          ]
+        }
+      },
+      "source": "rough_linen",
+      "url": "https://polyhaven.com/a/rough_linen"
+    },
+    "rug-blue": {
+      "license": "CC0",
+      "nativeScan": [
+        1024,
+        1009
+      ],
+      "physicalUVTileMetres": 1.007,
+      "runtime": {
+        "full": {
+          "color": [
+            1024,
+            1024
+          ],
+          "normal": [
+            1024,
+            1024
+          ],
+          "rough": [
+            512,
+            512
+          ]
+        },
+        "light": {
+          "color": [
+            768,
+            768
+          ],
+          "normal": [
+            512,
+            512
+          ],
+          "rough": [
+            256,
+            256
+          ]
+        }
+      },
+      "source": "curly_teddy_natural",
+      "url": "https://polyhaven.com/a/curly_teddy_natural"
+    },
+    "throw-blue": {
+      "license": "CC0",
+      "nativeScan": [
+        1024,
+        1010
+      ],
+      "physicalUVTileMetres": 0.271,
+      "runtime": {
+        "full": {
+          "color": [
+            1024,
+            1024
+          ],
+          "normal": [
+            1024,
+            1024
+          ],
+          "rough": [
+            512,
+            512
+          ]
+        },
+        "light": {
+          "color": [
+            768,
+            768
+          ],
+          "normal": [
+            512,
+            512
+          ],
+          "rough": [
+            256,
+            256
+          ]
+        }
+      },
+      "source": "waffle_pique_cotton",
+      "url": "https://polyhaven.com/a/waffle_pique_cotton"
+    }
+  },
   "privacy": "No private apartment model, source photography, unit numbers, pricing, credentials or listings copied.",
-  "release": "2026-12-28-orbi-studio-materials-v2",
+  "release": "2026-12-28-orbi-studio-textile-quality-v3",
   "scene": "Independent illustrative sample B; no real apartment or developer drawing.",
-  "updates": "New dark navy CC0 rough-linen fabric: color, normal, roughness; own ceiling paint normal and corresponding UV coordinates. Public geometry, furniture, positions, lighting UVs, baked lighting and street view unchanged."
+  "updates": "Navy upholstery, white and sand linen, blue runner and pile carpet PBR. Five materials have colour/normal/roughness on full and light. Continuous interpolation of existing B light rays removes stair-stepped shading on upholstery and pillows; full 2048 / mobile 1024 atlas. No new ray tracing or geometry changes."
 }
