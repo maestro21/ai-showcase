@@ -8,7 +8,7 @@ const query=new URLSearchParams(location.search);
 let objects,chosen=null,year=Math.max(1700,Math.min(2030,Number(query.get("year"))||2022)),viewMode=query.get("view")==="map"?"map":"3d",paper=null,paperTexture=null;
 const text={ru:await (await fetch(moduleUrl("i18n/ru.json"))).json(),en:await (await fetch(moduleUrl("i18n/en.json"))).json()};
 let lang=new URLSearchParams(location.search).get("lang")??localStorage.getItem("citytime.lang")??(navigator.language?.toLowerCase().startsWith("ru")?"ru":"en");if(!["ru","en"].includes(lang))lang="en";
-let manifest,active,nonce=0,pending=false,readyTiles=0,boundaries,mapIndex,mapPlane=null,mapTexture=null,mapLoadVersion=0,baseEnabled=query.get("base")!=="off",overviewBox=null,overviewOriginal=null;
+let manifest,active,nonce=0,pending=false,readyTiles=0,boundaries,mapIndex,mapPlane=null,mapTexture=null,mapLoadVersion=0,baseEnabled=query.get("base")!=="off",overviewBox=null,overviewOriginal=null,schoolCfg=null,schoolNode=null,schoolOverlay=null,schoolTexture=null,facadeEnabled=query.get("facade")!=="off";
 const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:"low-power"});
 renderer.setClearColor(0xe4ebed);
 renderer.setPixelRatio(Math.min(window.devicePixelRatio,1.5));
@@ -55,27 +55,49 @@ function ui(){
 }
 async function load(id){
   const next=manifest.districts.find(d=>d.id===id&&d.available);if(!next)return;
-  const my=++nonce;active=next;readyTiles=0;if(chosen&&chosen.district!==id)chosen=null;document.body.dataset.ready="false";document.body.dataset.baseReady="false";clear(group);ground(next.bounds);refreshMarkers();applyTime();ui();fit();syncUrl();q("#quarter").disabled=id!=="vecpilseta";q("#bar").style.width="0%";
+  const my=++nonce;active=next;readyTiles=0;if(chosen&&chosen.district!==id)chosen=null;document.body.dataset.ready="false";document.body.dataset.baseReady="false";document.body.dataset.schoolVisible="false";document.body.dataset.facadeReady="false";schoolNode=null;schoolOverlay=null;if(schoolTexture){schoolTexture.dispose();schoolTexture=null;}clear(group);ground(next.bounds);refreshMarkers();applyTime();ui();fit();syncUrl();q("#quarter").disabled=id!=="vecpilseta";q("#bar").style.width="0%";
   const [e,n]=[(next.bounds[0]+next.bounds[3])/2,(next.bounds[1]+next.bounds[4])/2];
   const tiles=[...next.tiles].sort((a,b)=>Math.hypot((a.bounds[0]+a.bounds[3])/2-e,(a.bounds[1]+a.bounds[4])/2-n)-Math.hypot((b.bounds[0]+b.bounds[3])/2-e,(b.bounds[1]+b.bounds[4])/2-n));
   status(text[lang].loading+" 0 / "+tiles.length);
   try{
+    if(id==="centrs"&&!schoolCfg){schoolCfg=await (await fetch(moduleUrl("../data/facades/school.json"))).json();if(my!==nonce)return;}
     // Bounded parallelism: at most two local GLB requests; other districts not loaded.
     for(let i=0;i<tiles.length;i+=2){
       if(my!==nonce)return;
-      const models=await Promise.all(tiles.slice(i,i+2).map(t=>loader.loadAsync(moduleUrl("../data/georiga/"+t.file))));
+      const models=await Promise.all(tiles.slice(i,i+2).map(t=>loader.loadAsync(moduleUrl(id==="centrs"&&schoolCfg?.replaceTile===t.file?"../"+schoolCfg.context.file:"../data/georiga/"+t.file))));
       if(my!==nonce){for(const model of models)clear(model.scene);return;}
       for(const model of models){model.scene.traverse(o=>{if(o.isMesh){const m=o.material;o.material=paint[m.name]??paint.wall;m.dispose();}});group.add(model.scene);readyTiles++;}
       status(text[lang].loading+" "+readyTiles+" / "+tiles.length);
       q("#bar").style.width=(100*readyTiles/tiles.length)+"%";ask();await new Promise(r=>setTimeout(r,0));
     }
+    if(id==="centrs"&&schoolCfg){await addSchool(my);if(my!==nonce)return;}
     status(text[lang].ready+" · "+readyTiles+" / "+tiles.length);document.body.dataset.ready="true";document.body.dataset.district=id;document.body.dataset.tiles=String(readyTiles);if(chosen&&query.has("site")&&!document.body.dataset.initialSite){document.body.dataset.initialSite="true";focusSite(chosen);}applyTime();ask();
   }catch(error){if(my===nonce){status(text[lang].error+": "+error.message);document.body.dataset.error=error.message;}console.error(error);}
 }
 
+async function addSchool(my){
+ const model=await loader.loadAsync(moduleUrl("../"+schoolCfg.measured.file));if(my!==nonce){clear(model.scene);return;}
+ schoolNode=model.scene;schoolNode.traverse(o=>{if(o.isMesh){const m=o.material;o.material=paint[m.name]??paint.wall;m.dispose();}});group.add(schoolNode);
+ const g=new THREE.BufferGeometry(),o=schoolCfg.overlay;g.setAttribute("position",new THREE.Float32BufferAttribute(o.positions,3));g.setAttribute("uv",new THREE.Float32BufferAttribute(o.uv,2));g.setIndex(o.indices);g.computeVertexNormals();
+ const tex=await new THREE.TextureLoader().loadAsync(moduleUrl("../"+schoolCfg.texture.file));if(my!==nonce){tex.dispose();g.dispose();return;}
+ schoolTexture=tex;tex.colorSpace=THREE.SRGBColorSpace;schoolOverlay=new THREE.Mesh(g,new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1}));schoolOverlay.name="Measured facade projection";group.add(schoolOverlay);document.body.dataset.facadeReady="true";updateSchool();ask();
+}
+function updateSchool(){
+ const visible=!!schoolNode&&year>=schoolCfg.temporal.standingFrom;
+ if(schoolNode)schoolNode.visible=visible;
+ if(schoolOverlay)schoolOverlay.visible=visible&&facadeEnabled&&year>=2021&&year<=2026;
+ document.body.dataset.schoolVisible=String(visible);document.body.dataset.facadeVisible=String(!!schoolOverlay?.visible);
+}
+function focusFacade(){
+ if(!schoolCfg||active?.id!=="centrs")return;
+ const [w,s,lo,e,n,hi]=schoolCfg.bounds,target=point((w+e)/2,(s+n)/2,(lo+hi)/2);
+ // Aim from the actual road-side camera direction toward the geometric frontage.
+ const dir=new THREE.Vector3(.64,.19,.77).normalize();camera.position.copy(target).addScaledVector(dir,102);
+ controls.target.copy(target);controls.enableRotate=true;viewMode="3d";controls.update();ask();syncUrl();
+}
 function syncUrl(){
  if(!active)return;
- const url=new URL(location.href);url.searchParams.set("view",q("#overview-pane").hidden?viewMode:"overview");url.searchParams.set("base",baseEnabled?"on":"off");url.searchParams.set("district",active.id);url.searchParams.set("year",String(year));if(chosen)url.searchParams.set("site",chosen.id);else url.searchParams.delete("site");history.replaceState(null,"",url);q("#modehistory").href=makeUrl("history",chosen,year,active.id);document.body.dataset.year=String(year);document.body.dataset.view=q("#overview-pane").hidden?viewMode:"overview";document.body.dataset.site=chosen?.id??"";
+ const url=new URL(location.href);url.searchParams.set("view",q("#overview-pane").hidden?viewMode:"overview");url.searchParams.set("base",baseEnabled?"on":"off");url.searchParams.set("facade",facadeEnabled?"on":"off");url.searchParams.set("district",active.id);url.searchParams.set("year",String(year));if(chosen)url.searchParams.set("site",chosen.id);else url.searchParams.delete("site");history.replaceState(null,"",url);q("#modehistory").href=makeUrl("history",chosen,year,active.id);document.body.dataset.year=String(year);document.body.dataset.view=q("#overview-pane").hidden?viewMode:"overview";document.body.dataset.site=chosen?.id??"";
 }
 function focusSite(site){
  const e=manifest.origin[0]+site.point[0],n=manifest.origin[1]+site.point[1],reach=115;fit([e-reach,n-reach,0,e+reach,n+reach,80]);
@@ -94,7 +116,7 @@ function updateObjectUI(){
  const sel=q("#site-select"),opts=[new Option(objectText("allSites",lang),"")];
  for(const item of objects.sites)opts.push(new Option(objectName(item,lang),item.id));
  sel.replaceChildren(...opts);sel.value=chosen?.id??"";
- q("#object-panel").replaceChildren(objectCard(chosen,year,lang));q("#temporal-note").textContent=objectText("yearFilter",lang);
+ q("#object-panel").replaceChildren(objectCard(chosen,year,lang));q("#facade-controls").hidden=chosen?.id!=="riga-site-realschule";q("#facade-toggle").checked=facadeEnabled;q("#facade-label").textContent=objectText("facadeLabel",lang);q("#facade-focus").textContent=objectText("facadeFocus",lang);q("#facade-note").textContent=objectText(year<1880?"schoolAbsent":year>=2021&&year<=2026?"facadeNote":"facadeHistorical",lang);q("#temporal-note").textContent=objectText("yearFilter",lang);
  const mode=year>2026?"futureMode":year<2021?"referenceMode":"modernMode";
  q("#temporal-banner").textContent=objectText(mode,lang)+(baseEnabled?" "+objectText("baseNote",lang):"")+(year===1864&&active?.id==="vecpilseta"?" "+objectText("historicMap",lang):"");
  q("#temporal-banner").classList.toggle("dim",year<2021||year>2026);
@@ -126,14 +148,14 @@ function applyTime(){
   paper=new THREE.Mesh(new THREE.PlaneGeometry(250,250),new THREE.MeshBasicMaterial({map:paperTexture,transparent:true,opacity:.93,depthWrite:false,side:THREE.DoubleSide}));
   paper.rotation.x=-Math.PI/2;paper.position.set(0,0.2,0);base.add(paper);
  }
- if(mapPlane&&mapTexture)mapPlane.visible=baseEnabled;document.body.dataset.historicalReference=String(ghost);refreshMarkers();updateObjectUI();renderOverviewClusters();ask();
+ if(mapPlane&&mapTexture)mapPlane.visible=baseEnabled;updateSchool();document.body.dataset.historicalReference=String(ghost);refreshMarkers();updateObjectUI();renderOverviewClusters();ask();
 }
 function changeYear(value){year=Math.max(1700,Math.min(2030,Number(value)||2022));applyTime();syncUrl();}
 function changeView(mode){viewMode=mode;q("#overview-pane").hidden=true;if(active){if(readyTiles===0)load(active.id);else{fit();applyTime();syncUrl();}} }
 q("#city-year").oninput=()=>changeYear(q("#city-year").value);
 for(const btn of document.querySelectorAll("[data-year]"))btn.onclick=()=>changeYear(btn.dataset.year);
 q("#mode3d").onclick=()=>changeView("3d");q("#modemap").onclick=()=>changeView("map");
-q("#site-select").onchange=()=>{q("#overview-pane").hidden=true;selectSite(q("#site-select").value,true);};q("#base-toggle").onchange=()=>{baseEnabled=q("#base-toggle").checked;applyTime();syncUrl();};
+q("#site-select").onchange=()=>{q("#overview-pane").hidden=true;selectSite(q("#site-select").value,true);};q("#base-toggle").onchange=()=>{baseEnabled=q("#base-toggle").checked;applyTime();syncUrl();};q("#facade-toggle").onchange=()=>{facadeEnabled=q("#facade-toggle").checked;updateSchool();syncUrl();ask();};q("#facade-focus").onclick=()=>focusFacade();
 
 const svgNS="http://www.w3.org/2000/svg";
 async function mapOverview(){

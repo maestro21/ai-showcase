@@ -18320,19 +18320,9 @@
       "sha256": "ca088f98079bed13cc13237ff9c5b32dfe3e24578d6521b89455bea3cd8b6e35"
     },
     {
-      "file": "data/object-ui.json",
-      "bytes": 6231,
-      "sha256": "5c356588c3e3476465c789b9f2b17a60d2527b64163ad9573afc1c855cbfe1a3"
-    },
-    {
       "file": "data/objects.json",
       "bytes": 47059,
       "sha256": "a2c87a5ded6a35ef273499a3b59d6d86da55784388de6779f2980e11bf482995"
-    },
-    {
-      "file": "data/basemap/city.jpg",
-      "bytes": 470451,
-      "sha256": "22e3c6f9a17cb78925f213fd9598ba8da43ee753c9d60be585e22fbe476cd53c"
     },
     {
       "file": "data/basemap/agenskalns.jpg",
@@ -18403,6 +18393,11 @@
       "file": "data/basemap/ciekurkalns.jpg",
       "bytes": 244976,
       "sha256": "e39f2e7f4f644bb91f6b5539c43f4f7565164499a25410115d7e58f3ab7a454f"
+    },
+    {
+      "file": "data/basemap/city.jpg",
+      "bytes": 470451,
+      "sha256": "22e3c6f9a17cb78925f213fd9598ba8da43ee753c9d60be585e22fbe476cd53c"
     },
     {
       "file": "data/basemap/darzciems.jpg",
@@ -18490,6 +18485,11 @@
       "sha256": "a8e4b6ece77a8ee161e6b8680a2324019ad7518f4396329a80ad2f79ff5f8ff5"
     },
     {
+      "file": "data/basemap/manifest.json",
+      "bytes": 25497,
+      "sha256": "a047b2f943cb2b8a3f32ff8ee4f469e5ce9b902cb5ee4286833af6e74a7bb317"
+    },
+    {
       "file": "data/basemap/mezaparks.jpg",
       "bytes": 197238,
       "sha256": "09501af28da5c215662d41892440ec26e7edda0686f675d05bcfde11e3cc9876"
@@ -18508,6 +18508,26 @@
       "file": "data/basemap/mukupurvs.jpg",
       "bytes": 318042,
       "sha256": "963779f3fa36008106cfcaaf834ad749414268d44b3e6177e5267672c208a3d3"
+    },
+    {
+      "file": "data/basemap/municipal-streets.kml.gz",
+      "bytes": 1024588,
+      "sha256": "3dcdfbb15645c5ea2ca459bb8f69f57eccd57877055c5292847d046d41ded80c"
+    },
+    {
+      "file": "data/basemap/osm-city.json.gz",
+      "bytes": 3923317,
+      "sha256": "b4543bf368c2bc0a0de0eb5eb1012422a74db6834686d48a94365885727a594d"
+    },
+    {
+      "file": "data/basemap/osm-oldtown.json.gz",
+      "bytes": 272931,
+      "sha256": "0f7811420a7fa6872da343fbd23d5acf95a3ab923adb6641aafb40d3e52b19ea"
+    },
+    {
+      "file": "data/basemap/osm-water-relations.json.gz",
+      "bytes": 371657,
+      "sha256": "033c1a3605deb65e997d1e9b84c88a0b63f5e2da71b6d94850dcffc38b4d15cb"
     },
     {
       "file": "data/basemap/petersala-andrejsala.jpg",
@@ -18625,29 +18645,29 @@
       "sha256": "e49dfdd597d107908e350ec3a852f6b9efa81a07b9808c83eff436d5d3343364"
     },
     {
-      "file": "data/basemap/osm-oldtown.json.gz",
-      "bytes": 272931,
-      "sha256": "0f7811420a7fa6872da343fbd23d5acf95a3ab923adb6641aafb40d3e52b19ea"
+      "file": "data/object-ui.json",
+      "bytes": 7430,
+      "sha256": "b867c5b35a879570694c296ecd458c5cb4a5370c03ce1c9bacd9c93325ef50bd"
     },
     {
-      "file": "data/basemap/osm-city.json.gz",
-      "bytes": 3923317,
-      "sha256": "b4543bf368c2bc0a0de0eb5eb1012422a74db6834686d48a94365885727a594d"
+      "file": "data/facades/centrs-context--1_1.glb",
+      "bytes": 297848,
+      "sha256": "754b4a7740b6797e7bb05c49b2c10d3124d8ca090ff28d78103a140b31334de7"
     },
     {
-      "file": "data/basemap/municipal-streets.kml.gz",
-      "bytes": 1024588,
-      "sha256": "3dcdfbb15645c5ea2ca459bb8f69f57eccd57877055c5292847d046d41ded80c"
+      "file": "data/facades/realschule-measured.glb",
+      "bytes": 24496,
+      "sha256": "5c3c5392a07176d5ae57179971f3a8fdfa443ce34aff4dd13405b2e923cbab10"
     },
     {
-      "file": "data/basemap/manifest.json",
-      "bytes": 25497,
-      "sha256": "a047b2f943cb2b8a3f32ff8ee4f469e5ce9b902cb5ee4286833af6e74a7bb317"
+      "file": "data/facades/school.json",
+      "bytes": 15237,
+      "sha256": "8c6706edaa7915e466fa59af7cc9fea1333541f8495604f817cac16a0ea8a22a"
     },
     {
-      "file": "data/basemap/osm-water-relations.json.gz",
-      "bytes": 371657,
-      "sha256": "033c1a3605deb65e997d1e9b84c88a0b63f5e2da71b6d94850dcffc38b4d15cb"
+      "file": "data/facades/realschule-facade-2023.jpg",
+      "bytes": 733329,
+      "sha256": "4c659bad88fe488f50fe6c964886954cb1b5e8d3181722165e050d5bbdf2138e"
     },
     {
       "file": "georiga/i18n/en.json",
@@ -18661,18 +18681,18 @@
     },
     {
       "file": "georiga/index.html",
-      "bytes": 5115,
-      "sha256": "f1bd3c56ca9f4ece28ccc5e8e3424c00f11ff6cb5398b4039417891880f913f0"
+      "bytes": 5525,
+      "sha256": "1e6ba3874b8419faedc5734fcb340344089a8ead998ef3c164cbf7b51fc9e44e"
     },
     {
       "file": "georiga/style.css",
-      "bytes": 7880,
-      "sha256": "d1d8578704dcdd8e3b1a5783502b89d96969ff84b1a3713456c3329fd6c3d69a"
+      "bytes": 8233,
+      "sha256": "ae29f0afd4d59184f303cf5789e58245439a011401ce9ea2a6e6e764653cec0a"
     },
     {
       "file": "georiga/viewer.js",
-      "bytes": 21647,
-      "sha256": "d4e4c74bfa016f87557537c47185ad3fdd1dda9d7b1a568535b6828b2a461e22"
+      "bytes": 24653,
+      "sha256": "26e208cdb8db772de71a20c7c09d281aa36ded8585ece3cb33d877f398b444b6"
     },
     {
       "file": "i18n.js",
@@ -18760,11 +18780,6 @@
       "sha256": "682c972b9971515c0d4b7ff3b48f7e5359106ff2ef387993a5fe56b31c24b648"
     },
     {
-      "file": "LICENSES.txt",
-      "bytes": 2962,
-      "sha256": "349c692b0e9bedfbec0cb10f03f7c7fa698a6090e2ea56744cdd414b64771972"
-    },
-    {
       "file": "app.js",
       "bytes": 16235,
       "sha256": "9a20416095de673719a0f789b40bd2cd0371a8660ff3bd027175ff6ec63a347a"
@@ -18788,6 +18803,11 @@
       "file": "object-photos.js",
       "bytes": 4458,
       "sha256": "1e7e3a23185d911b30f99fa812bc96eb5d9228d1591330d58ddeec438ac662be"
+    },
+    {
+      "file": "LICENSES.txt",
+      "bytes": 3541,
+      "sha256": "9b6e8b3c5304cc95bc1bd7afa1d8468e63a83244a7e6b27e8401baeaaa06f61d"
     }
   ],
   "bytes": 192955428,

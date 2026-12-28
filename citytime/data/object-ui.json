@@ -44,7 +44,12 @@
     "locationBasis": "District marker, not a project footprint.",
     "baseMap": "Street, park and water map",
     "baseNote": "Modern 2026 cartographic context (not a historical survey).",
-    "baseSources": "Open map data & attribution"
+    "baseSources": "Open map data & attribution",
+    "facadeLabel": "Projected front facade photograph",
+    "facadeFocus": "Focus facade",
+    "facadeNote": "Actual 8 Apr 2023 photo, survey geometry 2021–22. Visible front wall only; tree occlusions remain. Other façades not textured.",
+    "facadeHistorical": "Modern photo hidden: appearance in this era is not established.",
+    "schoolAbsent": "Modern school geometry hidden before opening. Earlier site appearance not reconstructed."
   },
   "ru": {
     "selectObject": "Выберите подписанный объект на карте или в списке.",
@@ -91,6 +96,11 @@
     "locationBasis": "Маркер района, не контур проекта.",
     "baseMap": "Карта улиц, парков и воды",
     "baseNote": "Современная картографическая подложка 2026 (не историческая съёмка).",
-    "baseSources": "Исходные данные карты и атрибуция"
+    "baseSources": "Исходные данные карты и атрибуция",
+    "facadeLabel": "Фототекстура переднего фасада",
+    "facadeFocus": "Приблизить фасад",
+    "facadeNote": "Реальная съёмка 08.04.2023, геометрия 2021–2022. Только видимая передняя стена; деревья и тени остались. Прочие фасады не текстурированы.",
+    "facadeHistorical": "Современная фототекстура скрыта: облик этой эпохи не подтверждён.",
+    "schoolAbsent": "До открытия здания геометрия современной школы скрыта. Вид более ранней территории не реконструирован."
   }
 }
