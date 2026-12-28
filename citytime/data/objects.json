@@ -5,7 +5,7 @@
     506611,
     311961
   ],
-  "coverage": "9 photo sites plus 2 temporal landmarks and 2 future district-level scenario entries; 2030 is a scenario, not as-built geometry.",
+  "coverage": "15 named photo sites, 2 additional temporal landmarks and 3 future district-level scenarios; source links only for uncertain rights.",
   "sites": [
     {
       "id": "riga-site-powder-tower",
@@ -1240,6 +1240,599 @@
             "en": "Long-term neighbourhood development strategy. District marker, not individual buildings. Timing and scope not guaranteed."
           },
           "source": "https://www.skanste.lv/en/skanste-neighborhood/skanste-2030/",
+          "incarnation": null
+        }
+      ]
+    },
+    {
+      "id": "riga-site-art-museum",
+      "name": {
+        "ru": "Национальный художественный музей",
+        "en": "National Museum of Art"
+      },
+      "point": [
+        265.91,
+        508.26
+      ],
+      "lonlat": [
+        24.11307,
+        56.95578
+      ],
+      "district": "centrs",
+      "address": "Jaņa Rozentāla laukums 1",
+      "source": "https://lnmm.gov.lv/en/latvian-national-museum-of-art/about-us/museum-history",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 1902,
+          "state": "absent",
+          "note": {
+            "ru": "Здание музея ещё не построено: измеренная модель отключена. Предшествующая застройка неизвестна.",
+            "en": "Museum not yet built: measured mesh hidden. Earlier site unknown."
+          },
+          "source": "https://lnmm.gov.lv/en/latvian-national-museum-of-art/about-us/museum-history",
+          "incarnation": null
+        },
+        {
+          "from": 1903,
+          "to": 1904,
+          "state": "construction",
+          "note": {
+            "ru": "Строительство 1903–1905: современная модель отключена, ход строительства неизвестен.",
+            "en": "Construction 1903–1905: modern mesh hidden, exact progress unknown."
+          },
+          "source": "https://lnmm.gov.lv/en/latvian-national-museum-of-art/about-us/museum-history",
+          "incarnation": null
+        },
+        {
+          "from": 1905,
+          "to": 2026,
+          "state": "standing",
+          "note": {
+            "ru": "Музей открыт в 1905 году, современная измеренная форма показана как справочная до 2021 года: не копия исторического облика.",
+            "en": "Opened 1905. The modern surveyed mesh is only a faded reference before 2021, not the historical appearance."
+          },
+          "source": "https://lnmm.gov.lv/en/latvian-national-museum-of-art/about-us/museum-history",
+          "incarnation": null
+        }
+      ],
+      "photos": [
+        {
+          "title": {
+            "en": "Nicholas Boulevard and the Museum of Art",
+            "ru": "Николаевский бульвар и Художественный музей"
+          },
+          "from": 1917,
+          "to": 1917,
+          "kind": "reference",
+          "source": "https://commons.wikimedia.org/wiki/File:Riga_nicholas_street.jpg",
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Ссылка на архив; файл не копируется.",
+            "en": "Archive reference; no file copied."
+          }
+        },
+        {
+          "title": {
+            "ru": "Здание Художественного музея",
+            "en": "Latvian National Museum of Art building"
+          },
+          "from": 1910,
+          "to": 1919,
+          "kind": "reference",
+          "source": "https://dom.lndb.lv/data/obj/6056.html",
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Ссылка на архив; файл не копируется.",
+            "en": "Archive reference; no file copied."
+          }
+        }
+      ],
+      "locationBasis": "Public named landmark position, not historical camera or exact historical outline",
+      "locationSource": "https://www.openstreetmap.org/way/87971760",
+      "areaMarker": false
+    },
+    {
+      "id": "riga-site-opera",
+      "name": {
+        "ru": "Городской театр / Опера",
+        "en": "City Theatre / National Opera"
+      },
+      "point": [
+        347.4,
+        -214.03
+      ],
+      "lonlat": [
+        24.11439,
+        56.94929
+      ],
+      "district": "centrs",
+      "address": "Aspazijas bulvāris 3",
+      "source": "https://www.opera.lv/en/about/history/",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 1855,
+          "state": "absent",
+          "note": {
+            "ru": "Данное здание ещё не построено; прежняя застройка неизвестна.",
+            "en": "This building was not yet built; earlier buildings unknown."
+          },
+          "source": "https://www.opera.lv/en/about/history/",
+          "incarnation": null
+        },
+        {
+          "from": 1856,
+          "to": 1862,
+          "state": "construction",
+          "note": {
+            "ru": "Период строительства / подготовки; точная годовая форма неизвестна.",
+            "en": "Construction / preparation; annual geometry unknown."
+          },
+          "source": "https://www.opera.lv/en/about/history/",
+          "incarnation": null
+        },
+        {
+          "from": 1863,
+          "to": 2026,
+          "state": "standing",
+          "note": {
+            "ru": "Здание существует, облик мог изменяться.",
+            "en": "Building exists; appearance could have changed."
+          },
+          "source": "https://www.opera.lv/en/about/history/",
+          "incarnation": null
+        }
+      ],
+      "photos": [
+        {
+          "id": "photochrom-theatre",
+          "title": {
+            "en": "Theatre and promenade",
+            "ru": "Театр и променад"
+          },
+          "from": 1890,
+          "to": 1900,
+          "kind": "historic-print",
+          "file": "data/object-photos/photochrom-theatre.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Riga_Theater_Promenade_1890-1900.jpg",
+          "sha256": "6ac867afce9e0bb3756fd52b168ab01f43c4b3e138563e3597c0f8141fccd074",
+          "bytes": 1488019,
+          "width": 3196,
+          "height": 2300,
+          "license": "PD-USGov",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "Library of Congress, Photochrom Collection",
+          "confidence": "Named subject, matched to geographic site; camera position not inferred",
+          "visibility": "public",
+          "warning": {
+            "ru": "Исторический фотохром: цвет добавлен при печати, не цветная фотография.",
+            "en": "Period photochrom: colour added in printing, not a colour photo."
+          }
+        }
+      ],
+      "locationBasis": "Public named landmark position, not historical camera or exact historical outline",
+      "locationSource": "https://www.openstreetmap.org/way/87180030",
+      "areaMarker": false
+    },
+    {
+      "id": "riga-site-polytechnic",
+      "name": {
+        "ru": "Политехникум / Латвийский университет",
+        "en": "Polytechnic / University of Latvia"
+      },
+      "point": [
+        427.45,
+        -70.3
+      ],
+      "lonlat": [
+        24.11571,
+        56.95058
+      ],
+      "district": "centrs",
+      "address": "Raiņa bulvāris 19",
+      "source": "https://www.akademiskaiscentrs.lu.lv/en/Fakult%C4%81tes/",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 1865,
+          "state": "absent",
+          "note": {
+            "ru": "Данное здание ещё не построено; прежняя застройка неизвестна.",
+            "en": "This building was not yet built; earlier buildings unknown."
+          },
+          "source": "https://www.akademiskaiscentrs.lu.lv/en/Fakult%C4%81tes/",
+          "incarnation": null
+        },
+        {
+          "from": 1866,
+          "to": 1868,
+          "state": "construction",
+          "note": {
+            "ru": "Период строительства / подготовки; точная годовая форма неизвестна.",
+            "en": "Construction / preparation; annual geometry unknown."
+          },
+          "source": "https://www.akademiskaiscentrs.lu.lv/en/Fakult%C4%81tes/",
+          "incarnation": null
+        },
+        {
+          "from": 1869,
+          "to": 2026,
+          "state": "standing",
+          "note": {
+            "ru": "Здание существует, облик мог изменяться.",
+            "en": "Building exists; appearance could have changed."
+          },
+          "source": "https://www.akademiskaiscentrs.lu.lv/en/Fakult%C4%81tes/",
+          "incarnation": null
+        }
+      ],
+      "photos": [
+        {
+          "id": "photochrom-polytechnic",
+          "title": {
+            "en": "Polytechnic",
+            "ru": "Политехникум"
+          },
+          "from": 1890,
+          "to": 1900,
+          "kind": "historic-print",
+          "file": "data/object-photos/photochrom-polytechnic.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Riga_Polytechnic_1890-1900.jpg",
+          "sha256": "c885c9581c507aaab82bb091cfc6681a2de59d6a4c48eebc55d0b7babcf578ea",
+          "bytes": 1854952,
+          "width": 3165,
+          "height": 2257,
+          "license": "PD-USGov",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "Library of Congress, Photochrom Collection",
+          "confidence": "Named subject, matched to geographic site; camera position not inferred",
+          "visibility": "public",
+          "warning": {
+            "ru": "Исторический фотохром: цвет добавлен при печати, не цветная фотография.",
+            "en": "Period photochrom: colour added in printing, not a colour photo."
+          }
+        },
+        {
+          "title": {
+            "ru": "Политехникум",
+            "en": "The Polytechnic"
+          },
+          "from": 1890,
+          "to": 1900,
+          "kind": "reference",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Polytechnic%2C_Riga%2C_1890s.jpg",
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Ссылка на архив; файл не копируется.",
+            "en": "Archive reference; no file copied."
+          }
+        }
+      ],
+      "locationBasis": "Public named landmark position, not historical camera or exact historical outline",
+      "locationSource": "https://www.openstreetmap.org/relation/1297961",
+      "areaMarker": false
+    },
+    {
+      "id": "riga-site-stock-exchange",
+      "name": {
+        "ru": "Рижская биржа",
+        "en": "Riga Stock Exchange"
+      },
+      "point": [
+        -217.86,
+        -125.89
+      ],
+      "lonlat": [
+        24.1051,
+        56.95009
+      ],
+      "district": "vecpilseta",
+      "address": "Doma laukums 6",
+      "source": "https://www.liveriga.com/en/visit/what-to-see/museums-and-galleries/art-museums/art-museum-riga-bourse",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 1851,
+          "state": "absent",
+          "note": {
+            "ru": "Данное здание ещё не построено; прежняя застройка неизвестна.",
+            "en": "This building was not yet built; earlier buildings unknown."
+          },
+          "source": "https://www.liveriga.com/en/visit/what-to-see/museums-and-galleries/art-museums/art-museum-riga-bourse",
+          "incarnation": null
+        },
+        {
+          "from": 1852,
+          "to": 1854,
+          "state": "construction",
+          "note": {
+            "ru": "Период строительства / подготовки; точная годовая форма неизвестна.",
+            "en": "Construction / preparation; annual geometry unknown."
+          },
+          "source": "https://www.liveriga.com/en/visit/what-to-see/museums-and-galleries/art-museums/art-museum-riga-bourse",
+          "incarnation": null
+        },
+        {
+          "from": 1855,
+          "to": 2026,
+          "state": "standing",
+          "note": {
+            "ru": "Здание существует, облик мог изменяться.",
+            "en": "Building exists; appearance could have changed."
+          },
+          "source": "https://www.liveriga.com/en/visit/what-to-see/museums-and-galleries/art-museums/art-museum-riga-bourse",
+          "incarnation": null
+        }
+      ],
+      "photos": [
+        {
+          "title": {
+            "en": "Riga Stock Exchange",
+            "ru": "Рижская биржа"
+          },
+          "from": 1900,
+          "to": 1918,
+          "kind": "reference",
+          "source": "https://commons.wikimedia.org/wiki/File:Riga_stock_exchange.jpg",
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Ссылка на архив; файл не копируется.",
+            "en": "Archive reference; no file copied."
+          }
+        }
+      ],
+      "locationBasis": "Public named landmark position, not historical camera or exact historical outline",
+      "locationSource": "https://www.openstreetmap.org/relation/9248240",
+      "areaMarker": false
+    },
+    {
+      "id": "riga-site-choral-synagogue",
+      "name": {
+        "ru": "Большая хоральная синагога / Мемориал",
+        "en": "Great Choral Synagogue / Memorial"
+      },
+      "point": [
+        1074.52,
+        -976.93
+      ],
+      "lonlat": [
+        24.12632,
+        56.942425
+      ],
+      "district": "latgale",
+      "address": "Gogoļa iela 25",
+      "source": "https://cja.huji.ac.il/browser.php?id=88545&mode=alone",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 1867,
+          "state": "absent",
+          "note": {
+            "ru": "Данное здание ещё не построено; прежняя застройка неизвестна.",
+            "en": "This building was not yet built; earlier buildings unknown."
+          },
+          "source": "https://cja.huji.ac.il/browser.php?id=88545&mode=alone",
+          "incarnation": null
+        },
+        {
+          "from": 1868,
+          "to": 1870,
+          "state": "construction",
+          "note": {
+            "ru": "Период строительства / подготовки; точная годовая форма неизвестна.",
+            "en": "Construction / preparation; annual geometry unknown."
+          },
+          "source": "https://cja.huji.ac.il/browser.php?id=88545&mode=alone",
+          "incarnation": null
+        },
+        {
+          "from": 1871,
+          "to": 1940,
+          "state": "standing",
+          "note": {
+            "ru": "Здание существует, облик мог изменяться.",
+            "en": "Building exists; appearance could have changed."
+          },
+          "source": "https://cja.huji.ac.il/browser.php?id=88545&mode=alone",
+          "incarnation": null
+        },
+        {
+          "from": 1941,
+          "to": 1987,
+          "state": "unknown",
+          "note": {
+            "ru": "Историческое здание уничтожено в 1941 году. Точная дата расчистки руин не установлена.",
+            "en": "Historic building destroyed in 1941. Exact date of clearance not established."
+          },
+          "source": "https://cja.huji.ac.il/browser.php?id=88545&mode=alone",
+          "incarnation": null
+        },
+        {
+          "from": 1988,
+          "to": 2026,
+          "state": "replacement",
+          "note": {
+            "ru": "Место памяти, мемориал на остатках бывшей синагоги; историческое здание не восстановлено.",
+            "en": "Memorial site; the historic building is not rebuilt."
+          },
+          "source": "https://cja.huji.ac.il/hmm/browser.php?id=42930&mode=set",
+          "incarnation": null
+        }
+      ],
+      "photos": [
+        {
+          "id": "choral-synagogue-1900",
+          "title": {
+            "en": "Great Choral Synagogue, 1900",
+            "ru": "Большая хоральная синагога, 1900"
+          },
+          "from": 1900,
+          "to": 1900,
+          "kind": "archival",
+          "file": "data/object-photos/choral-synagogue-1900.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Riga._Die_Synagoge_(01).jpg",
+          "sha256": "bcfda79dec20dad3861e3d8d30eab0cb6ffe52d4109c4adf21a3eb88df004741",
+          "bytes": 560800,
+          "width": 1834,
+          "height": 1200,
+          "license": "PD-old-70-expired",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "F. Schmitz (photo), P. Neldner (publisher)",
+          "confidence": "Named subject, matched to geographic site; camera position not inferred",
+          "visibility": "public"
+        }
+      ],
+      "locationBasis": "Public named landmark position, not historical camera or exact historical outline",
+      "locationSource": "https://cja.huji.ac.il/browser.php?id=88545&mode=alone",
+      "areaMarker": false
+    },
+    {
+      "id": "riga-site-central-market",
+      "name": {
+        "ru": "Центральный рынок",
+        "en": "Central Market"
+      },
+      "point": [
+        486.5,
+        -808.22
+      ],
+      "lonlat": [
+        24.11666,
+        56.94395
+      ],
+      "district": "latgale",
+      "address": "Centrāltirgus",
+      "source": "https://www.spikeri.lv/en/spikeri-2/history/",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [
+        {
+          "from": 1700,
+          "to": 1923,
+          "state": "absent",
+          "note": {
+            "ru": "Данное здание ещё не построено; прежняя застройка неизвестна.",
+            "en": "This building was not yet built; earlier buildings unknown."
+          },
+          "source": "https://www.spikeri.lv/en/spikeri-2/history/",
+          "incarnation": null
+        },
+        {
+          "from": 1924,
+          "to": 1929,
+          "state": "construction",
+          "note": {
+            "ru": "Период строительства / подготовки; точная годовая форма неизвестна.",
+            "en": "Construction / preparation; annual geometry unknown."
+          },
+          "source": "https://www.spikeri.lv/en/spikeri-2/history/",
+          "incarnation": null
+        },
+        {
+          "from": 1930,
+          "to": 2026,
+          "state": "standing",
+          "note": {
+            "ru": "Здание существует, облик мог изменяться.",
+            "en": "Building exists; appearance could have changed."
+          },
+          "source": "https://www.spikeri.lv/en/spikeri-2/history/",
+          "incarnation": null
+        }
+      ],
+      "photos": [
+        {
+          "title": {
+            "ru": "Рижский центральный рынок",
+            "en": "Riga Central Market"
+          },
+          "from": 1930,
+          "to": 1939,
+          "kind": "reference",
+          "source": "https://dom.lndb.lv/data/obj/6106.html",
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Ссылка на архив; файл не копируется.",
+            "en": "Archive reference; no file copied."
+          }
+        },
+        {
+          "title": {
+            "ru": "Рижский центральный рынок, второй вид",
+            "en": "Riga Central Market (second view)"
+          },
+          "from": 1930,
+          "to": 1939,
+          "kind": "reference",
+          "source": "https://dom.lndb.lv/data/obj/6102.html",
+          "visibility": "link-only",
+          "warning": {
+            "ru": "Ссылка на архив; файл не копируется.",
+            "en": "Archive reference; no file copied."
+          }
+        }
+      ],
+      "locationBasis": "Public named landmark position, not historical camera or exact historical outline",
+      "locationSource": "https://www.openstreetmap.org/way/92054399",
+      "areaMarker": true
+    },
+    {
+      "id": "riga-future-university-campus",
+      "name": {
+        "ru": "Торнякалнс — развитие кампуса ЛУ",
+        "en": "Torņakalns — UL campus development"
+      },
+      "point": [
+        -967.19,
+        -2337.89
+      ],
+      "lonlat": [
+        24.092732014578726,
+        56.930228105919774
+      ],
+      "district": "tornakalns",
+      "address": "Jelgavas iela 1 / Vienības gatve 7 (area)",
+      "source": "https://www.akademiskaiscentrs.lu.lv/en/about-us/news/detail-view/t/82941/",
+      "structureId": null,
+      "registerCode": null,
+      "periods": [],
+      "photos": [
+        {
+          "title": {
+            "ru": "План развития ЛУ до 2027",
+            "en": "UL real estate development plan to 2027"
+          },
+          "kind": "reference",
+          "from": 2026,
+          "to": 2030,
+          "source": "https://www.akademiskaiscentrs.lu.lv/en/about-us/news/detail-view/t/82941/",
+          "visibility": "link-only"
+        }
+      ],
+      "locationBasis": "Approximate district bounding-box centre, not planned building footprint",
+      "futureOnly": true,
+      "areaMarker": true,
+      "future": [
+        {
+          "from": 2027,
+          "to": 2030,
+          "state": "scenario",
+          "note": {
+            "ru": "Сценарий дальнейшего развития университетского кампуса: спортивный, медицинский и технологический корпуса запланированы. Точные сроки и реализация не подтверждены.",
+            "en": "Scenario for further university campus development: sports, health and technology buildings planned; dates and completion unconfirmed."
+          },
+          "source": "https://www.akademiskaiscentrs.lu.lv/en/about-us/news/detail-view/t/82941/",
           "incarnation": null
         }
       ]

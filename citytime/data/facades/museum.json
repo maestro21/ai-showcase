@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "standingFrom": 1905,
+  "site": "riga-site-art-museum",
+  "district": "centrs",
+  "georigaSource": "https://data.gov.lv/dati/dataset/93d4239b-a9d9-4dd9-8500-6ce15fcf5e4e/resource/86ac9de1-c729-4cfa-89de-d3b07053eaa0/download/centrs.3ds",
+  "sourceName": "2677",
+  "sourceSha256": "f76c3a939a9057c38813ccde70b4e5d08aaaf7d721f2d15207d13ad83c7850c4",
+  "measured": {
+    "file": "data/facades/museum-measured.glb",
+    "triangles": 3947,
+    "sha256": "df9ee7bf9b19fe8689354810627b106fb4d48ede79accfd2f0de5b2b286d9503",
+    "bytes": 67732
+  },
+  "context": {
+    "file": "data/facades/museum-context-1_2.glb",
+    "triangles": 33836,
+    "sha256": "1c813365a5f8b6f467f343b3be4b54844f276f9d6695ad3455544f8e003204ab",
+    "bytes": 600232
+  },
+  "replaceTile": "centrs/1_2.glb",
+  "originalTriangleCount": 37783,
+  "bounds": [
+    506842.5,
+    312432.71875,
+    6.419990539550781,
+    506911.5,
+    312505.625,
+    46.43408966064453
+  ],
+  "origin": [
+    506611,
+    311961
+  ],
+  "sourceLicense": "CC BY 4.0",
+  "sourceCredit": "Riga City Municipality GEO RIGA"
+}

@@ -19,7 +19,7 @@ export function objectCard(site,year,lang,{links=true}={}){
  const status=el("p","object-state "+st.state,year+" · "+text(st.state,lang));box.append(status,el("p","object-address",site.address));
  if(site.areaMarker)box.append(el("p","object-note",text("locationBasis",lang)));
  if(st.note)box.append(el("p","object-note",l(st.note,lang)));else if(st.state==="scenario")box.append(el("p","object-note",text("futureNote",lang)));
- const source=el("p","object-note");source.append(link(st.source??site.source,text("siteSource",lang)));box.append(source);
+ const source=el("p","object-note");source.append(link(st.source??site.source,text("siteSource",lang)));if(site.locationSource){source.append(document.createTextNode(" · "),link(site.locationSource,text("locationSource",lang)));}box.append(source);
  if(links){const row=el("div","object-links");const map=el("a",null,text("externalMap",lang));const [lon,lat]=site.lonlat;map.href="https://www.openstreetmap.org/?mlat="+lat+"&mlon="+lon+"#map=18/"+lat+"/"+lon;map.target="_blank";map.rel="noopener noreferrer";row.append(map);if(site.structureId){const a=el("a",null,text("historicalQuarter",lang));a.href=makeUrl("history",site,year);row.append(a)}box.append(row);}
  const list=el("div","object-images");box.append(el("h4",null,text("photoTitle",lang)),el("p","object-note",text("photoYear",lang)),list);
  const distance=p=>year<p.from?p.from-year:year>p.to?year-p.to:0;

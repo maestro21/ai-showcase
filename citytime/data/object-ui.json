@@ -54,7 +54,8 @@
     "boundarySchematic": "Schematic annexed land, approximate. Water unclassified; dashed line is modern administrative boundary.",
     "boundaryModern": "Current administrative boundary (GEO RIGA, 2026). Not a projected future boundary.",
     "seventeenth": "17th century",
-    "sourceLink": "Source"
+    "sourceLink": "Source",
+    "locationSource": "Location source"
   },
   "ru": {
     "selectObject": "Выберите подписанный объект на карте или в списке.",
@@ -111,6 +112,7 @@
     "boundarySchematic": "Схема присоединённых земель. Вода не классифицирована; граница приблизительная. Пунктир — современная административная граница.",
     "boundaryModern": "Современная административная граница (данные GEO RIGA на 2026). Это не граница будущего проекта.",
     "seventeenth": "XVII век",
-    "sourceLink": "Источник"
+    "sourceLink": "Источник",
+    "locationSource": "Источник координат"
   }
 }

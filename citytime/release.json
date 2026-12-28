@@ -18320,9 +18320,24 @@
       "sha256": "ca088f98079bed13cc13237ff9c5b32dfe3e24578d6521b89455bea3cd8b6e35"
     },
     {
+      "file": "data/object-photos/photochrom-theatre.jpg",
+      "bytes": 1488019,
+      "sha256": "6ac867afce9e0bb3756fd52b168ab01f43c4b3e138563e3597c0f8141fccd074"
+    },
+    {
+      "file": "data/object-photos/photochrom-polytechnic.jpg",
+      "bytes": 1854952,
+      "sha256": "c885c9581c507aaab82bb091cfc6681a2de59d6a4c48eebc55d0b7babcf578ea"
+    },
+    {
+      "file": "data/object-photos/choral-synagogue-1900.jpg",
+      "bytes": 560800,
+      "sha256": "bcfda79dec20dad3861e3d8d30eab0cb6ffe52d4109c4adf21a3eb88df004741"
+    },
+    {
       "file": "data/objects.json",
-      "bytes": 47059,
-      "sha256": "a2c87a5ded6a35ef273499a3b59d6d86da55784388de6779f2980e11bf482995"
+      "bytes": 69576,
+      "sha256": "df4ebcb2c3f499b716440e0cad3ab8defe667aa8ada65aff8532608a07af693a"
     },
     {
       "file": "data/basemap/agenskalns.jpg",
@@ -18645,11 +18660,6 @@
       "sha256": "e49dfdd597d107908e350ec3a852f6b9efa81a07b9808c83eff436d5d3343364"
     },
     {
-      "file": "data/object-ui.json",
-      "bytes": 8427,
-      "sha256": "180e1094c6ffd13b301f49235bdcc92906c40de499098a5247aba4bcc3f92e89"
-    },
-    {
       "file": "data/facades/centrs-context--1_1.glb",
       "bytes": 297848,
       "sha256": "754b4a7740b6797e7bb05c49b2c10d3124d8ca090ff28d78103a140b31334de7"
@@ -18670,9 +18680,29 @@
       "sha256": "4c659bad88fe488f50fe6c964886954cb1b5e8d3181722165e050d5bbdf2138e"
     },
     {
+      "file": "data/facades/museum-context-1_2.glb",
+      "bytes": 600232,
+      "sha256": "1c813365a5f8b6f467f343b3be4b54844f276f9d6695ad3455544f8e003204ab"
+    },
+    {
+      "file": "data/facades/museum-measured.glb",
+      "bytes": 67732,
+      "sha256": "df9ee7bf9b19fe8689354810627b106fb4d48ede79accfd2f0de5b2b286d9503"
+    },
+    {
+      "file": "data/facades/museum.json",
+      "bytes": 1080,
+      "sha256": "1c5b19e3e65681697fb7596a74214be1a0cb1dcb70bea1bafdde1d3ab584ee7e"
+    },
+    {
       "file": "data/historic-boundaries.json",
       "bytes": 291950,
       "sha256": "aa93cd2ab0e9ce5e848216d8f552750a955792194d5e284745c63336819e9832"
+    },
+    {
+      "file": "data/object-ui.json",
+      "bytes": 8529,
+      "sha256": "787be2557bb9c0f6f30eaad9fc60b91d86819384bfaffea30902b5cd873e849e"
     },
     {
       "file": "georiga/i18n/en.json",
@@ -18696,8 +18726,8 @@
     },
     {
       "file": "georiga/viewer.js",
-      "bytes": 26868,
-      "sha256": "991dd9bb861279e4134cc7e49d2bd512e16a6d2d08ee087db218ed0e93fd4105"
+      "bytes": 27600,
+      "sha256": "8897e2fa7efa5bd7f5fbeea368a54c8396bcf344fe06a97dd5db192d2e8b7a20"
     },
     {
       "file": "i18n.js",
@@ -18806,13 +18836,13 @@
     },
     {
       "file": "object-photos.js",
-      "bytes": 4458,
-      "sha256": "1e7e3a23185d911b30f99fa812bc96eb5d9228d1591330d58ddeec438ac662be"
+      "bytes": 4584,
+      "sha256": "1988260bb8625432134825c21e149ffdf5759ce2128228466ae9c517b5f0d811"
     },
     {
       "file": "LICENSES.txt",
-      "bytes": 4122,
-      "sha256": "6d0ae7bc1983fc0839350e0aed66bc0d044da43a8a44a6f6cbad11a172bf0b6c"
+      "bytes": 4659,
+      "sha256": "6d0cb623e2cd0c1f280a3bde2dda22cf77c5b3142a7244bad428bdaf252b2389"
     }
   ],
   "bytes": 192955428,

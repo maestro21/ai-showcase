@@ -8,7 +8,7 @@ const query=new URLSearchParams(location.search);
 let objects,chosen=null,year=Math.max(1700,Math.min(2030,Number(query.get("year"))||2022)),viewMode=query.get("view")==="map"?"map":"3d",paper=null,paperTexture=null;
 const text={ru:await (await fetch(moduleUrl("i18n/ru.json"))).json(),en:await (await fetch(moduleUrl("i18n/en.json"))).json()};
 let lang=new URLSearchParams(location.search).get("lang")??localStorage.getItem("citytime.lang")??(navigator.language?.toLowerCase().startsWith("ru")?"ru":"en");if(!["ru","en"].includes(lang))lang="en";
-let manifest,active,nonce=0,pending=false,readyTiles=0,boundaries,mapIndex,mapPlane=null,mapTexture=null,mapLoadVersion=0,baseEnabled=query.get("base")!=="off",overviewBox=null,overviewOriginal=null,schoolCfg=null,schoolNode=null,schoolOverlay=null,schoolTexture=null,facadeEnabled=query.get("facade")!=="off",historicBorders=null,historicBorderEnabled=query.get("extent")!=="off";
+let manifest,active,nonce=0,pending=false,readyTiles=0,boundaries,mapIndex,mapPlane=null,mapTexture=null,mapLoadVersion=0,baseEnabled=query.get("base")!=="off",overviewBox=null,overviewOriginal=null,museumCfg=null,museumNode=null,schoolCfg=null,schoolNode=null,schoolOverlay=null,schoolTexture=null,facadeEnabled=query.get("facade")!=="off",historicBorders=null,historicBorderEnabled=query.get("extent")!=="off";
 const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:"low-power"});
 renderer.setClearColor(0xe4ebed);
 renderer.setPixelRatio(Math.min(window.devicePixelRatio,1.5));
@@ -55,22 +55,22 @@ function ui(){
 }
 async function load(id){
   const next=manifest.districts.find(d=>d.id===id&&d.available);if(!next)return;
-  const my=++nonce;active=next;readyTiles=0;if(chosen&&chosen.district!==id)chosen=null;document.body.dataset.ready="false";document.body.dataset.baseReady="false";document.body.dataset.schoolVisible="false";document.body.dataset.facadeReady="false";schoolNode=null;schoolOverlay=null;if(schoolTexture){schoolTexture.dispose();schoolTexture=null;}clear(group);ground(next.bounds);refreshMarkers();applyTime();ui();fit();syncUrl();q("#quarter").disabled=id!=="vecpilseta";q("#bar").style.width="0%";
+  const my=++nonce;active=next;readyTiles=0;if(chosen&&chosen.district!==id)chosen=null;document.body.dataset.ready="false";document.body.dataset.baseReady="false";document.body.dataset.schoolVisible="false";document.body.dataset.facadeReady="false";schoolNode=null;museumNode=null;document.body.dataset.museumVisible="false";schoolOverlay=null;if(schoolTexture){schoolTexture.dispose();schoolTexture=null;}clear(group);ground(next.bounds);refreshMarkers();applyTime();ui();fit();syncUrl();q("#quarter").disabled=id!=="vecpilseta";q("#bar").style.width="0%";
   const [e,n]=[(next.bounds[0]+next.bounds[3])/2,(next.bounds[1]+next.bounds[4])/2];
   const tiles=[...next.tiles].sort((a,b)=>Math.hypot((a.bounds[0]+a.bounds[3])/2-e,(a.bounds[1]+a.bounds[4])/2-n)-Math.hypot((b.bounds[0]+b.bounds[3])/2-e,(b.bounds[1]+b.bounds[4])/2-n));
   status(text[lang].loading+" 0 / "+tiles.length);
   try{
-    if(id==="centrs"&&!schoolCfg){schoolCfg=await (await fetch(moduleUrl("../data/facades/school.json"))).json();if(my!==nonce)return;}
+    if(id==="centrs"&&!museumCfg){museumCfg=await (await fetch(moduleUrl("../data/facades/museum.json"))).json();if(my!==nonce)return;} if(id==="centrs"&&!schoolCfg){schoolCfg=await (await fetch(moduleUrl("../data/facades/school.json"))).json();if(my!==nonce)return;}
     // Bounded parallelism: at most two local GLB requests; other districts not loaded.
     for(let i=0;i<tiles.length;i+=2){
       if(my!==nonce)return;
-      const models=await Promise.all(tiles.slice(i,i+2).map(t=>loader.loadAsync(moduleUrl(id==="centrs"&&schoolCfg?.replaceTile===t.file?"../"+schoolCfg.context.file:"../data/georiga/"+t.file))));
+      const models=await Promise.all(tiles.slice(i,i+2).map(t=>loader.loadAsync(moduleUrl(id==="centrs"&&schoolCfg?.replaceTile===t.file?"../"+schoolCfg.context.file:id==="centrs"&&museumCfg?.replaceTile===t.file?"../"+museumCfg.context.file:"../data/georiga/"+t.file))));
       if(my!==nonce){for(const model of models)clear(model.scene);return;}
       for(const model of models){model.scene.traverse(o=>{if(o.isMesh){const m=o.material;o.material=paint[m.name]??paint.wall;m.dispose();}});group.add(model.scene);readyTiles++;}
       status(text[lang].loading+" "+readyTiles+" / "+tiles.length);
       q("#bar").style.width=(100*readyTiles/tiles.length)+"%";ask();await new Promise(r=>setTimeout(r,0));
     }
-    if(id==="centrs"&&schoolCfg){await addSchool(my);if(my!==nonce)return;}
+    if(id==="centrs"&&schoolCfg){await addSchool(my);if(my!==nonce)return;} if(id==="centrs"&&museumCfg){const model=await loader.loadAsync(moduleUrl("../"+museumCfg.measured.file));if(my!==nonce){clear(model.scene);return;} museumNode=model.scene;museumNode.traverse(o=>{if(o.isMesh){const m=o.material;o.material=paint[m.name]??paint.wall;m.dispose();}});group.add(museumNode);}
     status(text[lang].ready+" · "+readyTiles+" / "+tiles.length);document.body.dataset.ready="true";document.body.dataset.district=id;document.body.dataset.tiles=String(readyTiles);if(chosen&&query.has("site")&&!document.body.dataset.initialSite){document.body.dataset.initialSite="true";focusSite(chosen);}applyTime();ask();
   }catch(error){if(my===nonce){status(text[lang].error+": "+error.message);document.body.dataset.error=error.message;}console.error(error);}
 }
@@ -148,7 +148,7 @@ function applyTime(){
   paper=new THREE.Mesh(new THREE.PlaneGeometry(250,250),new THREE.MeshBasicMaterial({map:paperTexture,transparent:true,opacity:.93,depthWrite:false,side:THREE.DoubleSide}));
   paper.rotation.x=-Math.PI/2;paper.position.set(0,0.2,0);base.add(paper);
  }
- if(mapPlane&&mapTexture)mapPlane.visible=baseEnabled;updateSchool();document.body.dataset.historicalReference=String(ghost);refreshMarkers();updateObjectUI();renderOverviewClusters();ask();
+ if(mapPlane&&mapTexture)mapPlane.visible=baseEnabled;updateSchool();if(museumNode)museumNode.visible=year>=museumCfg.standingFrom;document.body.dataset.museumVisible=String(!!museumNode?.visible);document.body.dataset.historicalReference=String(ghost);refreshMarkers();updateObjectUI();renderOverviewClusters();ask();
 }
 function changeYear(value){year=Math.max(1700,Math.min(2030,Number(value)||2022));applyTime();syncUrl();}
 function changeView(mode){viewMode=mode;q("#overview-pane").hidden=true;if(active){if(readyTiles===0)load(active.id);else{fit();applyTime();syncUrl();}} }
